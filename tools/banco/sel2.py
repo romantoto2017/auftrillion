@@ -37,10 +37,10 @@ POR={N(v['n']):v for v in IN.values()}
 def fs(n):
     v=POR.get(N(n));b=0
     if v:b=(v['caps']+1.2*v['gol'])**.75*((v['fin']-1880)/140)**2
-    return max(LEY.get(n,0),min(b,30))
+    return max(LEY.get(n,0),min(b,30),MEM.get(N(n),0)*.45)
 CANON={N(k):k for k in LEY}
 def can(n):
-    n=n.strip();n={'José Giménez':'José María Giménez','Cristhian Stuani':'Christian Stuani','Maxi Pereira':'Maximiliano Pereira','Maxi Gómez':'Maximiliano Gómez','Roque Gastón Maspoli':'Roque Máspoli','Araquem':'','Ruben Moran':'Rubén Morán','Enrique Ballesteros':'Enrique Ballestrero','Gustavo Mendez':'Gustavo Méndez'}.get(n,n)
+    n=n.strip();n={'José Cáceres':'Martín Cáceres','José Giménez':'José María Giménez','Cristhian Stuani':'Christian Stuani','Maxi Pereira':'Maximiliano Pereira','Maxi Gómez':'Maximiliano Gómez','Roque Gastón Maspoli':'Roque Máspoli','Araquem':'','Ruben Moran':'Rubén Morán','Enrique Ballesteros':'Enrique Ballestrero','Gustavo Mendez':'Gustavo Méndez'}.get(n,n)
     return CANON.get(N(n),n)
 def plantel(id,q,L,nota='',ent=()):
     L=[can(x) for x in L];add(id,'seleccion',q,niveles([(n,set(APODO.get(n,[]))|(POR[N(n)]['al'] if N(n) in POR else set()),fs(n)) for n in L]),nota,ent)
@@ -49,18 +49,29 @@ S['M2022']='Fernando Muslera,José María Giménez,Diego Godín,Ronald Araújo,M
 S['M1930']=S['M1930'][:22];S['M1950']=S['M1950'][:22];S['M2014']=S['M2014'][:23];S['CA2011']=S['CA2011'][1:24]
 S={k:[can(x) for x in v] for k,v in S.items()}
 for y,t in ((1930,', cuando Uruguay salió campeón'),(1950,', el del Maracanazo'),(2002,''),(2010,', el del cuarto puesto'),(2014,''),(2018,''),(2022,''),(2026,'')):
-    plantel(f'mundial-{y}',f'Nombrá un jugador del plantel de Uruguay en el *Mundial {y}*{t}',S[f'M{y}'],ent=['sel'])
+    plantel(f'mundial-{y}',f'Nombrá un jugador del plantel de Uruguay en el *Mundial {y}*{t}',S[f'M{y}'],ent=[])
 for y,t in ((2011,', la que ganó Uruguay'),(2019,''),(2021,''),(2024,'')):
-    plantel(f'copa-america-{y}',f'Nombrá un jugador del plantel de Uruguay en la *Copa América {y}*{t}',S[f'CA{y}'],ent=['sel'])
+    plantel(f'copa-america-{y}',f'Nombrá un jugador del plantel de Uruguay en la *Copa América {y}*{t}',S[f'CA{y}'],ent=[])
+CA15='Fernando Muslera,José María Giménez,Diego Godín,Jorge Fucile,Carlos Sánchez,Álvaro Pereira,Cristian Rodríguez,Abel Hernández,Diego Rolan,Giorgian de Arrascaeta,Christian Stuani,Rodrigo Muñoz,Gastón Silva,Nicolás Lodeiro,Guzmán Pereira,Maximiliano Pereira,Egidio Arévalo Ríos,Mathías Corujo,Sebastián Coates,Álvaro González,Edinson Cavani,Jonathan Rodríguez,Martín Silva'
+CA07='Fabián Carini,Diego Lugano,Diego Godín,Jorge Fucile,Pablo García,Darío Rodríguez,Cristian Rodríguez,Walter Gargano,Gonzalo Vargas,Álvaro Recoba,Fabián Estoyanoff,Juan Castillo,Sebastián Abreu,Carlos Diogo,Diego Pérez,Maximiliano Pereira,Carlos Valdez,Fabián Canobbio,Andrés Scotti,Ignacio González,Diego Forlán,Vicente Sánchez'
+CO13='Fernando Muslera,Diego Lugano,Diego Godín,Sebastián Coates,Walter Gargano,Álvaro Pereira,Cristian Rodríguez,Abel Hernández,Luis Suárez,Diego Forlán,Sebastián Eguren,Juan Castillo,Matías Aguirregaray,Nicolás Lodeiro,Diego Pérez,Maximiliano Pereira,Egidio Arévalo Ríos,Gastón Ramírez,Andrés Scotti,Álvaro González,Edinson Cavani,Martín Cáceres,Martín Silva'
+JO12='Martín Campaña,Ramón Arias,Diego Polenta,Sebastián Coates,Emiliano Albín,Alexis Rolín,Maximiliano Calzada,Gastón Ramírez,Abel Hernández,Jonathan Urretaviscaya,Matías Aguirregaray,Nicolás Lodeiro,Diego Rodríguez,Tabaré Viudez,Leandro Gelpi,Luis Suárez,Edinson Cavani,Egidio Arévalo Ríos'
+for id,t,L in(('copa-america-2015','la *Copa América 2015*',CA15),('copa-america-2007','la *Copa América 2007*',CA07),('confederaciones-2013','la *Copa Confederaciones 2013*',CO13),('juegos-2012','los *Juegos Olímpicos de Londres 2012*',JO12)):
+    plantel(id,f'Nombrá un jugador del plantel de Uruguay en {t}',L.split(','),ent=[])
+# planteles viejos: RSSSF, uru-squad-wc.html
+for y,t,L in((1970,', el del cuarto puesto','Ladislao Mazurkiewicz,Atilio Ancheta,Roberto Matosas,Luis Ubiña,Julio Montero Castillo,Juan Mujica,Luis Cubilla,Pedro Rocha,Víctor Espárrago,Ildo Maneiro,Julio Morales,Héctor Santos,Rodolfo Sandoval,Francisco Cámera,Dagoberto Fontes,Omar Caetano,Rubén Bareño,Alberto Gómez,Oscar Zubía,Julio Cortés,Julio Losada,Walter Corbo'),
+ (1986,'','Rodolfo Rodríguez,Nelson Gutiérrez,Eduardo Acevedo,Víctor Diogo,Miguel Bossio,José Batista,Antonio Alzamendi,Jorge Barrios,Jorge da Silva,Enzo Francescoli,Sergio Santín,Fernando Álvez,César Vega,Darío Pereyra,Eliseo Rivero,Mario Saralegui,José Zalazar,Rubén Paz,Venancio Ramos,Carlos Aguilera,Wilmar Cabrera,Celso Otero'),
+ (1990,'','Fernando Álvez,Nelson Gutiérrez,Hugo de León,José Oscar Herrera,José Batlle Perdomo,Alfonso Domínguez,Antonio Alzamendi,Santiago Ostolaza,Enzo Francescoli,Rubén Paz,Rubén Sosa,Eduardo Pereira,Daniel Revelez,José Pintos Saldanha,Gabriel Correa,Pablo Bengoechea,Sergio Martínez,Carlos Aguilera,Daniel Fonseca,Rubén Pereira,William Castro,Javier Zeoli')):
+    plantel(f'mundial-{y}',f'Nombrá un jugador del plantel de Uruguay en el *Mundial {y}*{t}',L.split(','),ent=[])
 MU=[2002,2010,2014,2018,2022,2026];cm=collections.Counter(n for y in MU for n in set(S[f'M{y}']))
 for a,b in zip(MU[1:],MU[2:]):
-    plantel(f'mundiales-{a}-{b}',f'Nombrá un jugador que haya estado en los planteles de Uruguay de *los Mundiales {a} y {b}*',[n for n in S[f'M{a}'] if n in S[f'M{b}']],ent=['sel'])
-plantel('mundiales-3','Nombrá un jugador que haya estado con Uruguay en *3 Mundiales o más* entre 2002 y 2026',[n for n,k in cm.items() if k>=3],ent=['sel'])
-plantel('mundiales-1','Nombrá un jugador que haya ido con Uruguay a *un solo Mundial* de los jugados entre 2002 y 2026',[n for n,k in cm.items() if k==1],ent=['sel'])
-plantel('mundial-y-america','Nombrá un jugador que haya estado en el plantel del *Mundial 2010* y también en el de la *Copa América 2011*',[n for n in S['M2010'] if n in S['CA2011']],ent=['sel'])
-add('goles-mundiales','seleccion','Nombrá un jugador que haya hecho un gol para Uruguay en un Mundial *desde 2002*',niveles([(n,APODO.get(n,[]),i) for i,n in enumerate(reversed('Luis Suárez,Diego Forlán,Edinson Cavani,Diego Godín,Giorgian de Arrascaeta,José María Giménez,Álvaro Recoba,Maximiliano Pereira,Álvaro Pereira,Maximiliano Araújo,Agustín Canobbio,Richard Morales,Darío Rodríguez'.split(',')))]),ent=['sel'])
+    plantel(f'mundiales-{a}-{b}',f'Nombrá un jugador que haya estado en los planteles de Uruguay de *los Mundiales {a} y {b}*',[n for n in S[f'M{a}'] if n in S[f'M{b}']],ent=[])
+plantel('mundiales-3','Nombrá un jugador que haya estado con Uruguay en *3 Mundiales o más* entre 2002 y 2026',[n for n,k in cm.items() if k>=3],ent=[])
+plantel('mundiales-1','Nombrá un jugador que haya ido con Uruguay a *un solo Mundial* de los jugados entre 2002 y 2026',[n for n,k in cm.items() if k==1],ent=[])
+plantel('mundial-y-america','Nombrá un jugador que haya estado en el plantel del *Mundial 2010* y también en el de la *Copa América 2011*',[n for n in S['M2010'] if n in S['CA2011']],ent=[])
+add('goles-mundiales','seleccion','Nombrá un jugador que haya hecho un gol para Uruguay en un Mundial *desde 2002*',niveles([(n,APODO.get(n,[]),i) for i,n in enumerate(reversed('Luis Suárez,Diego Forlán,Edinson Cavani,Diego Godín,Giorgian de Arrascaeta,José María Giménez,Álvaro Recoba,Maximiliano Pereira,Álvaro Pereira,Maximiliano Araújo,Agustín Canobbio,Richard Morales,Darío Rodríguez'.split(',')))]),ent=[])
 def hist(id,q,f):
-    add(id,'seleccion',q,niveles([(can(v['n']),v['al']|set(APODO.get(can(v['n']),[])),fs(can(v['n']))) for v in IN.values() if f(v)]),ent=['sel'])
+    add(id,'seleccion',q,niveles([(can(v['n']),v['al']|set(APODO.get(can(v['n']),[])),fs(can(v['n']))) for v in IN.values() if f(v)]),ent=[])
 F23=', con datos hasta fines de 2023'
 hist('50-partidos',f'Nombrá un jugador con *50 partidos o más* en la selección uruguaya{F23}',lambda v:v['caps']>=50)
 hist('10-goles',f'Nombrá un jugador con *10 goles o más* en la selección uruguaya{F23}',lambda v:v['gol']>=10)
@@ -72,6 +83,8 @@ hist('debut-2010',f'Nombrá un jugador que haya debutado en la selección urugua
 hist('arqueros',f'Nombrá un *arquero* con 5 partidos o más en la selección uruguaya entre 1960 y 2023',lambda v:v['gk'] and v['caps']>=5 and v['fin']>=1960)
 hist('goles-modernos',f'Nombrá un jugador que haya debutado *desde el año 2000* y tuviera *3 goles o más* en la selección uruguaya a fines de 2023',lambda v:v['gol']>=3 and v['ini']>=2000)
 hist('60-79','Nombrá un jugador que haya debutado en la selección uruguaya *entre 1960 y 1979* y haya jugado 25 partidos o más',lambda v:v['caps']>=25 and 1960<=v['ini']<1980)
+for k in(70,100): hist(f'{k}-partidos',f'Nombrá un jugador con *{k} partidos o más* en la selección uruguaya{F23}',lambda v:v['caps']>=k)
+hist('20-goles',f'Nombrá un jugador con *20 goles o más* en la selección uruguaya{F23}',lambda v:v['gol']>=20)
 # mundialistas en el torneo local
 MUN={N(n):n for y in MU for n in S[f'M{y}']};VIS=collections.defaultdict(list)
 for r in D:
@@ -81,6 +94,6 @@ VIS[N('Álvaro González')]=['Álvaro González Luengo']
 mapa={k:v for k,v in VIS.items() if MUN[k] not in HOMO}
 MW=[(k,v) for k,v in mapa.items()]
 
-add('mundialista-local','carrera',f'Nombrá un jugador que haya ido a un *Mundial* con Uruguay (de 2002 a 2026) y haya hecho un gol en el *Uruguayo* {D0}',niveles([(MUN[k],alias(v[0])|set(APODO.get(MUN[k],[])),fs(MUN[k])) for k,v in MW]),ent=['sel'])
+add('mundialista-local','historia',f'Nombrá un jugador que haya ido a un *Mundial* con Uruguay (de 2002 a 2026) y haya hecho un gol en el *Uruguayo* {D0}',niveles([(MUN[k],alias(v[0])|set(APODO.get(MUN[k],[])),fs(MUN[k])) for k,v in MW]),ent=[])
 for c in G:
-    add(f'mundialista-{N(c)}','carrera',f'Nombrá un jugador que haya ido a un *Mundial* con Uruguay (de 2002 a 2026) y haya hecho un gol para *{c}* en el Uruguayo {D0}',niveles([(MUN[k],alias(v[0])|set(APODO.get(MUN[k],[])),fs(MUN[k])) for k,v in MW if v[0] in clubes[c]]),ent=['sel',c])
+    add(f'mundialista-{N(c)}','historia',f'Nombrá un jugador que haya ido a un *Mundial* con Uruguay (de 2002 a 2026) y haya hecho un gol para *{c}* en el Uruguayo {D0}',niveles([(MUN[k],alias(v[0])|set(APODO.get(MUN[k],[])),fs(MUN[k])) for k,v in MW if v[0] in clubes[c]]),ent=[])

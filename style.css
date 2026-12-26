@@ -22,7 +22,7 @@ button{color:inherit;cursor:pointer;border:0;touch-action:manipulation;transitio
 button:active{transform:scale(.97)}
 :focus-visible{outline:3px solid var(--celeste);outline-offset:3px}
 .chico{background:var(--panel);border:2px solid var(--linea);border-radius:6px;min-height:44px;padding:4px 14px;font-size:21px}
-.btn{display:block;width:100%;border-radius:8px;padding:15px;font-size:36px;background:var(--sol);color:#1b1404;box-shadow:0 6px 0 var(--sol2)}
+.btn{position:relative;overflow:hidden;display:block;width:100%;border-radius:8px;padding:15px;font-size:36px;background:var(--sol);color:#1b1404;box-shadow:0 6px 0 var(--sol2)}
 .btn.sec{background:#1c3566;color:var(--txt);box-shadow:0 6px 0 #0f2146;font-size:27px}
 .btn small{display:block;font:19px Jersey,monospace}
 .sub{font:27px Jersey,monospace;color:var(--sol);margin:10px 0 22px}
@@ -40,7 +40,7 @@ button:active{transform:scale(.97)}
 /* pregunta */
 .arriba{display:flex;justify-content:space-between;align-items:center;margin-bottom:46px}
 .pasos{display:flex;gap:6px}.pasos i{width:16px;height:16px;background:#2a4583}
-.pasos i.ya{background:currentColor}.pasos i.act{background:var(--sol);box-shadow:0 0 10px var(--sol)}
+.pasos i.ya{background:currentColor}.pasos i.act{animation:late 1.1s ease-in-out infinite alternate;background:var(--sol);box-shadow:0 0 10px var(--sol)}
 .pasos i.mal{background:#59637a}
 #reloj{font:52px/1 Jersey,monospace;color:var(--sol);font-variant-numeric:tabular-nums}
 #reloj.apuro{color:#ff6a5e}
@@ -51,7 +51,7 @@ button:active{transform:scale(.97)}
 .patear input::placeholder,.otra::placeholder{color:#93a5c8}
 .patear button{background:var(--txt);color:#0b1833;border-radius:7px;padding:0 20px;font-size:28px}
 #aviso{min-height:32px;margin:10px 0;color:#ffb4ab}
-.mal-tiro{animation:temblor 220ms linear}
+.mal-tiro{animation:temblor 260ms linear}
 @keyframes temblor{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 /* tabla */
 .tabla{position:relative;background:#11203ff2;border:2px solid var(--linea);border-radius:8px;overflow:hidden}
@@ -97,15 +97,98 @@ summary::after{content:'+';font-size:28px;color:var(--suave)}details[open] summa
 .dorado #mascota img{filter:drop-shadow(0 0 9px #ffb81cb0)}
 @keyframes salto{from{transform:translateY(0) scale(1.05,.94)}to{transform:translateY(-12px) rotate(3deg)}}
 @keyframes trote{50%{object-position:100% 0}}
-#festejo{position:fixed;inset:0;display:none;place-content:center;justify-items:center;text-align:center;background:#060d1fdd;z-index:9;padding:20px;overflow:hidden}
-#festejo.ver{display:grid;animation:aparece 180ms var(--out)}
-#festejo img{width:176px;height:176px}#festejo img.placa{background:var(--txt);border-radius:12px;padding:14px;width:140px;height:140px}
-#festejo strong{font:700 clamp(46px,14vw,92px)/1 Pixelify,monospace;color:var(--sol);text-shadow:4px 4px 0 var(--rojo);margin-top:16px}
-#festejo span{font:34px Jersey,monospace;margin-top:12px}
-#festejo i{position:absolute;top:-12px;width:10px;height:10px;animation:cae 1.7s linear forwards}
-@keyframes cae{to{transform:translateY(105vh) rotate(500deg)}}
+/* ---------- movimiento ----------
+   Una sola entrada por pantalla, solo transform/opacity/clip-path. Lo lindo de verdad se guarda para el resultado. */
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
 @keyframes aparece{from{opacity:0}}
+@keyframes late{from{transform:scale(.8)}to{transform:scale(1.12)}}
+@keyframes letra{from{opacity:0;transform:translateY(-38px) rotate(-9deg)}60%{opacity:1;transform:translateY(5px)}}
+@keyframes flota{50%{transform:translateY(-4px)}}
+@keyframes brinca{0%,86%,100%{transform:none}92%{transform:translateY(-6px)}}
+@keyframes reflejo{0%,72%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(420%) skewX(-18deg)}}
+@keyframes gira{to{transform:rotate(1turn)}}
+@keyframes cae{to{transform:translateY(105vh) rotate(500deg)}}
+/* portada */
+.portada h1 span{display:inline-block;animation:letra 460ms var(--out) var(--d) both}
+.portada>.sub{animation:entra 380ms var(--out) 260ms both}
+.portada>p:not(.sub){animation:entra 380ms var(--out) 310ms both}
+.portada>.btn{animation:entra 380ms var(--out) 350ms both}.portada>.dato{animation:aparece 380ms 380ms both}
+.portada>.btn.sec{animation-delay:390ms}
+.portada>.panel{animation:entra 420ms var(--out) 430ms both}.portada>.panel~.panel{animation-delay:470ms}
+.portada .niveles .ico{animation:brinca 4.5s var(--out) infinite}
+.portada .niveles li:nth-child(2) .ico{animation-delay:180ms}.portada .niveles li:nth-child(3) .ico{animation-delay:330ms}
+.portada .niveles li:nth-child(4) .ico{animation-delay:450ms}.portada .niveles li:nth-child(5) .ico{animation-delay:540ms}
+#arranca::after,#sigue::after{content:'';position:absolute;inset:0 auto 0 0;width:26%;background:linear-gradient(90deg,#fff0,#ffffff8c,#fff0);animation:reflejo 4.2s var(--inout) 1.2s infinite both;pointer-events:none}
+/* días anteriores */
+.fechas>h1,.fechas>.sub{animation:entra 300ms var(--out) both}
+.fechas .dias button{animation:entra 320ms var(--out) var(--d) both}
+/* consigna */
+.consignas>.arriba{animation:aparece 200ms both}
+.consigna span{display:inline-block;animation:entra 320ms var(--out) var(--d) both}
+.consignas>.patear,.consignas>.chico{animation:entra 280ms var(--out) 90ms both}
+.consignas .arriba{margin-bottom:14px}
+.tiempo{height:10px;background:#0b1833;border:2px solid var(--linea);margin-bottom:30px;overflow:hidden}
+.tiempo i{display:block;height:100%;background:var(--sol);transform-origin:0 50%}
+.consignas:has(#reloj.apuro) .tiempo i{background:#ff6a5e}
+/* resultado */
+.tablero>*{animation:aparece 200ms both}
+.marco{position:relative;z-index:2}
+.cartel{position:absolute;left:50%;width:min(290px,78%);margin-left:calc(min(290px,78%)/-2);height:58px;z-index:3;display:flex;align-items:center;gap:10px;padding:0 14px;border:4px solid #fff;
+background:currentColor;box-shadow:0 6px 0 #0008,inset 0 -7px 0 #0003;font-size:27px;will-change:transform}
+.cartel.t4{background:repeating-linear-gradient(90deg,#d8283f 0 22px,#ffb81c 22px 44px,#ffd95e 44px 66px);border-color:#fff3c4;height:66px}
+.cartel span,.cartel b{color:#0b1833;font-weight:400;white-space:nowrap}.cartel b{margin-left:auto;font-size:34px}
+.cartel .ico{background:#0b1833;padding:3px;width:50px;height:38px}
+.cartel.t4 span,.cartel.t4 b{color:#fff;text-shadow:2px 2px 0 #6d0f1d,-1px 0 0 #6d0f1d,0 -1px 0 #6d0f1d}
+/* flechitas de empuje, abajo del cartel */
+.cartel.empuja::after{content:'';position:absolute;left:12%;right:12%;top:calc(100% + 8px);height:22px;color:inherit;background:repeating-linear-gradient(90deg,currentColor 0 6px,#0000 6px 18px);animation:empuje 200ms linear infinite}
+@keyframes empuje{from{transform:none;opacity:.9}to{transform:translateY(14px);opacity:0}}
+.barrido{position:absolute;inset:0 auto 0 0;width:45%;z-index:1;pointer-events:none;opacity:.5;background:linear-gradient(90deg,#0000,currentColor,#0000);animation:barrido 700ms var(--out) both}
+.barrido.t3,.barrido.t4{animation-iteration-count:2;opacity:.65}
+@keyframes barrido{from{transform:translateX(-110%) skewX(-16deg)}to{transform:translateX(330%) skewX(-16deg)}}
+#rayos{position:fixed;left:50%;top:40%;width:260vmax;height:260vmax;margin:-130vmax 0 0 -130vmax;z-index:-1;opacity:0;transition:opacity 500ms ease;pointer-events:none;
+background:repeating-conic-gradient(currentColor 0 9deg,#0000 9deg 18deg)}
+#rayos.ver{opacity:.14;animation:gira 26s linear infinite}#rayos.t3.ver{opacity:.24}#rayos.t4.ver{opacity:.34}
+#chispas{position:fixed;inset:0;pointer-events:none;z-index:12;overflow:hidden}#chispas i{position:absolute}
+/* final */
+.cierre>h1{animation:entra 320ms var(--out) both}.cierre>.puntazo{animation:entra 320ms var(--out) 50ms both}
+.cierre>p,.cierre>.marco,.cierre>.tabla{animation:entra 320ms var(--out) 110ms both}
+.panel.espera{opacity:0;transform:translateY(18px);transition:opacity 420ms var(--out),transform 420ms var(--out)}
+.panel.visto{opacity:1;transform:none}
+.espera .reparto i{transform:scaleX(0);transform-origin:0 50%;transition:transform 700ms var(--out) 120ms}
+.visto .reparto i{transform:none}
+.visto .reparto div:nth-child(2) i{transition-delay:180ms}.visto .reparto div:nth-child(3) i{transition-delay:230ms}.visto .reparto div:nth-child(4) i{transition-delay:270ms}.visto .reparto div:nth-child(5) i{transition-delay:300ms}
+details[open]>:not(summary){animation:entra 240ms var(--out) both}
+/* pantalla completa: ascenso y telón */
+#festejo{position:fixed;inset:0;display:none;place-content:center;justify-items:center;text-align:center;background:#060d1fe6;z-index:9;padding:20px;overflow:hidden;cursor:pointer}
+#festejo.ver{display:grid}
+#festejo.ascenso{animation:aparece 180ms var(--out)}
+#festejo>*{position:relative}
+#festejo img{width:176px;height:176px}#festejo img.placa{background:var(--txt);border-radius:12px;padding:14px;width:140px;height:140px;animation:sube 520ms cubic-bezier(.34,1.56,.64,1) both}
+#festejo strong{font:700 clamp(46px,14vw,92px)/1 Pixelify,monospace;color:var(--sol);text-shadow:4px 4px 0 var(--rojo);margin-top:16px;animation:entra 360ms var(--out) 180ms both}
+#festejo span{font:34px Jersey,monospace;margin-top:12px;animation:entra 360ms var(--out) 240ms both}
+#festejo .papel{position:absolute;top:-12px;width:10px;height:10px;animation:cae 1.7s linear both}
+#festejo .luz{position:absolute;left:50%;top:50%;width:240vmax;height:240vmax;margin:-120vmax 0 0 -120vmax;background:repeating-conic-gradient(#ffb81c 0 8deg,#0000 8deg 16deg);opacity:.16;animation:gira 24s linear infinite}
+@keyframes sube{from{opacity:0;transform:translateY(120px) scale(.9)}}
+/* El telón: se cierra (0-0,4 s), aguanta y se abre (0,75-1,75 s). Las telas se juntan contra el costado, como una de verdad. */
+#festejo.telon{background:radial-gradient(circle at 50% 45%,#7a1424,#1b0710 72%)}
+#festejo.telon .luz{opacity:.42}
+#festejo .tela{position:absolute;top:0;bottom:0;width:51%;z-index:2;border-bottom:26px solid #ffb81c;box-shadow:inset 0 -14px 0 #b87a00;
+background:repeating-linear-gradient(90deg,#8d1526 0 10px,#b71d31 10px 20px,#d8283f 20px 38px,#ffb81c 38px 46px,#ffd95e 46px 60px,#ffb81c 60px 66px,#c98500 66px 72px)}
+#festejo .izq{left:0;transform-origin:0 0;border-right:8px solid #ffd95e}#festejo .der{right:0;transform-origin:100% 0;border-left:8px solid #ffd95e}
+#festejo .tela{animation:tela 1750ms both}
+@keyframes tela{0%{transform:scaleX(.12);animation-timing-function:var(--out)}22%,43%{transform:none;animation-timing-function:var(--inout)}100%{transform:scaleX(.13)}}
+#festejo .cenefa{position:absolute;top:0;left:0;right:0;height:64px;z-index:3;background:
+radial-gradient(circle at 24px 40px,#d8283f 0 18px,#ffb81c 18px 24px,#0000 24px) 0 0/48px 64px,linear-gradient(#ffb81c 0 8px,#b71d31 8px 40px,#0000 40px);animation:cenefa 380ms var(--out) both}
+@keyframes cenefa{from{transform:translateY(-100%)}}
+#festejo.telon img{width:min(52vw,240px);height:min(52vw,240px);animation:cara 720ms cubic-bezier(.34,1.56,.64,1) 1120ms both,flota 2.2s ease-in-out 1900ms infinite;filter:drop-shadow(0 0 0 #fff)}
+@keyframes cara{from{opacity:0;transform:translateY(70%) scale(.9)}}
+#festejo.telon strong{animation-delay:1420ms}#festejo.telon span{animation-delay:1500ms}
+#festejo #cien{font:84px/1 Jersey,monospace;color:#fff;text-shadow:4px 4px 0 #7a1424;margin-top:10px;animation:entra 300ms var(--out) 1640ms both;font-variant-numeric:tabular-nums}
 @media(hover:hover) and (pointer:fine){.btn:hover{filter:brightness(1.07)}.dias button:hover{background:#27488a}}
-@media(prefers-reduced-motion:reduce){#mascota img,.mal-tiro{animation:none}#festejo i{display:none}}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important}
+#festejo.ver,#app>*{animation:aparece 200ms both!important}
+#festejo .tela,#festejo .papel,.panel.espera .barrido{display:none}
+}
 footer{max-width:560px;margin:0 auto;padding:0 20px 100px;font-size:18px;color:var(--suave);text-align:center}
 p b{font-weight:400;color:var(--sol)}

@@ -16,6 +16,19 @@ test('cada pregunta tiene un solo Marichal, los cinco niveles y nombres sin repe
     assert.equal(new Set(r.map((x) => norm(x[0]))).size, r.length, id);
   }
 });
+test('criterio: se puntúa por lo recordado que es el jugador y no se piden jugadores de cuadros chicos', () => {
+  const nivel = (id, n) => PREGUNTAS.find((q) => q.id === id).r.find((r) => r[0] === n)[1];
+  assert.equal(nivel('clasico-2023', 'Christian Ebere'), 0);
+  assert.equal(nivel('clasico-2023', 'Francisco Calvo'), 1);
+  assert.equal(nivel('clasico-2023', 'Maximiliano Silvera'), 1);
+  assert.equal(nivel('clasico-2023', 'José Neris'), 4);
+  assert.equal(nivel('gol-penarol-2024', 'Damián García'), 2);
+  for (const { id } of PREGUNTAS) {
+    assert.doesNotMatch(id, /^(le-hizo-a|goleadores|historico|temporadas|cinco-clubes|mas-de)/);
+    if (id.startsWith('gol-')) assert.match(id, /^gol-(nacional|penarol)-|^gol-(danubio-2014|liverpool-2023)$/);
+    if (/^(penal|doblete|seguidas|clasico-\D|7-goles)/.test(id)) assert.match(id, /nacional|penarol|historico/);
+  }
+});
 test('escribir el nombre tal cual siempre acierta esa respuesta', () => {
   for (const { id, r } of PREGUNTAS) r.forEach(([n], i) => assert.deepEqual(buscar(n, r), { i }, `${id}: ${n}`));
 });

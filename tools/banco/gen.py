@@ -1,7 +1,7 @@
 import json,random,re,collections
 from nombres import *
 ev,raw,info,f,amb=construir()
-UNIR='''Luciano Cardinale|Luciano Cardinali;Mauro Geovguezian|Mauro Gueovgezian;Mauro Gueovgezian|Mauro Guevgeozian;José María Franco|José Mª Franco;Marcos Maximiliano Cantera Mora|Maximiliano Cantero;Luis Gorocito Resende|Luis Gorosito;Pablo Caballero Sebastiani|Pablo Sebastiani Caballero;Adolfo Justino Lima Camejo|Adolfo Lima;Gastón Otrera|Gastón Otreras;Lucas Cavallieri|Lucas Cavallini;Marcos Lyford|Marcos Lyford-Pyke;Ignacio María González Gatti|Ignacio Mª González Gatti;Thiago Borba Silva|Thiago Borbas Silva;Maximiliano Silveira Cabo|Maximiliano Silvera Cabo;Luciano Boggi Albín|Luciano Boggio Albín;Paulo Afonso da Rocha Júnior 'Juninho'|Paulo Alfonso Da Rocha Júnior "Juninho";Facundo Pírez González|Facundo Píriz González;Marcos Maximiliano Cantera Mora|Marcos Maximiliano Mora Cantera;Matías Fonsec|Matías Fonseca;Leonardo Coelho Henriques|Leonardo Henriques Coelho;Franco López Taborda|Franco Taborda López;Haibrany Ruiz Díaz Minervino|Haibrany Ruiz-Díaz Minervino;Washington Eduardo Darias Lafuente|Washington Eduardo Lafuente Darias;Sebastián Fernández Miglierina|Sebastián Fernández Presa;Gerardo Agustín Rodríguez Rosano|Germán Agustín Rodríguez Serrano;Abel Hernández Platero|Abel Hernández Plátano;Juan Ignacio Ramírez Polero|Juan Ignacio Ramírez Saravia;Maicol Cabrera Gaitán|Máicol Cabrera Galain'''
+UNIR='''Francisco 'Xisco' Jiménez Tejada|Xisco Jiménez Tejada;'Xisco' Jiménez Tejada|Xisco Jiménez Tejada;'Xisco' Ximénez Tejada|Xisco Jiménez Tejada;Xisco' Jiménez Tejada|Xisco Jiménez Tejada;Edinson Torres|Edison Torres;Alexander Castro|Alexis Castro;Rodrigo Bentancourt Morales|Ruben Bentancourt Morales;Diego Rolín|Alexis Rolín;Luciano Cardinale|Luciano Cardinali;Mauro Geovguezian|Mauro Gueovgezian;Mauro Gueovgezian|Mauro Guevgeozian;José María Franco|José Mª Franco;Marcos Maximiliano Cantera Mora|Maximiliano Cantero;Luis Gorocito Resende|Luis Gorosito;Pablo Caballero Sebastiani|Pablo Sebastiani Caballero;Adolfo Justino Lima Camejo|Adolfo Lima;Gastón Otrera|Gastón Otreras;Lucas Cavallieri|Lucas Cavallini;Marcos Lyford|Marcos Lyford-Pyke;Ignacio María González Gatti|Ignacio Mª González Gatti;Thiago Borba Silva|Thiago Borbas Silva;Maximiliano Silveira Cabo|Maximiliano Silvera Cabo;Luciano Boggi Albín|Luciano Boggio Albín;Paulo Afonso da Rocha Júnior 'Juninho'|Paulo Alfonso Da Rocha Júnior "Juninho";Facundo Pírez González|Facundo Píriz González;Marcos Maximiliano Cantera Mora|Marcos Maximiliano Mora Cantera;Matías Fonsec|Matías Fonseca;Leonardo Coelho Henriques|Leonardo Henriques Coelho;Franco López Taborda|Franco Taborda López;Haibrany Ruiz Díaz Minervino|Haibrany Ruiz-Díaz Minervino;Washington Eduardo Darias Lafuente|Washington Eduardo Lafuente Darias;Sebastián Fernández Miglierina|Sebastián Fernández Presa;Gerardo Agustín Rodríguez Rosano|Germán Agustín Rodríguez Serrano;Abel Hernández Platero|Abel Hernández Plátano;Juan Ignacio Ramírez Polero|Juan Ignacio Ramírez Saravia;Maicol Cabrera Gaitán|Máicol Cabrera Galain'''
 U={}
 def root(x):
     x=f(x)
@@ -40,13 +40,11 @@ def alias(r):
     a|=set(ALIAS.get(D[r],[]))
     return a
 # --- fama ---
-F3='Luis Suárez,Diego Forlán,Álvaro Recoba,Sebastián Abreu,Cristian Rodríguez,Darwin Núñez,Federico Valverde,Marcelo Zalayeta,Antonio Pacheco,Gonzalo Bergessio,Edinson Cavani,Diego Godín,Diego Lugano,Fernando Muslera,Ronald Araújo'.split(',')
-F2='''Sebastián Fernández,Gonzalo Castro,Leonardo Fernández,Juan Ignacio Ramírez,Santiago García,Emmanuel Gigliotti,Maximiliano Silvera,Nicolás López,Fabián Estoyanoff,Lucas Viatri,Walter Gargano,Facundo Torres,Agustín Álvarez,David Terans,Agustín Canobbio,Brian Rodríguez,Facundo Pellistri,Jonathan Rodríguez,Maximiliano Gómez,Nicolás de la Cruz,Giorgian de Arrascaeta,Gastón Pereiro,Diego Polenta,Iván Alonso,Hugo Silveira,Rodrigo Amaral,Matías Zunino,Matías Viña,Carlos de Pena,Alexander Medina,Gastón Ramírez,Matías Arezo,Diego Rossi,Matías Britos,Juan Manuel Olivera,Mauricio Pereyra,Tabaré Viudez,Nicolás Lodeiro,Abel Hernández,Diego Laxalt,Joaquín Trasante,Bruno Damiani,Gabriel Báez,Yonatan Rodríguez,Diego Zabala,Alfonso Trezza,Gabriel Fernández,Ignacio Ramírez,Matías Aguirregaray,Darío Rodríguez,Sebastián Coates,Christian Oliva,Santiago Rodríguez,Andrés D'Alessandro,Franco Fagúndez,Guzmán Corujo,Joaquín Piquerez,Giovanni González,Luis Aguiar,Santiago Romero,Hernán Novick,Kevin Méndez,Nicolás Fonseca,Jaime Báez,Christian Stuani,Rodrigo Mora,Alejandro Martinuccio,Santiago Mele,Washington Aguerre,Maxi Gómez,Mauro Arambarri,Héctor Villalba,Camilo Mayada,Diego Hernández,Javier Cabrera,Eduardo Darias'''.replace('\n','').split(',')
-NF={N(x):60 for x in F3}|{N(x):28 for x in F2}
+MEM={N(n):int(l.split(':')[0]) for l in open('famas.txt') if l[0].isdigit() for n in l.split(':',1)[1].strip().split(', ')}
 fama=collections.Counter()
 for y,c,o,n,m,_ in ev:
-    fama[root(n)]+=(1.5 if c in('Nacional','Peñarol') else .7)*(1+(y-2010)/16)
-def pf(r): return NF.get(N(D[r]),0)+min(35,fama[r]**.8)
+    fama[root(n)]+=(1.5 if c in('Nacional','Peñarol') else .5)*(1+(y-2010)/16)
+def pf(r): return MEM.get(N(D[r]),min(33,8+fama[r]))
 def niveles(items):
     """items: [(nombre, alias, puntaje)] -> [[nombre,nivel,alias]] con un solo Marichal"""
     u={}
@@ -60,8 +58,19 @@ def niveles(items):
         t=4 if i==n-1 else 0 if i<c[0] else 1 if i<c[1] else 2 if i<c[2] else 3
         a=sorted({x for x in a if N(x)!=N(k)});out.append([k,t]+([a] if a else []))
     return out
-def dejug(cont,peso=2):
-    return niveles([(D[r],alias(r),pf(r)+peso*g) for r,g in cont.items()])
+MOM={}  # goles que se recuerdan más que quien los hizo: {tema: {nombre: puntos extra}}
+def dejug(cont,tema=None):
+    """Nivel según cuánto se recuerda al jugador (famas.txt) + 3 por cada gol extra en esa consigna. Un Marichal: el menos recordado."""
+    e=MOM.get(tema,{});F=lambda r,g:pf(r)+min(15,3*(g-1))+e.get(D[r],0)
+    L=sorted(((F(r,g),D[r],r) for r,g in cont.items()),key=lambda x:(-x[0],x[1]));n=len(L)
+    # umbrales fijos, con topes para que siempre haya de todos los niveles y no sobren los fáciles
+    c=[];p=0
+    for u,lo,hi in((75,.08,.25),(57,.24,.5),(36,.5,.82)):
+        k=sum(x[0]>=u for x in L);p=min(max(k,round(n*lo),p+1),max(round(n*hi),p+1),n-4+len(c));c.append(p)
+    out=[]
+    for i,(_,k,r) in enumerate(L):
+        a=sorted({x for x in alias(r) if N(x)!=N(k)});out.append([k,4 if i==n-1 else sum(i>=x for x in c)]+([a] if a else []))
+    return out
 Q=[]
 def add(id,tipo,q,r,nota=''):
     assert len(r)>=7,(id,len(r));Q.append(dict(id=id,tipo=tipo,q=q,r=r,**({'nota':nota} if nota else {})))
