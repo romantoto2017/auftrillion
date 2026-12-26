@@ -73,6 +73,7 @@ def lista(id,tipo,q,f,nota='',ent=()): # f: "Nombre=alias|alias, ..."
     add(id,tipo,q,niveles([(x.split('=')[0],x.split('=')[1].split('|') if '=' in x else [],len(L)-i) for i,x in enumerate(L)]),nota,ent)
 exec(open('sel2.py').read())
 exec(open('listas.py').read())
+exec(open('mas.py').read())
 
 def calendario(seed):
     rnd=random.Random(seed);P=collections.defaultdict(list)
@@ -85,13 +86,13 @@ def calendario(seed):
             # el tipo que va más atrasado respecto de lo que le queda por repartir, sin repetir club ni pasar de 3 del mismo
             ops=[]
             for t,v in P.items():
-                if not v or hoyn[t]>=(1 if t in('dt','clasico','historia') else 3 if t in('grande','seleccion') else 2):continue
+                if not v or hoyn[t]>=(1 if t in('dt','clasico','historia','nombre','tres','otra') else 3 if t in('grande','seleccion') else 2):continue
                 c=next((q for q in v if not q['ent']&ent and (not q['ent']&prev or t in('dt','seleccion'))),None) or next((q for q in v if not q['ent']&ent),None)
                 if c:ops.append((len(v)/(n-d)-hoyn[t]+rnd.random()*.2,t,c))
             if not ops:break
             _,t,c=max(ops,key=lambda o:o[0]);P[t].remove(c);hoy.append(c);hoyn[t]+=1;ent|=c['ent']
         if len(hoy)<7:break
-        orden={'crack':0,'grande':0,'seleccion':0,'clasico':.5,'jugada':1,'clubes':1,'rival':1.2,'historia':1.5,'dt':2}
+        orden={'crack':0,'junto':.8,'nombre':1.2,'cruce':1.2,'tres':.5,'otra':1,'grande':0,'seleccion':0,'clasico':.5,'jugada':1,'clubes':1,'rival':1.2,'historia':1.5,'dt':2}
         hoy.sort(key=lambda q:orden[q['tipo']]+rnd.random()*1.5);dias.append(hoy)
     return dias
 if __name__=='__main__':
@@ -99,13 +100,17 @@ if __name__=='__main__':
     if len(sys.argv)>1 and sys.argv[1]!='export':
         for q in Q:
             if q['tipo']==sys.argv[1]:print('\n##',q['id'],len(q['r']),q['q'],'\n',' ; '.join(f"{a[0]}{a[1]}" for a in q['r']))
-    print(len(Q),collections.Counter(q['tipo'] for q in Q))
-    dias=max((calendario(s) for s in range(12)),key=len);print(len(dias),'días')
+    # Lo que ya está publicado no se toca: las consignas nuevas se agregan en días enteros al final.
+    BANCO='../../data/preguntas.js';viejo=[l.rstrip(',\n') for l in open(BANCO) if l.startswith('{')]
+    usadas={json.loads(l)['id'] for l in viejo}
+    assert len({q['id'] for q in Q})==len(Q),[k for k,n in collections.Counter(q['id'] for q in Q).items() if n>1]
+    Q[:]=[q for q in Q if q['id'] not in usadas]
+    print(len(Q),'nuevas',collections.Counter(q['tipo'] for q in Q))
+    dias=max((calendario(s) for s in range(60)),key=len);print(len(dias),'días nuevos')
     for d in dias[:4]:print([q['id'] for q in d])
     if sys.argv[1:]==['export']:
         out=[{k:v for k,v in q.items() if k!='ent' and v} for d in dias for q in d]
-        assert len({q['id'] for q in out})==len(out)
         for q in out:
             t=[a[1] for a in q['r']];assert t.count(4)==1 and set(t)=={0,1,2,3,4},q['id'];assert len({N(a[0]) for a in q['r']})==len(t),q['id']
         J=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':'))
-        open('../../data/preguntas.js','w').write('// Generado por tools/banco. Cada 7 preguntas es un día; [nombre, nivel 0-4, alias]. Para sumar, agregar al final.\nexport const PREGUNTAS = [\n'+',\n'.join(J(q) for q in out)+'\n];\n')
+        open(BANCO,'w').write('// Generado por tools/banco. Cada 7 preguntas es un día; [nombre, nivel 0-4, alias]. Para sumar, agregar al final.\nexport const PREGUNTAS = [\n'+',\n'.join(viejo+[J(q) for q in out])+'\n];\n')

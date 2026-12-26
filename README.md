@@ -22,8 +22,8 @@ node --test tests/logica.test.mjs
 - `data/hinchada.js` y `assets/audio/`: los cantitos. Para poner los tuyos, copiá el mp3 y sumalo a la lista con su peso (hoy Nacional suena el 75% de las veces).
 - `data/clubes.js`: los clubes de cada división. Hay que actualizarlo una vez por año.
 - `tools/sprites.py`: pasa las imágenes de `fuentes/` a pixel art.
-- `tools/banco/`: genera el banco (`cd tools/banco && python3 gen2.py export`). Ojo: reordena todos los días; si lo corrés, cambiá `PARTIDA` en `app.js` para que no se mezclen las partidas guardadas.
-- `tools/banco/famas.txt`: qué tan recordado es cada jugador, de 0 a 100. **Acá se corrige el puntaje.**
+- `tools/banco/`: genera consignas (`cd tools/banco && python3 gen2.py export`). Las nuevas (`mas.py`) se agregan en días enteros al final; las publicadas no se tocan.
+- `tools/banco/famas.txt`: qué tan recordado es cada jugador, de 0 a 100. **Acá se corrige el puntaje** de las consignas nuevas; las publicadas se corrigen en `data/preguntas.js`.
 
 El nivel de cada respuesta sale de `famas.txt`, puesto a mano, más ajustes para algunas consignas (por ejemplo, los clásicos). No sale de votos. El menos recordado de cada consigna es el Marichal. Los porcentajes de la pantalla final también son estimados.
 

@@ -248,7 +248,7 @@ function jugar(dia) {
     <div class="tiempo" aria-hidden="true"><i></i></div>
     <h2 class="consigna">${palabras(q.q)}</h2>
     <form class="patear"><input id="resp" aria-label="Tu respuesta" placeholder="Tu respuesta" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="60"><button>Patear</button></form>
-    <p id="aviso" role="alert"></p>
+    <p id="aviso" role="alert"></p><div id="elegir"></div>
     ${p.silbato ? '' : `<button class="chico" id="silbato">Silbato: +${SILBATO} s</button>`}`, 'consignas');
   volumen(.14);
   const input = $('#resp'), aviso = $('#aviso'), reloj = $('#reloj');
@@ -267,16 +267,30 @@ function jugar(dia) {
   $('form', app).onsubmit = (e) => {
     e.preventDefault();
     if (!input.value.trim() || Date.now() >= p.fin) return;
-    const r = buscar(input.value, q.r);
-    if (r && !r.ambigua) return cerrar([q.r[r.i][1], r.i]);
-    aviso.textContent = r ? 'Hay más de uno con ese apellido. Poné el nombre también.' : 'Afuera. Esa no está en la lista, probá otra.';
+    const r = buscar(input.value, q.r), patear = (i) => { if (Date.now() < p.fin) { input.value = q.r[i][0]; cerrar([q.r[i][1], i]); } };
+    if (r?.i >= 0) return patear(r.i);
+    aviso.textContent = r ? '' : 'Afuera. Esa no está en la lista, probá otra.';
+    opciones($('#elegir'), r, q, input.value.trim(), patear);
     if (!r) { nota(160, 120); input.classList.remove('mal-tiro'); void input.offsetWidth; input.classList.add('mal-tiro'); }
-    input.select();
+    if (!r || !matchMedia('(pointer: coarse)').matches) input.select(); // select() volvería a abrir el teclado
   };
+  input.oninput = () => { aviso.textContent = ''; $('#elegir').innerHTML = ''; };
   const sil = $('#silbato');
   if (sil) sil.onclick = () => { if (Date.now() >= p.fin) return; p.silbato = true; p.fin += SILBATO * 1000; guardar(PARTIDA + dia, p); nota(1400, 1400, 1700); sil.remove(); contar(); correr(); input.focus();
     const c = reloj.getBoundingClientRect(); chispas(c.left + c.width / 2, c.top + 26, 14, ['#ffb81c', '#fff'], .7);
     if (!quieto.matches) reloj.animate([{ transform: 'scale(1.5)' }, { transform: 'none' }], { duration: 420, easing: REBOTA }); };
+}
+
+/** Panel para elegir entre homónimos o corregir un nombre mal escrito. `usar(i)` recibe la respuesta elegida. */
+function opciones(caja, r, q, escrito, usar) {
+  const ids = r?.varios || r?.quizas || [];
+  caja.innerHTML = ids.length ? `<div class="opciones" role="group" aria-label="${r.varios ? '¿Cuál de estos?' : '¿No querrás decir?'}"><h3>${r.varios ? '¿Cuál de estos?' : '¿No querrás decir…?'}</h3>
+    ${ids.map((i) => `<button type="button" data-i="${i}">${q.r[i][0]}</button>`).join('')}${r.quizas ? '<p>Pusiste <s></s></p>' : ''}</div>` : '';
+  if (r?.quizas) $('s', caja).textContent = escrito; // textContent: lo que escribe el jugador nunca va como HTML
+  caja.querySelectorAll('button').forEach((b) => { b.onclick = () => usar(+b.dataset.i); });
+  if (!ids.length) return;
+  if (matchMedia('(pointer: coarse)').matches) document.activeElement?.blur(); // cierra el teclado, que si no tapa el panel
+  caja.firstElementChild.scrollIntoView({ block: 'nearest' });
 }
 
 const yo = (pts, pos, cl = 'fila yo') => `<div class="${cl}"><span>${pos}</span>${ESCUDO_VOS}<b>Yo</b><span>${pts}</span></div>`;
@@ -448,9 +462,10 @@ function final(dia) {
   };
   app.querySelectorAll('.otra').forEach((inp) => {
     inp.oninput = () => {
-      const q = qs[inp.dataset.i], r = inp.value.trim().length > 2 ? buscar(inp.value, q.r) : null, v = inp.nextElementSibling;
-      v.className = 'veredicto' + (r && !r.ambigua ? ' t' + q.r[r.i][1] : '');
-      v.textContent = inp.value.trim().length < 3 ? '' : !r ? 'No está en la lista.' : r.ambigua ? 'Hay más de uno, poné el nombre.' : `${q.r[r.i][0]}: ${NIVELES[q.r[r.i][1]].nombre}, ${NIVELES[q.r[r.i][1]].pts} pts`;
+      const q = qs[inp.dataset.i], t = inp.value.trim(), r = t.length > 2 ? buscar(t, q.r) : null, v = inp.nextElementSibling, n = r?.i >= 0 ? q.r[r.i][1] : -1;
+      v.className = 'veredicto' + (n >= 0 ? ' t' + n : '');
+      v.textContent = t.length < 3 ? '' : !r ? 'No está en la lista.' : n >= 0 ? `${q.r[r.i][0]}: ${NIVELES[n].nombre}, ${NIVELES[n].pts} pts` : '';
+      if (r && n < 0) opciones(v, r, q, t, (i) => { inp.value = q.r[i][0]; inp.oninput(); inp.focus(); });
     };
   });
   const reloj = () => { const s = Math.max(0, Math.floor((finDelDia(hoy()) - Date.now()) / 1000)); $('#falta').textContent = [s / 3600, s / 60 % 60, s % 60].map((x) => String(Math.floor(x)).padStart(2, '0')).join(':'); };
@@ -459,7 +474,7 @@ function final(dia) {
 
 function repaso(q, [n, idx], i) {
   return `<details><summary>${icono(n)}<div>${consigna(q.q)}<b>${n < 0 ? 'Sin respuesta' : q.r[idx][0]}</b></div><span class="t${n}">${n < 0 ? 0 : NIVELES[n].pts}</span></summary>
-    <input class="otra" data-i="${i}" aria-label="¿Pensaste otra?" placeholder="¿Pensaste otra?" autocomplete="off"><p class="veredicto" role="status"></p>
+    <input class="otra" data-i="${i}" aria-label="¿Pensaste otra?" placeholder="¿Pensaste otra?" autocomplete="off"><div class="veredicto" role="status"></div>
     ${[4, 3, 2, 1, 0].map((t) => { const l = q.r.map((r, j) => [r, j]).filter(([r]) => r[1] === t); return l.length ? `<div class="grupo t${t}"><header>${icono(t)}<h3>${NIVELES[t].nombre}</h3><span>${NIVELES[t].pts}</span></header><div class="chips">${l.map(([r, j]) => `<span class="${j === idx ? 'mia' : ''}">${r[0]}</span>`).join('')}</div>${t === 4 && q.nota ? `<p class="nota">${q.nota}</p>` : ''}</div>` : ''; }).join('')}</details>`;
 }
 

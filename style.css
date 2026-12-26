@@ -97,6 +97,15 @@ summary::after{content:'+';font-size:28px;color:var(--suave)}details[open] summa
 .dorado #mascota img{filter:drop-shadow(0 0 9px #ffb81cb0)}
 @keyframes salto{from{transform:translateY(0) scale(1.05,.94)}to{transform:translateY(-12px) rotate(3deg)}}
 @keyframes trote{50%{object-position:100% 0}}
+/* panel de homónimos y de nombres mal escritos */
+.opciones{background:var(--panel);border:2px solid var(--sol);border-radius:7px;padding:12px;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;max-height:46vh;overflow-y:auto;color:var(--txt);animation:entra 200ms var(--out) both}
+#aviso:empty{min-height:0}
+#mascota{transition:opacity 200ms ease}body:has(.opciones) #mascota{opacity:.2}
+.opciones h3,.opciones p{flex-basis:100%;margin:0}
+.opciones h3{font-size:22px}
+.opciones button{background:var(--txt);color:#0b1833;border-radius:6px;min-height:44px;padding:4px 14px;font-size:22px;text-align:left}
+.opciones s{color:#ffb4ab;overflow-wrap:anywhere}
+
 /* ---------- movimiento ----------
    Una sola entrada por pantalla, solo transform/opacity/clip-path. Lo lindo de verdad se guarda para el resultado. */
 @keyframes entra{from{opacity:0;transform:translateY(14px)}}

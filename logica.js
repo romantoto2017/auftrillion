@@ -22,39 +22,39 @@ export const preguntasDe = (dia, banco) =>
 export const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
+// Cambiar, sacar, poner o dar vuelta dos letras vecinas cuenta como un error.
 function distancia(a, b) {
-  let fila = Array.from({ length: b.length + 1 }, (_, i) => i);
-  for (let i = 1; i <= a.length; i++) {
-    const nueva = [i];
-    for (let j = 1; j <= b.length; j++)
-      nueva[j] = Math.min(fila[j] + 1, nueva[j - 1] + 1, fila[j - 1] + (a[i - 1] !== b[j - 1]));
-    fila = nueva;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] !== b[j - 1]));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
   }
-  return fila[b.length];
+  return d[a.length][b.length];
 }
+// La primera letra tiene que sonar igual: si no, "Suárez" valdría por "Juárez".
+const SUENA = { b: 'v', c: 's', z: 's', k: 'c', q: 'c', g: 'j' };
+const arranca = (a, b) => a[0] === b[0] || (SUENA[a[0]] || a[0]) === (SUENA[b[0]] || b[0]) || a.replace(/^h/, '')[0] === b.replace(/^h/, '')[0];
 
-/** respuestas: [nombre, nivel, alias?[]]. Devuelve {i} | {ambigua:true} | null */
+/** respuestas: [nombre, nivel, alias?[]]. Devuelve {i} si acertó, {varios:[i…]} si le sirve a más de uno, {quizas:[i…]} si parece mal escrito, o null */
 export function buscar(texto, respuestas) {
   const t = norm(texto);
   if (t.length < 2) return null;
   const completas = respuestas.map(([n, , al = []]) => [n, ...al].map(norm));
   const exacta = completas.findIndex(([n]) => n === t);
   if (exacta >= 0) return { i: exacta };
-  const decidir = (ids) => ids.length === 1 ? { i: ids[0] } : ids.length ? { ambigua: true } : null;
-  // Apodo, nombre completo o cualquier final del nombre ("De la Cruz", "Cruz"). Si le sirve a más de uno, pide precisar.
+  // Apodo, nombre completo o cualquier final del nombre ("De la Cruz", "Cruz").
   const finales = completas.map(([n]) => n.split(' ').map((_, i, p) => p.slice(i).join(' ')));
   const ids = completas.flatMap((c, i) => c.includes(t) || finales[i].includes(t) ? [i] : []);
-  if (ids.length) return decidir(ids);
-  // Errores de tipeo. La primera letra tiene que coincidir: si no, "Suárez" valdría por "Juárez".
-  const tope = t.length >= 9 ? 2 : t.length >= 5 ? 1 : 0;
+  if (ids.length) return ids.length === 1 ? { i: ids[0] } : { varios: ids };
+  const tope = t.length >= 12 ? 3 : t.length >= 8 ? 2 : t.length >= 4 ? 1 : 0;
   if (!tope || /\d/.test(t)) return null;
   let mejor = tope + 1, cerca = [];
   completas.forEach((c, i) => {
-    const d = Math.min(...[...c, ...finales[i]].filter((k) => k[0] === t[0] && Math.abs(k.length - t.length) <= tope)
-      .map((k) => distancia(t, k)), Infinity);
+    const d = Math.min(...[...c, ...finales[i]].filter((k) => arranca(k, t) && Math.abs(k.length - t.length) <= tope).map((k) => distancia(t, k)), Infinity);
     if (d < mejor) { mejor = d; cerca = [i]; } else if (d === mejor && d <= tope) cerca.push(i);
   });
-  return decidir(cerca);
+  return cerca.length ? { quizas: cerca } : null;
 }
 
 // Cada división arranca donde termina la anterior. 700 (siete Marichales) es la única forma de salir campeón de América.

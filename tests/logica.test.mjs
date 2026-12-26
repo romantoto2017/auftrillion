@@ -24,9 +24,9 @@ test('criterio: se puntúa por lo recordado que es el jugador y no se piden juga
   assert.equal(nivel('clasico-2023', 'José Neris'), 4);
   assert.equal(nivel('gol-penarol-2024', 'Damián García'), 2);
   for (const { id } of PREGUNTAS) {
-    assert.doesNotMatch(id, /^(le-hizo-a|goleadores|historico|temporadas|cinco-clubes|mas-de)/);
-    if (id.startsWith('gol-')) assert.match(id, /^gol-(nacional|penarol)-|^gol-(danubio-2014|liverpool-2023)$/);
-    if (/^(penal|doblete|seguidas|clasico-\D|7-goles)/.test(id)) assert.match(id, /nacional|penarol|historico/);
+    assert.doesNotMatch(id, /^(le-hizo-a(?!-dos)|goleadores|historico|temporadas|cinco-clubes|mas-de)/);
+    if (id.startsWith('gol-') && !id.startsWith('gol-unico-')) assert.match(id, /^gol-(nacional|penarol)-|^gol-(danubio-2014|liverpool-2023)$/);
+    if (/^(gol-unico|penal|doblete|seguidas|clasico-\D|7-goles|3-goles|goleada|nuevos-[np]|saltadas|junto-a|otra-camiseta|le-hizo-a-dos)/.test(id)) assert.match(id, /nacional|penarol|historico/);
   }
 });
 test('escribir el nombre tal cual siempre acierta esa respuesta', () => {
@@ -37,10 +37,14 @@ test('buscar: tildes, apellido, tipeo, ambiguos y errores', () => {
   assert.deepEqual(buscar('suarez', r), { i: 0 });
   assert.deepEqual(buscar('LUCHO', r), { i: 0 });
   assert.deepEqual(buscar('De La Cruz', r), { i: 1 });
-  assert.deepEqual(buscar('suares', r), { i: 0 });
+  assert.deepEqual(buscar('suares', r), { quizas: [0] });
   assert.deepEqual(buscar('cebolla', r), { i: 3 });
-  assert.deepEqual(buscar('rodriguez', r), { ambigua: true });
-  assert.deepEqual(buscar('gomez', r), { ambigua: true });
+  assert.deepEqual(buscar('rodriguez', r), { varios: [2, 3] });
+  assert.deepEqual(buscar('gomez', r), { varios: [5, 6] });
+  assert.deepEqual(buscar('rodrigez', r), { quizas: [2, 3] });
+  assert.deepEqual(buscar('zuarez', r), { quizas: [0] });
+  assert.deepEqual(buscar('Suraez', r), { quizas: [0] });
+  assert.deepEqual(buscar('bentancurt', [['Ruben Bentancourt', 0], ['Rodrigo Bentancur', 1]]), { quizas: [0, 1] });
   assert.equal(buscar('juarez', r), null);
   assert.equal(buscar('x', r), null);
   assert.equal(buscar('messi', r), null);

@@ -62,7 +62,8 @@ MOM={}  # goles que se recuerdan más que quien los hizo: {tema: {nombre: puntos
 def dejug(cont,tema=None):
     """Nivel según cuánto se recuerda al jugador (famas.txt) + 3 por cada gol extra en esa consigna. Un Marichal: el menos recordado."""
     e=MOM.get(tema,{});F=lambda r,g:pf(r)+min(15,3*(g-1))+e.get(D[r],0)
-    L=sorted(((F(r,g),D[r],r) for r,g in cont.items()),key=lambda x:(-x[0],x[1]));n=len(L)
+    L=sorted(((F(r,g),D[r],r) for r,g in cont.items()),key=lambda x:(-x[0],x[1]))
+    L=[x for i,x in enumerate(L) if x[1] not in {y[1] for y in L[:i]}];n=len(L) # homónimos: queda uno
     # umbrales fijos, con topes para que siempre haya de todos los niveles y no sobren los fáciles
     c=[];p=0
     for u,lo,hi in((75,.08,.25),(57,.24,.5),(36,.5,.82)):
