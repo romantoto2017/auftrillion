@@ -1,0 +1,2166 @@
+{{Ficha de campeonato
+| nombre        = Campeonato Uruguayo<br /> 2011-2012
+| imagen        = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_tamaño = 200x200px
+| imagen_pie    = 
+| deporte       = Fútbol
+| ubicación     = {{Uruguay}}
+| fecha         = 13 de agosto de 2011<br />16 de junio de 2012
+| edición       = CVIII
+| participantes = 16 equipos
+| primero       = [[Archivo:Bandera_del_Club_Nacional_de_Football.svg|20px|border]] '''[[Club Nacional de Football|Nacional]]'''
+| segundo       = [[Archivo:Bandera-club-atletico-penarol.png|20px|border]] [[Club Atlético Peñarol|Peñarol]]
+| est_nombre1   = Goleador
+| est1          = {{bandera|Australia}} [[Richard Porta]] (17 goles)<br />([[Club Nacional de Football|Nacional]])
+| goles         = 189
+| Ascendidos    = {{AUF|Rentistas}}<br /> {{AUF|Cerrito}}<br /> {{AUF|Cerro Largo}}<br />
+| Descendidos   = {{AUF|Central Español}}<br /> {{AUF|Tacuarembó}}<br /> {{AUF|Miramar Misiones}}<br />
+| anterior      = [[Campeonato Uruguayo de Primera División 2010-11|Campeonato Uruguayo<br />2010-11]]
+| siguiente     = [[Campeonato Uruguayo de Primera División 2012-13|Campeonato Uruguayo<br />2012-13]]
+}}
+
+El '''[[Primera División Profesional de Uruguay|Campeonato Uruguayo]] 2011-12''' fue el 108° torneo de [[Primera División Profesional de Uruguay|primera división]] del [[fútbol uruguayo]] organizado por la [[Asociación Uruguaya de Fútbol|AUF]], correspondiente al año 2012.
+
+El torneo empezó a disputarse el sábado 13 de agosto de 2011. El Campeonato Uruguayo se denominó ''“Uruguay Campeón de América Argentina 2011”''. El Torneo Apertura llevó el nombre de ''“Juan José Tuduri”'', expresidente del [[Club Atlético River Plate (Uruguay)|Club Atlético River Plate]], mientras que el Torneo Clausura llevó el nombre de ''“[[Carlos Gardel]]”'', famoso cantor de tangos rioplatense.<ref>{{Cita web |url=http://www.ultimasnoticias.com.uy/Edicion-UN/articulos/prints-2011jun25/dep04.html |título=Copia archivada |fechaacceso=25 de junio de 2011 |fechaarchivo=28 de junio de 2011 |urlarchivo=https://web.archive.org/web/20110628015647/http://www.ultimasnoticias.com.uy/Edicion-UN/articulos/prints-2011jun25/dep04.html |deadurl=yes }}</ref>
+
+El [[Club Nacional de Football]] fue el campeón, por segundo año consecutivo, en similar definición al [[Campeonato Uruguayo de Primera División 2010-11|torneo anterior]]. Nuevamente, derrotó 1:0 a [[Defensor Sporting]] en la definición del torneo aprovechando la ventaja de ser el ganador de la Tabla Anual. El [[Director técnico|entrenador]] tricolor, el [[argentino]] [[Marcelo Gallardo]], se había retirado como futbolista en ese partido de la edición anterior, coronándose campeón consecutivamente como futbolista y entrenador.<ref>http://www.lr21.com.uy/deportes/1043744-el-muneco-gallardo-es-campeon-del-futbol-uruguayo-en-su-debut-como-entrenador</ref> Un técnico extranjero no salía campeón desde [[Dino Sani]] en [[Campeonato Uruguayo de Primera División 1979|1979]].<ref>http://deportes.terra.com.co/futbol/muneco-gallardo-campeon-del-futbol-uruguayo-en-su-debut-como-entrenador,40d5e5f9d5bf7310VgnVCM3000009acceb0aRCRD.html</ref>
+
+Por primera vez desde que se juega con este formato, un equipo que no participó de la definición fue el subcampeón de la competición, en este caso [[Club Atlético Peñarol|Peñarol]], debido a ser el segundo mejor colocado en la Tabla Anual. Esto motivó una discusión reglamentaria, pero la razón fue otorgada a los aurinegros.<ref>http://www.futbol.com.uy/notdeportes_171193_1.html</ref>
+
+== Equipos participantes ==
+
+=== Relevos temporada anterior ===
+{|width=100%
+|valign=top width=50%|
+{| align=center border=1 width=90% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ '''Ascensos'''
+|- bgcolor=#ACE1AF style="color:black;"
+!Club
+!Ascendido como
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{entró}}&nbsp;&nbsp;[[Club Atlético Rentistas|Rentistas]]||Campeón [[Segunda División Profesional de Uruguay|Segunda División]] [[Campeonato Uruguayo de Segunda División 2010-11|2010-11]]
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{entró}}&nbsp;&nbsp;[[Club Sportivo Cerrito|Cerrito]]||Subcampeón [[Segunda División Profesional de Uruguay|Segunda División]] [[Campeonato Uruguayo de Segunda División 2010-11|2010-11]]
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{entró}}&nbsp;&nbsp;[[Cerro Largo Futbol Club|Cerro Largo]]||Ganador playoffs [[Segunda División Profesional de Uruguay|Segunda División]] [[Campeonato Uruguayo de Segunda División 2010-11|2010-11]]
+|}
+|valign=top width=50%|
+{| align=center border=1 width=90% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ '''Descensos'''
+|- bgcolor=#FFCCCC style="color:black;"
+!Club
+!Descendido como
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{salió}}&nbsp;&nbsp;[[Central Español Fútbol Club|Central Español]]||14° [[Campeonato Uruguayo de Primera División 2010-11#Tabla del descenso|Tabla del descenso 2010-11]]
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{salió}}&nbsp;&nbsp;[[Tacuarembó Fútbol Club|Tacuarembó]]||15° [[Campeonato Uruguayo de Primera División 2010-11#Tabla del descenso|Tabla del descenso 2010-11]]
+|- style="text-align:center;"
+|style="text-align:left;"|&nbsp;{{salió}}&nbsp;&nbsp;[[Club Sportivo Miramar Misiones|Miramar Misiones]]||16° [[Campeonato Uruguayo de Primera División 2010-11#Tabla del descenso|Tabla del descenso 2010-11]]
+|}
+|}
+
+=== Datos de los equipos ===
+''Notas: todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]], [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Las fechas de fundación de los equipos son las declaradas por los propios clubes implicados.<ref>Existe [[Decanato en el fútbol uruguayo|controversia]] en la fecha de fundación del [[Club Atlético Peñarol]] en virtud de la continuidad o no del club con el [[Central Uruguay Railway Cricket Club]]. La posición oficial del club asume un cambio de nominación del antiguo club fundado el 28 de septiembre de 1891. La otra posición figura a Peñarol como un club original fundado el 13 de diciembre de 1913. Por su parte, las fechas de fundación de [[Central Español Fútbol Club|Central]], [[Defensor Sporting Club|Defensor]] y [[Centro Cultural y Deportivo El Tanque Sisley|El Tanque]] referencian a la fundación original del equipo de fútbol y no toman en cuenta las futuras fusiones con otras entidades que estos clubes sufrieron.</ref> La columna "estadio" refleja el estadio dónde el equipo más veces oficia de local en sus partidos, pero no indica que el equipo en cuestión sea propietario del mismo.<ref>El estadio presentado en exclusividad por el [[Club Atlético Peñarol]] es el [[Estadio José Pedro Damiani|José Pedro Damiani]], pero en la práctica no disputa nunca sus partidos en ese estadio, arrendando el [[Estadio Centenario]] de propiedad municipal. Dicho estadio presentado en exclusividad no tiene vigentes las habilitaciones pertinentes. Por su parte, [[Cerro Largo Fútbol Club]] si presenta el [[Estadio Arquitecto Antonio Eleuterio Ubilla|Ubilla]] como su estadio exclusivo, pero es pertinente aclarar que no le pertenece, siendo propiedad municipal.</ref>''
+
+{| border="0" style="background:##f9f9f9" align="top" class="sortable wikitable" align="center"
+! width="150 px" style="background:#99CCFF; color:Black"|Club
+! width="90 px" style="background:#99CCFF; color:Black"|Ciudad
+! width="150 px" style="background:#99CCFF; color:Black"|Estadio
+! width="160 px" style="background:#99CCFF; color:Black"|Fundación
+! width="60 px" style="background:#99CCFF; color:Black"|[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temp.]]
+! width="90 px" style="background:#99CCFF; color:Black"|{{abreviación|Temp. cons.|Temporadas consecutivas}}
+! width="80 px" style="background:#99CCFF; color:Black"|Campeón
+! width="60 px" style="background:#99CCFF; color:Black"|[[Campeonato Uruguayo de Primera División 2010-11|2010-11]]
+|- align=center
+| align=left|'''[[Club Atlético Bella Vista|Bella Vista]]'''||[[Montevideo]]||align=left|[[Estadio Parque José Nasazzi|José Nasazzi]]||4 de octubre de 1920||52||2||1 vez||5
+|- align=center
+| align=left|'''[[Club Sportivo Cerrito|Cerrito]]'''||[[Montevideo]]||align=left|[[Estadio Parque Maracaná|Maracaná]]||28 de octubre de 1929||6||1||-||2 ([[Segunda División Profesional de Uruguay|SD]])
+|- align=center
+| align=left|'''[[Club Atlético Cerro|Cerro]]'''||[[Montevideo]]||align=left|[[Estadio Luis Tróccoli|Luis Tróccoli]]||1 de diciembre de 1922||66||5||-||6
+|- align=center
+| align=left|'''[[Cerro Largo Fútbol Club|Cerro Largo]]'''||[[Melo]]||align=left|[[Estadio Municipal "Arquitecto Antonio Eleuterio Ubilla"|Arquitecto Antonio Ubilla]]|||19 de noviembre de 2002||3||1||-||6 ([[Segunda División Profesional de Uruguay|SD]])
+|- align=center
+| align=left|'''[[Danubio Fútbol Club|Danubio]]'''||[[Montevideo]]||align=left|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]||1 de marzo de 1932||62||42||3 veces||8
+|- align=center
+| align=left|'''[[Defensor Sporting Club|Defensor Sporting]]'''||[[Montevideo]]||align=left|[[Estadio Luis Franzini|Luis Franzini]]||15 de marzo de 1913||85||47||4 veces||2
+|- align=center
+| align=left|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''||[[Montevideo]]||align=left|[[Estadio Víctor Della Valle|Della Valle]]||17 de marzo de 1955||3||2||-||9
+|- align=center
+| align=left|'''[[Centro Atlético Fénix|Fénix]]'''||[[Montevideo]]||align=left|[[Estadio Parque Capurro|Parque Capurro]]||7 de julio de 1916||30||3||-||4
+|- align=center
+| align=left|'''[[Liverpool Fútbol Club|Liverpool]]'''||[[Montevideo]]||align=left|[[Estadio Belvedere|Belvedere]]||15 de febrero de 1915||71||10||-||11
+|- align=center
+| align=left|'''[[Club Nacional de Football|Nacional]]'''||[[Montevideo]]||align=left|[[Estadio Gran Parque Central|Gran Parque Central]]||14 de mayo de 1899||107||107||44 veces||1
+|- align=center
+| align=left|'''[[Club Atlético Peñarol|Peñarol]]||[[Montevideo]]||align=left|[[Estadio Centenario|Centenario]]||28 de septiembre de 1891||106||85||46 veces||3
+|- align=center
+| align=left|'''[[Racing Club de Montevideo|Racing]]'''||[[Montevideo]]||align=left|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]||6 de abril de 1919||45||4||-||12
+|- align=center
+| align=left|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''||[[Montevideo]]||align=left|[[Estadio Olímpico de Montevideo|Olímpico]]||7 de enero de 1914||66||8||1 vez||14
+|- align=center
+| align=left|'''[[Club Atlético Rentistas|Rentistas]]'''||[[Montevideo]]||align=left|[[Estadio Complejo Rentistas|Complejo Rentistas]]||26 de marzo de 1933||23||1||-||1 ([[Segunda División Profesional de Uruguay|SD]])
+|- align=center
+| align=left|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''||[[Montevideo]]||align=left|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]||11 de mayo de 1932||63||8||-||13
+|- align=center
+| align=left|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''||[[Montevideo]]||align=left|[[Estadio Parque Alfredo Víctor Viera|Parque Viera]]||15 de agosto de 1902||95||12||3 veces||7
+|}
+
+{| border="0" cellpadding="5" cellspacing="0" align="center"
+|+'''Ubicación de los Estadios donde generalmente ofician de local los equipos'''
+|-
+! style="background:#99CCFF;" | Escala nacional
+! colspan="2" style="background:#99CCFF;" | Escala Montevideana
+|-
+| style="border-bottom:3px solid grey;" style="background:#DDDDDD;" | {{Etiqueta imagen inicio|imagen=Uruguay location map.svg|ancho=260|posición=left}}
+{{Etiqueta imagen pequeña|x=0.44|y=1.01|escala=260|texto=[[Archivo:Red pog.svg|8px]]<br /><center>'''Montevideo'''<br />(15 equipos)</center>}}
+{{Etiqueta imagen pequeña|x=0.79|y=0.51|escala=260|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Cerro Largo Fútbol Club|Cerro Largo]]</center>}}
+{{Etiqueta imagen fin}}
+| style="border-bottom:3px solid grey;" style="background:#DDDDDD;" |
+{{Etiqueta imagen inicio|imagen=Location map Uruguay Montevideo.png|ancho=350|posición=left
+}}
+{{Etiqueta imagen pequeña|x=0.19|y=0.69|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Rampla Juniors Fútbol Club|Rampla]]</center>}}
+{{Etiqueta imagen pequeña|x=0.16|y=0.57|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Cerro|Cerro]]</center>}}
+{{Etiqueta imagen pequeña|x=0.60|y=0.88|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Defensor Sporting Club|Defensor]]</center>}}
+{{Etiqueta imagen pequeña|x=0.63|y=0.68|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Nacional de Football|Nacional]]</center>}}
+{{Etiqueta imagen pequeña|x=0.67|y=0.75|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Peñarol|Peñarol]]*</center>}}
+{{Etiqueta imagen pequeña|x=0.57|y=0.38|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Sportivo Cerrito|Cerrito]]</center>}}
+{{Etiqueta imagen pequeña|x=0.605|y=0.04|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Rentistas|Rentistas]]</center>}}
+{{Etiqueta imagen pequeña|x=0.29|y=0.48|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.20|y=0.445|escala=270|texto=<center>[[Liverpool Fútbol Club|Liverpool]]</center>}}
+{{Etiqueta imagen pequeña|x=0.34|y=0.37|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Racing Club de Montevideo|Racing]]</center>}}
+{{Etiqueta imagen pequeña|x=0.375|y=0.51|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.39|y=0.515|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.385|y=0.495|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.43|y=0.47|escala=270|texto=<center>[[Montevideo Wanderers Fútbol Club|Wanderers]]</center>}}
+{{Etiqueta imagen pequeña|x=0.43|y=0.51|escala=270|texto=<center>[[Club Atlético Bella Vista|Bella Vista]]</center>}}
+{{Etiqueta imagen pequeña|x=0.43|y=0.55|escala=270|texto=<center>[[Club Atlético River Plate (Uruguay)|River]]</center>}}
+{{Etiqueta imagen pequeña|x=0.37|y=0.6|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Centro Atlético Fénix|Fénix]]</center>}}
+{{Etiqueta imagen pequeña|x=1.16|y=0.58|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque]]</center>}}
+{{Etiqueta imagen pequeña|x=0.78|y=0.38|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Danubio Fútbol Club|Danubio]]</center>}}
+| rowspan=2 style="border-bottom:3px solid grey;" style="background:#DDDDDD;" valign="top" |
+Solamente uno de los equipos participantes no pertenece a [[Montevideo]], y es el [[Cerro Largo Fútbol Club]], con sede en [[Melo]], a 387 kilómetros de distancia de la capital del país.
+
+De los equipos de Montevideo, solo [[Club Atlético Peñarol|Peñarol]] no oficia de local en su estadio propio y lo hace en el [[Estadio Centenario]], de propiedad municipal.
+|
+|}
+
+==== Entrenadores ====
+''(Entre paréntesis se señala la fecha del debut del nuevo entrenador)''
+{| border="0" style="background:##f9f9f9" align="top" class="wikitable" align="center"
+! width="150 px" style="background:#99CCFF; color:Black"|Club
+! width="180 px" style="background:#99CCFF; color:Black"|Entrenador Inicial
+! width="570 px" style="background:#99CCFF; color:Black"|Reemplazantes
+|-
+|'''[[Club Atlético Bella Vista|Bella Vista]]'''||{{bandera|URU}} [[Pablo Alonso (futbolista)|Pablo Alonso]]||{{bandera|URU}} [[Diego Alonso]] (6°Ap)
+|-
+|'''[[Club Sportivo Cerrito|Cerrito]]'''||{{bandera|URU}} [[Jorge Barrios]]||
+|-
+|'''[[Club Atlético Cerro|Cerro]]'''||{{bandera|URU}} [[Ricardo Ortiz]]||{{bandera|URU}} Hugo Parga (1&nbsp;°Cl) - {{bandera|URU}} Gabriel Camacho ([[Interinato|int]]-11&nbsp;°Cl)
+|-
+|'''[[Cerro Largo Fútbol Club|Cerro Largo]]'''||{{bandera|URU}} [[Danielo Núñez]]||
+|-
+|'''[[Danubio Fútbol Club|Danubio]]'''||{{bandera|URU}} [[Daniel Sánchez]]||
+|-
+|'''[[Defensor Sporting Club|Defensor Sporting]]'''||{{bandera|URU}} [[Pablo Repetto]]||{{bandera|URU}} [[Gustavo Díaz]] (1&nbsp;°Cl)
+|-
+|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''||{{bandera|URU}} [[Rubén Da Silva]]||{{bandera|URU}} [[Raúl Moller]] (4ºAp)
+|-
+|'''[[Centro Atlético Fénix|Fénix]]'''||{{bandera|URU}} [[Rosario Martínez]]||{{bandera|URU}} [[Lorenzo Carrabs]] (13&nbsp;°Cl)
+|-
+|'''[[Liverpool Fútbol Club|Liverpool]]'''||{{bandera|URU}} Diego Demarco<ref>{{Enlace roto|1=http://www.quenonino.com.uy/quenonino/tabid/37/idNoticia/41908/Liverpool/Default.aspx |2=http://www.quenonino.com.uy/quenonino/tabid/37/idNoticia/41908/Liverpool/Default.aspx |bot=InternetArchiveBot }}</ref>||{{bandera|URU}} [[Julio César Antúnez]] (9ºAp)
+|-
+|'''[[Club Nacional de Football|Nacional]]'''||{{bandera|ARG}} [[Marcelo Gallardo]]||
+|-
+|'''[[Club Atlético Peñarol|Peñarol]]'''||{{bandera|URU}} [[Gregorio Pérez]] (13ºAp)|| {{bandera|URU}} [[Jorge Gonçálvez]] ([[Interinato|int]]-2&nbsp;°Cl) - {{bandera|URU}} [[Jorge Da Silva]] (3&nbsp;°Cl) 4 clausura 7
+|-
+|'''[[Racing Club de Montevideo|Racing]]'''||{{bandera|URU}} Osvaldo Streccia||{{bandera|URU}} [[Jorge Giordano]] (1&nbsp;°Cl)
+|-
+|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''||{{bandera|URU}} Eduardo Del Capellán||{{bandera|URU}} [[Washington Fernando Araújo|Fernando Araújo]] ([[Interinato|int]]-12ºAp) - {{bandera|URU}} [[Eduardo Favaro]] (11&nbsp;°Cl)
+|-
+|'''[[Club Atlético Rentistas|Rentistas]]'''||{{bandera|URU}} Edgardo Arias||
+|-
+|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''||{{bandera|URU}} [[Guillermo Almada]]
+|-
+|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''||{{bandera|URU}} [[Daniel Carreño]]||{{bandera|URU}} [[Alfredo Arias (entrenador)|Alfredo Arias]] (1&nbsp;°Cl)
+|}
+
+== Sistema de disputa ==
+Los 16 equipos participantes disputarán dos torneos, ''Apertura'' y ''Clausura'', a fines de 2011 y principios de 2012 respectivamente. Ambos torneos serán en la modalidad de [[Sistema de todos contra todos|todos contra todos]] a una sola ronda. También se confeccionará una ''Tabla Anual'' que se calculará como la suma de las tablas de ambos torneos.
+
+=== Campeón uruguayo ===
+Para determinar el equipo que se consagrará campeón de la temporada, se jugarán una semifinal y dos posteriores finales, todas en caso de ser necesario. Primero se disputará un partido entre los campeones de los torneos cortos. El ganador de este partido se enfrentará al ganador de la ''Tabla Anual'' en una serie final de dos partidos. El ganador de la serie se determinará en primera instancia por puntos, luego por diferencia de goles; y en caso de permanecer empatados se procederá a disputar un alargue y penales en caso de mantenerse la paridad.
+
+Vale aclarar ciertas excepciones a estos procedimientos de disputa. En caso de que el mismo equipo obtenga los torneos ''Apertura'' y ''Clausura'', y por consiguiente la ''Tabla Anual'', se convertirá en el campeón uruguayo. También podría suceder que el ganador de la semifinal fuese el mismo equipo que el ganador de la ''Tabla Anual'', por lo que también así se consagraría automáticamente campeón.
+
+=== Clasificación a torneos continentales ===
+La clasificación a las distintas Copas Internacionales será de la siguiente manera:
+
+{|width=100%
+|valign=top width=50%|
+{| align=center border=1 width=80% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ [[Copa Libertadores 2013]]
+|-
+|Uruguay 1||Campeón uruguayo
+|-
+|Uruguay 2||Vicecampeón uruguayo
+|-
+|Uruguay 3||Mejor puesto ''Tabla Anual''<ref name="mejorubictabanual">Al referirse a los equipos mejor posicionados en la ''Tabla Anual'' se excluyen al campeón uruguayo (ya clasificado a la Copa Libertadores y Copa Sudamericana) y al vicecampeón uruguayo (ya clasificado a la Copa Libertadores). Ver {{cita web |url=http://www.auf.org.uy/Disputa%20de%20Torneo%20Uruguayo%202010-2011.pdf |título=Copia archivada |fechaacceso=20 de septiembre de 2010 |urlarchivo=https://web.archive.org/web/20110716055258/http://www.auf.org.uy/Disputa%20de%20Torneo%20Uruguayo%202010-2011.pdf |fechaarchivo=16 de julio de 2011 }}</ref>
+|}
+|valign=top width=50%|
+{| align=center border=1 width=80% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ [[Copa Sudamericana 2012]]
+|-
+|Uruguay 1||Campeón uruguayo
+|-
+|Uruguay 2||2° mejor puesto ''Tabla Anual''<ref name="mejorubictabanual" />
+|-
+|Uruguay 3||3° mejor puesto ''Tabla Anual''<ref name="mejorubictabanual" />
+|-
+|Uruguay 4||4° mejor puesto ''Tabla Anual''<ref name="mejorubictabanual" />
+|}
+|}
+
+En lo que se refiere a la Copa Sudamericana, el artículo 3 del reglamento en su último párrafo advierte que: "Si existiese un campeón de Torneo Apertura o Clausura, que no hubiese clasificado a la Copa Libertadores, automáticamente pasará a ocupar el No. 2 de la siguiente Copa Sudamericana."
+
+== Desarrollo ==
+
+=== Torneo Apertura "Juan José Tudurí" ===
+El Apertura consta de una ronda de todos contra todos que se disputa a partir del 13 de agosto hasta el 5 de diciembre. El ganador del mismo se clasificara para disputar la semifinal por el campeonato uruguayo contra el equipo que resulte ganador del Torneo Clausura.
+
+==== Posiciones ====
+{| align=center cellpadding="3" cellspacing="0" style="background: #F5FAFF; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=50%
+|- bgcolor=#006699 style="color:white;"
+!width=6% | Pos
+!width=40% align=left| Equipo
+!width=10% | Pts
+!width=6% | PJ
+!width=6% | PG
+!width=6% | PE
+!width=6% | PP
+!width=6% | GF
+!width=6% | GC
+!width=10% | Dif
+|- align=center bgcolor=#5FC366
+||1°||align=left|'''[[Club Nacional de Football|Nacional]]'''
+||'''32'''||15||9||5||1||30||11||+19
+|- align=center
+||2º||align=left|[[Danubio Fútbol Club|Danubio]]<ref name="patososa"/>
+||'''31'''||15||8||5||2||19||8||+11
+|- align=center
+||3º||align=left|[[Club Atlético Peñarol|Peñarol]]
+||'''30'''||15||9||3||3||30||12||+18
+|- align=center
+||4º||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]
+||'''28'''||15||8||4||3||22||17||+5
+|- align=center
+||5º||align=left|[[Cerro Largo Fútbol Club|Cerro Largo]]
+||'''27'''||15||8||3||4||18||16||+2
+|- align=center
+||6º||align=left|[[Defensor Sporting Club|Defensor Sporting]]
+||'''24'''||15||7||3||5||23||16||+7
+|- align=center
+||7º||align=left|[[Club Atlético Cerro|Cerro]]
+||'''24'''||15||7||3||5||17||12||+5
+|- align=center
+||8º||align=left|[[Liverpool Fútbol Club|Liverpool]]
+||'''19'''||15||6||1||8||17||18||-1
+|- align=center
+||9º||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+||'''18'''||15||5||3||7||15||23||-8
+|- align=center
+||10º||align=left|[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+||'''17'''||15||5||2||8||23||25||-2
+|- align=center
+||11º||align=left|[[Racing Club de Montevideo|Racing]]<ref name="patososa">Danubio empató 1-1 con Racing en el Torneo Apertura, pero se le dio el partido ganado a Danubio porque un tribunal de la AUF determinó que Racing incluyó en ese partido un jugador que tenía que cumplir un partido de suspensión. Se otorgaron los 3 puntos para la tabla a Danubio pero el resultado se mantiene 1-1.</ref>
+||'''17'''||15||4||6||5||20||23||-3
+|- align=center
+||12º||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+||'''16'''||15||5||1||9||16||22||-6
+|- align=center
+||13º||align=left|[[Centro Atlético Fénix|Fénix]]
+||'''16'''||15||4||4||7||15||22||-7
+|- align=center
+||14º||align=left|[[Club Atlético Rentistas|Rentistas]]
+||'''14'''||15||4||2||9||10||21||-11
+|- align=center
+||15º||align=left|[[Club Sportivo Cerrito|Cerrito]]
+||'''13'''||15||3||4||8||10||23||-13
+
+|- align=center
+||16º||align=left|[[Club Atlético Bella Vista|Bella Vista]]
+||'''10'''||15||3||1||11||9||25||-16
+|- align=center bgcolor=#006699 style="color:white;"
+|colspan=10|Última actualización: 4 de diciembre de 2011
+|}
+
+{| align=center border="1" style="background: #F5FAFF; border: gray solid 1px; border-collapse: collapse;"
+|-
+|bgcolor=#5FC366 style="width: 23px;"|
+|&nbsp;<small>Ganador del Torneo Apertura, avanza a la [[#Semifinal|Semifinal por el Campeonato]].
+|}
+
+==== Goleadores<ref name="Goleadores">{{cita web |url=http://www.soccerway.com/national/uruguay/primera-division/2011-2012/apertura///|título=Tabla final de Goleadores del Apertura en Soccerway|fechaacceso=29 de febrero de 2012}}</ref> ====
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=45%
+|- align=center bgcolor=#006699 style="color:white;"
+!width=44% align=left|Jugador
+!width=47% align=left|Equipo
+!width=9%|Goles
+|- bgcolor=#D0E7FF
+|'''{{bandera|Uruguay}} [[Marcelo Zalayeta]]'''||'''[[Club Atlético Peñarol|Peñarol]]'''||align=center|'''8'''
+|- bgcolor=#EBF5FF
+|{{bandera|Uruguay}} [[Emiliano Alfaro]]||[[Liverpool Fútbol Club|Liverpool]]||align=center|7
+|-
+|{{bandera|Uruguay}} [[Pablo Olivera]]||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|6
+
+|-
+|{{bandera|Brasil}} [[João Pedro Geraldino dos Santos Galvão|João Pedro]]||[[Club Atlético Peñarol|Peñarol]]||align=center|6
+|-
+|{{bandera|Uruguay}} [[Gonzalo Mastriani]]||[[Club Atlético Cerro|Cerro]]||align=center|6
+|-
+|{{bandera|Uruguay}} [[Richard Núñez]]||[[Rampla Juniors Fútbol Club|Rampla Juniors]]||align=center|6
+|-
+
+|}
+
+=== Torneo Clausura "Carlos Gardel" ===
+El Clausura consta de una ronda de todos contra todos. El ganador del mismo se clasificará para disputar la semifinal del campeonato uruguayo contra [[Club Nacional de Football|Nacional]] (equipo ganador del Torneo Apertura).
+
+==== Posiciones ====
+{| align=center cellpadding="3" cellspacing="0" style="background: #F5FAFF; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=50%
+|- bgcolor=#006699 style="color:white;"
+!width=6% | Pos
+!width=40% align=left| Equipo
+!width=10% | Pts
+!width=6% | PJ
+!width=6% | PG
+!width=6% | PE
+!width=6% | PP
+!width=6% | GF
+!width=6% | GC
+!width=10% | Dif
+|- align=center bgcolor=#5FC366
+||1°||align=left|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+||'''38'''||15||12||2||1||31||11||+20
+|- align=center
+||2º||align=left|[[Club Nacional de Football|Nacional]]
+||'''35'''||15||11||2||2||38||20||+18
+|- align=center
+||3º||align=left|[[Liverpool Fútbol Club|Liverpool]]
+||'''34'''||15||11||1||3||31||21||+10
+|- align=center
+||4º||align=left|[[Club Atlético Peñarol|Peñarol]]
+||'''32'''||15||10||2||3||41||18||+23
+|- align=center
+||5º||align=left|[[Cerro Largo Futbol Club|Cerro Largo]]
+||'''27'''||15||8||3||4||28||18||+10
+|- align=center
+||6º||align=left|[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+||'''24'''||15||7||3||5||26||25||+1
+|- align=center
+||7º||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]
+||'''22'''||15||6||4||5||28||23||+5
+|- align=center
+||8º||align=left|[[Danubio Fútbol Club|Danubio]]
+||'''21'''||15||5||6||4||18||18||0
+|- align=center
+||9º||align=left|[[Club Atlético Bella Vista|Bella Vista]]
+||'''20'''||15||6||2||7||19||21||-2
+|- align=center
+||10º||align=left|[[Racing Club de Montevideo|Racing]]
+||'''17'''||15||5||2||8||21||30||-9
+|- align=center
+||11º||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+||'''15'''||15||4||3||8||18||33||-15
+|- align=center
+||12º||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+||'''13'''||15||4||1||10||14||25||-11
+|- align=center
+||13º||align=left|[[Club Atlético Cerro|Cerro]]
+||'''12'''||15||3||3||9||18||25||-7
+|- align=center
+||14º||align=left|[[Club Sportivo Cerrito|Cerrito]]
+||'''11'''||15||2||5||8||14||29||-15
+|- align=center
+||15º||align=left|[[Centro Atlético Fénix|Fénix]]
+||'''9'''||15||1||6||8||18||25||-7
+|- align=center
+||16º||align=left|[[Club Atlético Rentistas|Rentistas]]
+||'''5'''||15||0||5||10||9||30||-21
+|- align=center bgcolor=#006699 style="color:white;"
+|colspan=10|Última actualización: 3 de junio de 2012 17:30([[GMT]]-3)
+|}
+
+{| align=center border="1" style="background: #F5FAFF; border: gray solid 1px; border-collapse: collapse;"
+|-
+|bgcolor=#5FC366 style="width: 23px;"|
+|&nbsp;<small>Ganador del Torneo Clausura, avanza a la [[#Semifinal|Semifinal por el Campeonato]].
+|}
+
+==== Goleadores<ref name="goleadoresclau">{{Enlace roto|1={{cita web|url=http://www.webdeportiva.com.uy/9146/clasico-de-goleadores////|título=Clásico de Goleadores en WDU|fechaacceso=14 de mayo de 2012}} |2=http://www.webdeportiva.com.uy/9146/clasico-de-goleadores//// |bot=InternetArchiveBot }}</ref> ====
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=45%
+|- align=center bgcolor=#006699 style="color:white;"
+!width=44% align=left|Jugador
+!width=47% align=left|Equipo
+!width=9%|Goles
+|- bgcolor=#D0E7FF
+|{{bandera|Australia}} {{bandera|Uruguay}} '''[[Richard Porta]]||'''[[Club Nacional de Football|Nacional]]||align=center|'''14
+|- bgcolor=#EBF5FF
+|{{bandera|Uruguay}} [[Diego Vera]]||[[Liverpool Fútbol Club|Liverpool]]||align=center|13
+|-
+|{{bandera|Uruguay}} [[Rino Lucas]]||[[Cerro Largo Fútbol Club|Cerro Largo]]||align=center|12
+|-
+|{{bandera|Uruguay}} [[Sebastián Taborda]] ||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|11
+|-
+|{{bandera|Uruguay}} [[Nicolás Olivera]]||[[Defensor Sporting Club|Defensor Sporting]]||align=center|10
+|-
+|{{bandera|Uruguay}} [[Diego Martiñones]]||[[Danubio Fútbol Club|Danubio]]||align=center|10
+|-
+|{{bandera|Uruguay}} [[Rodrigo Mora]]||[[Club Atlético Peñarol|Peñarol]]||align=center|10
+|-
+
+|}
+
+=== Tabla Anual ===
+La tabla anual se obtiene acumulando los resultados de los Torneos Apertura y Clausura. El ganador de la misma clasifica directamente a la Final del campeonato Uruguayo.<br />
+
+==== Clasificación a Torneos Continentales ====
+
+La Tabla Anual se utiliza también para determinar:
+# el Vicecampeón Uruguayo y segundo clasificado a la fase de grupos de la [[Copa Libertadores 2013]]<ref name="fasegruposlib">Recordar que el Campeón Uruguayo clasifica a Fase de Grupos de la Copa Libertadores, independientemente de su posición en la Tabla Anual.</ref> (esto sólo aplica en caso de que el campeón de la Tabla Anual se consagre Campeón Uruguayo en la semifinal, de otro modo el vicecampeón uruguayo y segundo clasificado a la fase de grupos será el que pierda las finales -no confundir con la semifinal- del Campeonato Uruguayo<ref name="Vicecampeon">{{Enlace roto|1={{cita web|url=http://www.diariolarepublica.net/2012/05/necesitan-de-nacional/|título=La Comisión de Reglamentos de AUF definió qué equipo se considera Vicecampeón Uruguayo|fechaacceso=28 de mayo de 2012}} |2=http://www.diariolarepublica.net/2012/05/necesitan-de-nacional/ |bot=InternetArchiveBot }}</ref>)
+# el equipo clasificado a la Primera Fase de la [[Copa Libertadores 2013]]
+# los tres equipos que jugarán la [[Copa Sudamericana 2012]] acompañando al equipo que resulte Campeón Uruguayo en esta temporada
+
+==== Posiciones ====
+{| align=center cellpadding="3" cellspacing="0" style="background: #F5FAFF; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=50%
+|- bgcolor=#006699 style="color:white;"
+!width=6% | Pos
+!width=40% align=left| Equipo
+!width=10% | Pts
+!width=6% | PJ
+!width=6% | PG
+!width=6% | PE
+!width=6% | PP
+!width=6% | GF
+!width=6% | GC
+!width=10% | Dif
+|- align=center bgcolor=#5FC366
+||1°||align=left|'''[[Club Nacional de Football|Nacional]]'''
+||'''67'''||30||20||7||3||68||31||+37
+|- align=center bgcolor=#7FE386
+||2º||align=left|'''[[Club Atlético Peñarol|Peñarol]]'''
+||'''62'''||30||19||5||6||71||30||+41
+|- align=center bgcolor=#BFF3C6
+||3º||align=left|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+||'''62'''||30||19||5||6||54||27||+27
+|- align=center bgcolor=#80C0FF
+||4º||align=left|'''[[Cerro Largo Fútbol Club|Cerro Largo]]'''
+||'''54'''||30||16||6||8||46||34||+12
+|- align=center bgcolor=#80C0FF
+||5º||align=left|'''[[Liverpool Fútbol Club|Liverpool]]'''
+||'''53'''||30||17||2||11||48||39||+9
+|- align=center bgcolor=#80C0FF
+||6º||align=left|'''[[Danubio Fútbol Club|Danubio]]'''<ref name="patososa"/>
+||'''52'''||30||13||11||6||37||26||+11
+|- align=center
+||7º||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]
+||'''50'''||30||14||8||8||50||40||+10
+|- align=center
+||8º||align=left|[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+||'''41'''||30||12||5||13||49||50||-1
+|- align=center
+||9º||align=left|[[Club Atlético Cerro|Cerro]]
+||'''36'''||30||10||6||14||35||37||-2
+|- align=center
+||10º||align=left|[[Racing Club de Montevideo|Racing]]<ref name="patososa"/>
+||'''34'''||30||9||8||13||41||53||-12
+|- align=center
+||11º||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+||'''31'''||30||9||4||17||29||48||-19
+|- align=center
+||12º||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+||'''31'''||30||9||4||17||34||55||-21
+|- align=center
+||13º||align=left|[[Club Atlético Bella Vista|Bella Vista]]
+||'''30'''||30||9||3||18||28||46||-18
+|- align=center
+||14º||align=left|[[Centro Atlético Fénix|Fénix]]
+||'''25'''||30||5||10||15||33||47||-14
+|- align=center
+||15º||align=left|[[Club Sportivo Cerrito|Cerrito]]
+||'''24'''||30||5||9||16||24||52||-28
+|- align=center
+||16º||align=left|[[Club Atlético Rentistas|Rentistas]]
+||'''19'''||30||4||7||19||19||51||-32
+|- align=center bgcolor=#006699 style="color:white;"
+|colspan=10|Última actualización: 3 de junio de 2012 17:30 ([[GMT]]-3)
+|}
+
+{| align=center border="1" style="background: #F5FAFF; border: gray solid 1px; border-collapse: collapse;width: 590px;"
+|-
+|bgcolor=#5FC366 style="width: 23px;"|
+|&nbsp;<small>Campeón Uruguayo, clasificado a fase de grupos de la [[Copa Libertadores 2013]] y a la [[Copa Sudamericana 2012]]
+|-
+|bgcolor=#7FE386 style="width: 23px;"|
+|&nbsp;<small>Clasificado a la fase de grupos de la [[Copa Libertadores 2013]]
+|-
+|bgcolor=#BFF3C6 style="width: 23px;"|
+|&nbsp;<small>Clasificado a la Primera Fase de la [[Copa Libertadores 2013]]
+|-
+|bgcolor=#80C0FF style="width: 23px;"|
+|&nbsp;<small>Clasificado a la [[Copa Sudamericana 2012]]
+|}
+
+==== Goleadores ====
+
+{|class="wikitable" border="1"
+|-
+!Pos!!Jugador!!Club!!Goles
+|- bgcolor=#D0E7FF
+|align=center |1
+|{{bandera|AUS}} '''[[Richard Porta]]||'''[[Club Nacional de Football|Nacional]]||align=center|'''17
+|-
+|align=center |2
+|{{bandera|URU}} [[Marcelo Zalayeta]]||[[Club Atlético Peñarol|Peñarol]]||align=center|'''16
+|-
+|align=center |3
+|{{bandera|URU}} [[Rino Lucas]]||[[Cerro Largo Fútbol Club|Cerro Largo]]||align=center|'''15
+|-
+|align=center |4
+|{{bandera|URU}} [[Diego Vera]]||[[Liverpool Fútbol Club|Liverpool]]||align=center|'''13
+|-
+|align=center rowspan=3|5
+|{{bandera|URU}} [[Gonzalo Mastriani]]||[[Club Atlético Cerro|Cerro]]||align=center|'''12
+|-
+|{{bandera|URU}} [[Pablo Olivera]]||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|'''12
+|-
+|{{bandera|URU}} [[Sebastián Taborda]]||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|'''12
+|-
+|align=center |8
+|{{bandera|URU}} [[Nicolás Olivera]]||[[Defensor Sporting Club|Defensor Sporting]]||align=center|'''11
+|-
+|align=center rowspan=4|9
+|{{bandera|URU}} [[Diego Martiñones]]||[[Danubio Fútbol Club|Danubio]]||align=center|'''10
+|-
+|{{bandera|URU}} [[Rodrigo Mora]]||[[Club Atlético Peñarol|Peñarol]]||align=center|'''10
+|-
+|{{bandera|URU}} [[Richard Núñez]]||[[Rampla Juniors Fútbol Club|Rampla Juniors]]||align=center|'''10
+|-
+|{{bandera|URU}} [[Antonio Pacheco D'Agosti|Antonio Pacheco]]||[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]||align=center|'''10
+|}
+
+<small>Actualizado 29 de junio de 2012.<ref>{{cita web |url=http://www.soccerway.com/national/uruguay/primera-division/2011-2012/apertura/ |título=Soccerway }}</ref></small>
+
+== Definición del campeonato ==
+{| border=0 cellpadding=0 cellspacing=0 style="font-size: 90%; margin:1em 2em 1em 1em;"
+| &nbsp;
+| align="center" colspan="2" style="border:1px solid #aaa;" bgcolor=#f2f2f2|Semifinal
+| colspan="2" |
+| align="center" colspan="3" style="border:1px solid #aaa;" bgcolor=#f2f2f2|Final
+
+|-
+| &nbsp;
+| width=220|&nbsp;
+| width=25|&nbsp;
+| width=20|&nbsp;
+| width=20|&nbsp;
+| width=220|&nbsp;
+| width=25|&nbsp;
+| width=25|&nbsp;
+|-
+| height=6|
+| colspan="6"|&nbsp;
+|-
+| height=6|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; '''[[Club Nacional de Football|Nacional]]'''<small> (Ganador Apertura)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|1
+| align=center style="border-width:0 0 2px 0; border-style:solid;border-color:black;"|
+
+|-
+| height=6|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; [[Defensor Sporting Club|Defensor Sporting]]<small> (Ganador Clausura)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|0
+| rowspan="2" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+|-
+| height=6|
+| colspan="4"|
+| colspan="2"|
+
+|-
+| height=6|
+| colspan="3" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+| align=center style="border-width:0 0 2px 0; border-style:solid;border-color:black;"|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; [[Club Nacional de Football|Nacional]]<small> (Ganador Semifinal)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|—
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|—
+
+|-
+| height=3|
+| colspan="3"|
+| |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; [[Club Nacional de Football|Nacional]]<small> (Ganador Tabla Anual)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|—
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|—
+
+|-
+| height=6|
+| colspan="3"|
+|
+|
+|
+|}
+<br />
+
+=== Semifinal ===
+Curiosamente, se repitió la misma definición que en la [[Campeonato Uruguayo de Primera División 2010-11|temporada anterior]]: con [[Club Nacional de Football|Nacional]] como ganador de la Tabla Anual enfrentando con esa ventaja deportiva a [[Defensor Sporting Club|Defensor Sporting]]. También se repitió el mismo árbitro ([[Darío Ubríaco|Ubríaco]]) y el mismo resultado (victoria de Nacional 1:0).
+
+{| width=100%
+|width=17%|{{Camisetas |
+  patrón_izq=_fortaleza08a|patrón_cuerpo=_bolso|patrón_der=_fortaleza08a|patrón_pan=|patrón_med=|
+  izquierdo=FFFFFF|cuerpo=FFFFFF|derecho=FFFFFF|shorts=FFFFFF|medias=FFFFFF|título=Nacional
+}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50%|[[Archivo:Escudo del Club Nacional de Football.svg|50x50px]]<br />{{tc|Club Nacional de Football|Nacional}}<br />1
+!width=50%|[[Archivo:Logo_Defensor_Sporting_Club.png|60x60px]]<br />{{tc|Defensor Sporting Club|Defensor Sporting}}<br />0
+|- bgcolor=#006699 style="color:white;"
+|colspan=2|16 de junio de 2012, 15:00 UTC-3<br />{{tc|Estadio Centenario}}, {{tc|Montevideo}}</span> — 55.000 espectadores
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|25||width=10%|[[Portero (fútbol)|POR]]||width=65%|{{bandera|URU}} [[Jorge Bava]]||width=15%|
+|-
+|&nbsp;&nbsp;4||[[Defensa (fútbol)|DEF]]||{{bandera|URU}} [[Christian Núñez]]||
+|-
+|19||DEF||{{bandera|URU}} [[Andrés Scotti]] {{cap}}||
+|-
+|&nbsp;&nbsp;6||DEF||{{bandera|URU}} [[Alexis Rolin]]||
+|- style="border-bottom:1px solid #006699;"
+|14||DEF||{{bandera|ARG}} [[Diego Placente]]|| {{salió|73}}
+|-
+|&nbsp;&nbsp;8||[[Mediocampista|MED]]||{{bandera|URU}} [[Matías Cabrera]]|| {{salió|61}}
+|-
+|23||MED||{{bandera|URU}} [[Facundo Píriz]]||
+|- style="border-bottom:1px solid #006699;"
+|17||MED||{{bandera|URU}} [[Maximiliano Calzada]]||
+|- style="border-bottom:1px solid #006699;"
+|20||MED||{{bandera|URU}} [[Álvaro Recoba]]||
+|-
+|10||[[Delantero|DEL]]||{{bandera|URU}} [[Tabaré Viudez]]|| {{salió|14}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;7||DEL||{{bandera|AUS}} [[Richard Porta]]||
+|-
+!colspan=2|Entrenador
+|{{bandera|ARG}} [[Marcelo Gallardo]]
+|}
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;1||width=10%|POR||width=65%|{{bandera|URU}} [[Yonatan Irrazabal]]||width=15%|
+|-
+|21||DEF||{{bandera|URU}} [[Pablo Pintos]]||
+|-
+|&nbsp;&nbsp;2||DEF||{{bandera|URU}} [[Ramón Arias]]||
+|-
+|&nbsp;&nbsp;6||DEF||{{bandera|ARG}} [[Néstor Moiraghi]]||
+|- style="border-bottom:1px solid #006699;"
+|22||DEF||{{bandera|URU}} [[Robert Herrera]]|| {{salió|60}}
+|-
+|19||MED||{{bandera|URU}} [[Federico Pintos]]||
+|-
+|&nbsp;&nbsp;5||MED||{{bandera|URU}} [[Diego Ferreira]]|| {{salió|75}}
+|- style="border-bottom:1px solid #006699;"
+|15||MED||{{bandera|URU}} [[Diego Rodríguez Bellini|Diego "Torito" Rodríguez]]||
+|- style="border-bottom:1px solid #006699;"
+|11||MED||{{bandera|URU}} [[Nicolás Olivera]] {{cap}}||
+|-
+|&nbsp;&nbsp;9||DEL||{{bandera|URU}} [[Matías Britos]]||
+|- style="border-bottom:1px solid #006699;"
+|16||DEL||{{bandera|URU}} [[Ignacio Risso]]|| {{salió|60}}
+|-
+!colspan=2|Entrenador
+|{{bandera|Uruguay}} [[Gustavo Díaz]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|11||width=10%|DEL||width=65%|{{bandera|URU}} [[Vicente Sánchez]]||width=15%|{{entró|14}}
+|-
+|18||MED||{{bandera|ARG}} [[Israel Damonte]]||{{entró|61}}
+|-
+|&nbsp;&nbsp;2||DEF||{{bandera|URU}} [[Darwin Torres]]||{{entró|73}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|20||width=10%|DEF||width=65%|{{bandera|URU}} [[Diego Rodríguez Da Luz|Diego "Zurdo" Rodríguez]]||width=15%|{{entró|60}}
+|-
+|&nbsp;&nbsp;7||MED||{{bandera|URU}} [[Juan Carlos Amado]]||{{entró|60}}
+|-
+|&nbsp;&nbsp;8||DEL||{{bandera|URU}} [[Diego Rolán]]||{{entró|75}}
+|}
+|-
+!colspan=2 colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|41'||Álvaro Recoba||width=10%|1-0
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|23'||Andrés Scotti
+|-
+|width=10% align=center|{{yel}}||width=10%|39'||Diego Placente
+|-
+|width=10% align=center|{{yel}}||width=10%|50'||Alexis Rolín
+|-
+|width=10% align=center|{{yel}}||width=10%|71'||Facundo Píriz
+|-
+|width=10% align=center|{{yel}}||width=10%|75'||Israel Damonte
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{yel}}||width=10%|33'||Nicolás Olivera
+|-
+|width=10% align=center|{{yel}}||width=10%|42'||Robert Herrera
+|-
+|width=10% align=center|{{yel}}||width=10%|72'||Pablo Pintos
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|}
+|-
+|colspan=2 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=50%
+|-
+!Árbitro
+|{{bandera|Uruguay}} [[Darío Ubriaco]]
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|{{bandera|Uruguay}} Gabriel Popovits
+|-
+|{{bandera|Uruguay}} Gerseis Gómez
+|-
+!Cuarto árbitro
+|{{bandera|Uruguay}} Heber Rodríguez
+|}
+|}
+|width=17%|{{Camisetas |
+  patrón_izq=_defensor11h|patrón_cuerpo=_defensor12h|patrón_der=_defensor11h|patrón_pan=_defensor11h|patrón_med=_whitehorizontal|
+  izquierdo=6600AA|cuerpo=6600AA|derecho=6600AA|shorts=6600AA|medias=6600AA|título=Defensor
+}}
+|-
+| ||
+|}
+
+=== Final ===
+Como Nacional ganó la semifinal y la Tabla Anual, no se tuvo que disputar la final y se coronó campeón automáticamente.
+
+{| cellspacing=0 width=100%
+|-
+|align=center|[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=70px}}
+|-
+|align=center|'''Campeón Uruguayo 2011-12'''<br />'''[[Archivo:Escudo del Club Nacional de Football.svg|20px]] [[Club Nacional de Football|Nacional]]'''<br />{{Ord|44.|to}} título<ref>Además, fue declarado por la AUF como ''primero e invicto'' pero no ''campeón'' en dos oportunidades. La primera ocurrió en el Campeonato Uruguayo de 1925, tras ser suspendido por la intervención del Estado Uruguayo para unificar a los clubes que disputaban la AUF con los que integraron la FUF, mientras que la segunda fue en el Campeonato Uruguayo de 1948, producto de una huelga laboral de futbolistas que provocó que la AUF lo dictaminara como ''inconcluso''.</ref><br />({{Ord|2.|do}} consecutivo)
+|}
+
+== Tabla del descenso ==
+La tabla del descenso se compone de la suma de los puntos de la tabla anual de esta temporada y los de la tabla anual de la temporada anterior. Aquellos equipos que ascendieron la temporada pasada, multiplican por 2 su puntaje de este campeonato.
+
+Los tres últimos clasificados, descienden a Segunda División Profesional. En caso de empates en puntos entre dos equipos habrán partidos de desempate; si los empatados son más de dos equipos, se ordenan por diferencia de gol, y jugarán partidos los dos últimos entre los ordenados.
+
+{| align=center cellpadding="3" cellspacing="0" style="background: #F5FAFF; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=50%
+|- bgcolor=#006699 style="color:white;"
+!width=6% | Pos
+!width=40% align=left| Equipo
+!width=10% | <small>{{tc|Campeonato Uruguayo de Primera División 2010-11#Tabla Anual|10-11}}</small>
+!width=10% | <small>{{tc|#Tabla Anual|11-12}}</small>
+!width=10% | PTS
+!width=10% | PJ
+|- align=center
+|1°||align=left|[[Club Nacional de Football|Nacional]]
+|63||67||'''130'''||60
+|- align=center
+|2°||align=left|[[Defensor Sporting Club|Defensor Sporting]]
+|58||62||'''120'''||60
+|- align=center
+|3°||align=left|[[Club Atlético Peñarol|Peñarol]]
+|52||62||'''114'''||60
+|- align=center
+|4°||align=left|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|(2.ª)||54||'''108'''||30
+|- align=center
+|5°||align=left|[[Danubio Fútbol Club|Danubio]]
+|41||52||'''93'''||60
+|- align=center
+|5°||align=left|[[Liverpool Fútbol Club|Liverpool]]
+|40||53||'''93'''||60
+|- align=center
+|7°||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|35||50||'''85'''||60
+|- align=center
+|8°||align=left|[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|41||41||'''82'''||60
+|- align=center
+|9°||align=left|[[Club Atlético Cerro|Cerro]]
+|42||36||'''78'''||60
+|- align=center
+|10°||align=left|[[Club Atlético Bella Vista|Bella Vista]]
+|44||30||'''74'''||60
+|- align=center
+|11°||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|41||31||'''72'''||60
+|- align=center
+|11°||align=left|[[Racing Club de Montevideo|Racing]]
+|38||34||'''72'''||60
+|- align=center
+|13°||align=left|[[Centro Atlético Fénix|Fénix]]
+|45||25||'''70'''||60
+|- align=center bgcolor=#F0A0A0
+|14°||align=left|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|31||31||'''62'''||60
+|- align=center bgcolor=#F0A0A0
+|15°||align=left|'''[[Club Sportivo Cerrito|Cerrito]]'''
+|(2.ª)||24||'''48'''||30
+|- align=center bgcolor=#F0A0A0
+|16°||align=left|'''[[Club Atlético Rentistas|Rentistas]]'''
+|(2.ª)||19||'''38'''||30
+|- align=center bgcolor=#006699 style="color:white;"
+|colspan=6|Última actualización: 3 de junio de 2012 17:30 ([[GMT]]-3)
+|}
+
+{| align=center border="1" style="background: #F5FAFF; border: gray solid 1px; border-collapse: collapse;"
+|-
+|bgcolor=#F0A0A0 style="width: 23px;"|
+|&nbsp;<small>Descendió a la [[Segunda División Profesional de Uruguay|Segunda División]].
+
+|}
+
+== Resultados ==
+
+=== Torneo Apertura ===
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 1
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|2 - 0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|rowspan=2|13 de agosto de 2011
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|1 - 0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=5|14 de agosto de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|1 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|3 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0 - 2
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|'''3 - 3<ref name="Uruguay 2011_1">{{cite web|url=http://www.rsssf.com/tablesu/uru2012.html|title=Uruguay 2011/12 rsssf.com|work=rsssf.com}}</ref>
+|[[Club Nacional de Football|Nacional]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|25 de agosto de 2011
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 2
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|bgcolor=#D0E7FF|'''2 - 2
+|[[Defensor Sporting Club|Defensor Sporting]]
+|rowspan=2|20 de agosto de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|3 - 2
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|rowspan=6|21 de agosto de 2011
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|2 - 1
+|[[Club Atlético Bella Vista|Bella Vista]]
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 3
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Nacional de Football|Nacional]]
+|rowspan=3|27 de agosto de 2011
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|1 - 3
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|rowspan=5|28 de agosto de 2011
+|-align=center
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Atlético Peñarol|Peñarol]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|4 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|4 - 0
+|[[Club Atlético Bella Vista|Bella Vista]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 4
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|rowspan=3|3 de septiembre de 2011
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|1 - 0
+|[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|0-1
+|[[Club Atlético Cerro|Cerro]]
+|rowspan=5|4 de septiembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|2 - 0
+|[[Club Atlético Bella Vista|Bella Vista]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|5 - 2
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|bgcolor=#D0E7FF|'''0 - 0
+|Danubio
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|0 - 3<ref name="Uruguay 2011_1"/>
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 5
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|1 - 0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=3|10 de septiembre de 2011
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Club Nacional de Football|Nacional]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|2 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Club Sportivo Cerrito|Cerrito]]
+|rowspan=5|11 de septiembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|1 - 0
+|[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2 - 1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|'''2 - 2
+|[[Club Atlético Peñarol|Peñarol]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 6
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|2 - 1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|rowspan=3|17 de septiembre de 2011
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|2 - 1
+|[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=5|18 de septiembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|4 - 0
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+|2 - 3
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|3 - 2
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 7
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|0 - 4
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|rowspan=3|24 de septiembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|1 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|3 - 2
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|1 - 0
+|[[Club Nacional de Football|Nacional]]
+|rowspan=5|25 de septiembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|3 - 2
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2 - 1
+|[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|1 - 0
+|[[Club Sportivo Cerrito|Cerrito]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 8
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|rowspan=3|1 de octubre de 2011
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|'''3 - 3
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|rowspan=5|2 de octubre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|1 - 0
+|[[Club Atlético Bella Vista|Bella Vista]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2 - 0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 9
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2 - 1
+|[[Centro Atlético Fénix|Fénix]]
+|rowspan=2|8 de octubre de 2011
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|3 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|rowspan=6|9 de octubre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1 - 3
+|bgcolor=#D0E7FF|'''[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|2 - 3
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Racing Club de Montevideo|Racing]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 10
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|3 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|rowspan=1|14 de octubre de 2011
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Atlético Peñarol|Peñarol]]
+|rowspan=4|15 de octubre de 2011
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|0 - 2
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Racing Club de Montevideo|Racing]]
+|rowspan=3|16 de octubre de 2011
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 11
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|rowspan=1|4 de noviembre de 2011
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=3|5 de noviembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Sportivo Cerrito|Cerrito]]
+|1 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|3 - 0
+|[[Club Atlético Peñarol|Peñarol]]
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|rowspan=4|6 de noviembre de 2011
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|'''[[Racing Club de Montevideo|Racing]]
+|3 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+| 2 - 0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 12
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| 0 - 2
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|rowspan=3|12 de noviembre de 2011
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|3 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=5|13 de noviembre de 2011
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|3 - 0
+|[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 2 - 0
+|[[Club Atlético Cerro|Cerro]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 13
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+| 2 - 1
+|[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=5|19 de noviembre de 2011
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+| 1 - 3
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|3 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|1 - 0
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+| 2 - 1
+|[[Club Atlético Peñarol|Peñarol]]
+|rowspan=3|20 de noviembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|4 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|1 - 2
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 14
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|4 - 1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|rowspan=3|26 de noviembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+| 2 - 1
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Club Atlético Cerro|Cerro]]
+|rowspan=5|27 de noviembre de 2011
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|2 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|1 - 0
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|1 - 3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''2 - 2
+|[[Defensor Sporting Club|Defensor Sporting]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 15
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|0 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|rowspan=1|2 de diciembre de 2011
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1 - 1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=3|3 de diciembre de 2011
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|0 - 5
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|3 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|rowspan=4|4 de diciembre de 2011
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|2 - 3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|4 - 1
+|[[Club Atlético Bella Vista|Bella Vista]]
+|}
+
+=== Torneo Clausura ===
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 1
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha 1
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+| 1 - 4
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|rowspan=3|18 de febrero de 2012
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+| bgcolor=#D0E7FF|'''1 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+| bgcolor=#D0E7FF|'''1 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+| 0 - 2
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|rowspan=4|19 de febrero de 2012
+|-align=center
+|bgcolor=#D0E7FF|''' [[Liverpool Fútbol Club|Liverpool]]
+| 2 - 1
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| 0 - 2
+|bgcolor=#D0E7FF|''' [[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|bgcolor=#D0E7FF|''' [[Club Nacional de Football|Nacional]]
+| 3 - 2
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|bgcolor=#D0E7FF|''' [[Club Atlético Peñarol|Peñarol]]
+| 4 - 1
+||[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=1|29 de febrero de 2012
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 2
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+| 1 - 3
+|bgcolor=#D0E7FF|''' [[Liverpool Fútbol Club|Liverpool]]
+|rowspan=4|25 de febrero de 2012
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|bgcolor=#D0E7FF|'''  0 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 0 - 2
+|bgcolor=#D0E7FF|''' [[Club Atlético Peñarol|Peñarol]]
+|-align=center
+|bgcolor=#D0E7FF|''' [[Cerro Largo Fútbol Club|Cerro Largo]]
+| 3 - 0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Club Atlético Rentistas|Rentistas]]
+|rowspan=4|26 de febrero de 2012
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|''' 0  - 0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|''' 0  - 0
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|''' 2  - 2
+|[[Club Nacional de Football|Nacional]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 3
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|''' [[Club Atlético Peñarol|Peñarol]]
+| 4 - 2
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|rowspan=3|3 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|''' [[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| 4 - 3
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|''' 1  - 1
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|bgcolor=#D0E7FF|''' 2  - 2
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=5|4 de marzo de 2012
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0 -2
+|bgcolor=#D0E7FF|''' [[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|bgcolor=#D0E7FF|''' [[Club Nacional de Football|Nacional]]
+|3 - 0
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|bgcolor=#D0E7FF|''' [[Liverpool Fútbol Club|Liverpool]]
+| 1 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+| 0 - 2
+|bgcolor=#D0E7FF|''' [[Defensor Sporting Club|Defensor Sporting]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 4
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|1 - 0
+|[[Club Nacional de Football|Nacional]]
+|rowspan=1|9 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|3 - 2
+|[[Club Sportivo Cerrito|Cerrito]]
+|rowspan=2|10 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|3 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+| 2 - 0
+|[[Centro Atlético Fénix|Fénix]]
+|rowspan=4|11 de marzo de 2012
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+| 3 - 2
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|''' 2 - 2
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|''' 0 - 0
+|[[Club Atlético Peñarol|Peñarol]]
+|rowspan=1|5 de abril de 2012
+
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 5
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|4 - 2
+|[[Racing Club de Montevideo|Racing]]
+|rowspan=1|23 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|3 - 1
+|[[Club Atlético Cerro|Cerro]]
+|rowspan=7|25 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|3 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''0 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Sportivo Cerrito|Cerrito]]
+|3 - 2
+|[[Club Atlético Bella Vista|Bella Vista]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|2 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|2 - 1
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|0 - 1
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 6
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Centro Atlético Fénix|Fénix]]
+|rowspan=3|31 de marzo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|4 - 2
+|[[Club Nacional de Football|Nacional]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|3 - 0
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 1 - 3
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|rowspan=5|1 de abril de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+| 3 - 2
+|[[Club Atlético Peñarol|Peñarol]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+| 1-0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|''' 2 - 2
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+| 4 - 2
+|[[Liverpool Fútbol Club|Liverpool]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 7
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+| 2 - 3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|rowspan=3|7 de abril de 2012
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| 0 - 3
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+| 1 - 3
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+| 3 - 1
+|[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=3|8 de abril de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+| 2 - 1
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Sportivo Cerrito|Cerrito]]
+| 1 - 0
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|1 - 0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|rowspan=1|2 de mayo de 2012
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+| 0 - 2
+|[[Defensor Sporting Club|Defensor Sporting]]
+|rowspan=1|16 de mayo de 2012
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 8
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| 0 - 2
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|rowspan=4|14 de abril de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+| 5 - 1
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+| 2 - 1
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+| 6 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|rowspan=3|15 de abril de 2012
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|''' 3 - 3
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+| 2 - 1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+| 4 - 1
+|[[Club Atlético Rentistas|Rentistas]]
+|rowspan=1|9 de mayo de 2012
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 9
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+| 2 - 3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|rowspan=2|21 de abril de 2012
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|''' 2 - 2
+|[[Club Atlético Peñarol|Peñarol]]
+|rowspan=5|22 de abril de 2012
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|-align=center
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+| 0 - 3
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+| 2 - 3
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|[[Liverpool Fútbol Club|Liverpool]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+| 0 - 0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|rowspan=1|16 de mayo de 2012
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 10
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+| 3 - 1
+|[[Club Atlético Cerro|Cerro]]
+|rowspan=3|28 de abril de 2012
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|''' 0 - 0
+|[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+| 2 - 1
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|rowspan=5|29 de abril de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+| 2 - 1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+| 3 - 1
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+| 2 - 0
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+| 3 - 1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 11
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+| 0 - 2
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|rowspan=3|5 de mayo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+| 3 - 0
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|rowspan=5|6 de mayo de 2012
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+| 0 - 1
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+| 1 - 0
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|  1 - 3
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 12
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|  0 - 1
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=3|12 de mayo de 2012
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+| 2 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|rowspan=5|13 de mayo de 2012
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+| 1 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+| 2 - 1
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+| 1 - 5
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 13
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Club Sportivo Cerrito|Cerrito]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|rowspan=5|19 de mayo de 2012
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+| 1 - 2
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+| 5 - 4
+|[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+| 0 - 3
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+| 4 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|[[Club Atlético Bella Vista|Bella Vista]]
+|  0 - 1
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|rowspan=3|20 de mayo de 2012
+|-align=center
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|bgcolor=#D0E7FF|''' 2 - 2
+|[[Racing Club de Montevideo|Racing]]
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+| 2 - 3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 14
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Club Atlético Rentistas|Rentistas]]
+|26 de mayo de 2012
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|''' 1 - 1
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|rowspan=4|27 de mayo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|2 - 0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|3 - 0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Liverpool Fútbol Club|Liverpool]]
+|3 - 1
+|[[Club Sportivo Cerrito|Cerrito]]
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|0 - 2
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|rowspan=3|28 de mayo de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|4 - 2
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1 - 7
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 15
+|-
+!width="450"|Local
+!width="225"|Resultado
+!width="450"|Visitante
+!width="150"|Fecha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|1 - 0
+|[[Club Sportivo Cerrito|Cerrito]]
+|rowspan=2|1 de junio de 2012
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0 - 4
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Bella Vista|Bella Vista]]
+|2 - 1
+|[[Danubio Fútbol Club|Danubio]]
+|rowspan=6|3 de junio de 2012
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|3 - 0
+|[[Club Atlético Rentistas|Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2 - 1
+|[[Defensor Sporting Club|Defensor Sporting]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0 - 3
+|bgcolor=#D0E7FF|'''[[Cerro Largo Fútbol Club|Cerro Largo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|1 - 0
+|[[Club Atlético Cerro|Cerro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|4 - 3
+|[[Liverpool Fútbol Club|Liverpool]]
+|}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2011-12]]
+
+== Notas ==
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2010-11|2010-11]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2011-12'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2012-13|2012-13]]
+}}
+<br />
+{{Control de autoridades}}
+[[Categoría:Fútbol en 2011]]
+[[Categoría:Fútbol en 2012]]
+[[Categoría:Temporadas de la Primera División de Uruguay|2011]]
+[[Categoría:Fútbol en Uruguay en 2012]]
+[[Categoría:Fútbol en Uruguay en 2011]]

@@ -1,0 +1,2396 @@
+{{Ficha de campeonato
+| nombre = Liga AUF Uruguaya 2026
+| tipo   = «Juan Carlos de Lima»
+| imagen = Liga AUF Uruguaya - logo azul.png
+| imagen_pie =
+| imagen_tamaño = 150px
+| edición = 123.ª
+| anterior = [[Campeonato Uruguayo de Primera División 2025|Liga AUF<br>2025]]
+| Descendidos = {{AUF|Plaza Colonia}}<br>{{AUF|River Plate}}<br>{{AUF|Miramar Misiones}}
+| Ascendidos = {{AUF|Albion}}<br>{{AUF|Central Español}}<br>{{AUF|Deportivo Maldonado}}
+| primero = '''{{AUF|Peñarol}}'''
+| segundo = {{AUF|Liverpool}}
+| tercero = {{AUF|Montevideo City Torque}}
+| cuarto = {{AUF|Deportivo Maldonado}}
+| participantes = 16
+| ubicación = {{Bandera2|URU}}
+| deporte = Fútbol
+| siguiente = [[Campeonato Uruguayo de Primera División 2027|Liga AUF<br>2027]]
+| asociación = [[AUF]]
+| fecha = 6 de febrero<br>6 de diciembre
+| goles = 704 {{small|(2.35 por partido)}}
+| partidos = 300
+| categoría = [[Primera División de Uruguay|1.ª]]
+| est_nombre1 = Máximo goleador
+| est1 = {{Bandera|URU}} [[Maxi Gómez|Maximiliano Gómez]]<br />{{AUF|Nacional}}<br />(19 goles)
+|televisión=
+{{lista desplegable
+|título=Cable
+|[[DSports]]
+}}
+{{lista desplegable
+|título=Streaming
+|[[ESPN]]
+|[[VTV Plus]]
+}}
+}}
+
+El '''Campeonato Uruguayo de [[Primera División de Uruguay|Primera División]] 2026''', oficialmente denominado '''Liga AUF Uruguaya''',<ref>{{cita web|url=https://auf.org.uy/el-campeonato-uruguayo-se-transforma-desde-este-ano-en-la-liga-auf-uruguaya/|título=El Campeonato Uruguayo se transforma desde este año en la LIGA AUF URUGUAYA - AUF|fechaacceso=2025-01-24|sitioweb=www.auf.org.uy}}</ref> fue el 123.º torneo de [[Primera División de Uruguay|primera categoría]] organizado por la [[AUF]], correspondiente al año 2026. El torneo lleva el nombre de [[Juan Carlos de Lima]], en homenaje al exfutbolista de [[Liverpool Fútbol Club|Liverpool]], [[Club Nacional de Football|Nacional]], [[Defensor Sporting Club|Defensor Sporting]] y [[Club Atlético Peñarol|Peñarol]], fallecido en octubre de 2025, quien supo ser campeón uruguayo en [[Campeonato Uruguayo de Primera División 1997|1997]] y [[Campeonato Uruguayo de Primera División 1999|1999]] con Peñarol, además de ser campeón de [[Copa Libertadores 1988|América]] e [[Copa Intercontinental 1988|Intercontinental]] con Nacional en 1988.
+
+El campeón fue [[Club Atlético Peñarol|Peñarol]], tras derrotar en las finales a [[Liverpool Fútbol Club|Liverpool]] por un global de 2-1.
+
+== Sistema de disputa ==
+Se mantiene el formato instalado en el fútbol uruguayo desde hace varias temporadas: [[Torneo de Apertura y Clausura|el sistema de torneos Apertura y Clausura]], en el que se cruzan todos contra todos a una rueda por torneo, y en el que ambos campeones también asegurarán participación internacional en la próxima temporada.
+
+También se disputa el [[Torneo Intermedio]], donde los 16 equipos se dividen en dos grupos, según su ubicación en el Torneo Apertura. Los equipos que finalicen en el primer lugar de cada grupo disputarán la final del torneo. El ganador de dicha final asegurará un cupo en la Copa Sudamericana.
+
+Para determinar al campeón de la temporada, se jugará una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual. En el caso de que el ganador de la tabla anual coincida con el ganador del Apertura o del Clausura, el mismo se podrá consagrar campeón uruguayo ganando solamente un partido: la semifinal. En cambio, si el campeón del Apertura también se consagra en el Clausura (y por ende en la tabla anual), automáticamente se convierte en campeón uruguayo. En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+
+* A) El campeón del Campeonato Uruguayo, clasificará como ''Uruguay 1'' a la siguiente Copa Libertadores.
+* B) El vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará como ''Uruguay 2'' a la siguiente Copa Libertadores.
+* C) El segundo lugar en la tabla anual de la temporada, excluyendo al campeón y vicecampeón clasificará como ''Uruguay 3'' y ''Uruguay 4'' será para el campeón de la [[Copa AUF Uruguay 2026]] a las fases previas de la siguiente Copa Libertadores.
+* D) El campeón del torneo Apertura o Clausura, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 1'' a la siguiente Copa Sudamericana.
+* E) El campeón del torneo Intermedio, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 2'' a la siguiente Copa Sudamericana.
+* F) Los clubes que queden en el tercer y cuarto lugar en la Tabla Anual clasificarán a la siguiente Copa Sudamericana, completando los 4 cupos definitivos a dicho Torneo.
+
+Los descensos a la [[Segunda División Profesional de Uruguay|Segunda División Profesional]] se determinarán con base en una tabla de promedios arrastrando los puntajes de la temporada anterior, exceptuando a los equipos que provienen del ascenso, que promediarán su puntaje únicamente por su desempeño en la presente temporada.
+
+== Equipos participantes ==
+
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos que permanecen del torneo de la [[Campeonato Uruguayo de Primera División 2025|Primera División 2025]] y 3 ascendidos desde la [[Campeonato Uruguayo de Segunda División 2025|Segunda División 2025]].
+{| width="100%"
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+Ascendidos a [[Campeonato Uruguayo de Primera División 2026|Primera División 2026]]
+!Club
+!Ascendido como
+|- align="left"
+|{{entró}} [[Archivo:Kit_icon_URU_Albion_v1.png|20x20px]] [[Albion Football Club|Albion]]
+| align="center" |Campeón de la [[Campeonato Uruguayo de Segunda División 2025|Segunda División 2025]]
+|- align="left"
+|{{entró}} [[Archivo:Kit_icon_URU_Central_Español_v1.png|20x20px]] [[Central Español Fútbol Club|Central Español]]
+| align="center" |Subcampeón de la [[Campeonato Uruguayo de Segunda División 2025|Segunda División 2025]]
+|- align="left"
+|{{entró}} [[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]
+| align="center" |Ganador del ''Play-Off'' de la [[Campeonato Uruguayo de Segunda División 2025|Segunda División 2025]]
+|}
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+Descendidos a [[Campeonato Uruguayo de Segunda División 2026|Segunda División 2026]]
+!Club
+!Descendido como
+|- align="left"
+|{{salió}} [[Archivo:Kit_icon_URU_Plaza_Colonia_v1.png|20x20px]] [[Club Plaza Colonia de Deportes|Plaza Colonia]]
+| align="center" |14.º de la [[Campeonato Uruguayo de Primera División 2025#Tabla del descenso|tabla del descenso 2025]]
+|- align="left"
+|{{salió}} [[Archivo:Kit_icon_URU_River_Plate_v1.png|20x20px]] [[Club Atlético River Plate (Uruguay)|River Plate]]
+| align="center" |15.º de la [[Campeonato Uruguayo de Primera División 2025#Tabla del descenso|tabla del descenso 2025]]
+|- align="left"
+|{{salió}} [[Archivo:Kit_icon_URU_Miramar_Misiones_v1.png|20x20px]] [[Club Sportivo Miramar Misiones|Miramar Misiones]]
+| align="center" |16.º de la [[Campeonato Uruguayo de Primera División 2025#Tabla del descenso|tabla del descenso 2025]]
+|}
+|}
+
+=== Información general ===
+<small>Las fechas de fundación de los equipos y el palmarés de campeonatos y subcampeonatos son los declarados por los propios clubes implicados. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]] y [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Los clubes que oficien en un determinado estadio como local, no implica necesariamente que sean propietarios del mismo.</small>
+
+{| class="wikitable" border="1" width="100%" style="font-size:80%"
+!Identidad
+!Equipo
+!Ciudad
+!Estadio de localía
+!Capacidad
+!Fundación
+!Temp.
+!T. Consec.
+!Títulos
+!Subtítulos
+!Indumentaria
+![[Campeonato Uruguayo de Primera División 2025|2025]]
+|-
+| align="center" |[[Archivo:Bandera Albion Football Club.png|borde|20x20px]] 
+|'''[[Albion Football Club|Albion]]'''
+| rowspan="4" |[[Archivo:Escudo Montevideo.png|15x15px]] [[Montevideo]]
+|[[Estadio Luis Franzini|Luis Franzini]]'''<ref>[[Albion Football Club]] no posee estadio propio. Oficia de local en el [[Estadio Luis Franzini]] de [[Defensor Sporting Club|Defensor Sporting]].</ref>'''
+| align="center" |16.000
+|1 de junio de 1891
+| align="center" |8
+| align="center" |1
+| align="center" |–
+| align="center" |1
+| rowspan="2" |{{bandera|España}} [[Kelme]]
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+| align="center" |[[Archivo:Bandera CA Boston River sin el escudo.png|borde|20x20px]] [[Archivo:Escudo Boston River 2019.png|20x20px]]
+|'''[[Club Atlético Boston River|Boston River]]'''
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]] <ref name=":0">El [[Club Atlético Boston River]] no posee estadio propio. Oficia de local en el [[Estadio Campeones Olímpicos]] de la ciudad de [[Florida (Uruguay)|Florida]].</ref>''
+| align="center" |5.124
+|20 de febrero de 1939
+| align="center" |11
+| align="center" |11
+| align="center" |–
+| align="center" |–
+| align="center" |6°
+|-
+| align="center" |[[Archivo:Bandera Central Español FC.png|borde|20x20px]] [[Archivo:ESCUDO CENTRAL ESPAÑOL.jpg|20x20px]]
+|'''[[Central Español Fútbol Club|Central Español]]'''
+|[[Estadio Parque Palermo|Parque Palermo]]
+| align="center" |4.072
+|5 de enero de 1905
+| align="center" |65
+| align="center" |1
+| align="center" |1
+| align="center" |–
+|{{bandera|Uruguay}} Tiffosi
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+| align="center" |[[Archivo:Bandera CA Cerro.png|borde|20x20px]] [[Archivo:CACerro logo.png|20x20px]]
+|'''[[Club Atlético Cerro|Cerro]]'''
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+| align="center" |25.000
+|1 de diciembre de 1922
+| align="center" |79
+| align="center" |4
+| align="center" |–
+| align="center" |1
+|{{bandera|Uruguay}} Mgr Sport
+| align="center" |10°
+|-
+| align="center" |[[Archivo:Bandera Cerro Largo FC.png|borde|20x20px]] [[Archivo:Cerro Largo F.c.jpg|20x20px]]
+|'''[[Cerro Largo Fútbol Club|Cerro Largo]]'''
+|[[Archivo:Coat_of_arms_of_Cerro_Largo_Department.png|15x15px]] [[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Arq. Antonio Ubilla]]
+| align="center" |7.000
+|19 de noviembre de 2002
+| align="center" |13
+| align="center" |8
+| align="center" |–
+| align="center" |–
+| rowspan="2" |{{bandera|Uruguay}} Tiffosi
+| align="center" |9°
+|-
+| align="center" |[[Archivo:Bandera Danubio Fútbol Club.png|borde|20x20px]] [[Archivo:Escudo oficial de Danubio FC.png|20x20px]]
+|'''[[Danubio Fútbol Club|Danubio]]'''
+| rowspan="2" |[[Archivo:Escudo Montevideo.png|15x15px]] [[Montevideo]]
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|Jardines del Hipódromo]]
+| align="center" |16.000
+|1 de marzo de 1932
+| align="center" |76
+| align="center" |5
+| align="center" |4
+| align="center" |4
+| align="center" |11°
+|-
+| align="center" |[[Archivo:Bandera Defensor Sporting C.png|borde|20x20px]] 
+|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16.000
+|15 de marzo de 1913
+| align="center" |99
+| align="center" |5
+| align="center" |4
+| align="center" |10
+| rowspan="2" |{{bandera|España}} [[Kelme]]
+| align="center" |5°
+|-
+| align="center" |[[Archivo:Bandera C Deportivo Maldonado.png|borde|20x20px]] [[Archivo:Escudo Deportivo Maldonado.png|20x20px]]
+||'''[[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|[[Archivo:Coat_of_arms_of_Maldonado_Department.png|15x15px]] [[Maldonado]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño]]
+| align="center" |22.000
+|25 de agosto de 1928
+| align="center" |12
+| align="center" |1
+| align="center" |–
+| align="center" |–
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+| align="center" |[[Archivo:Bandera CA Juventud.png|borde|20x20px]] [[Archivo:Juventud de Las Piedras.png|20x20px]]
+|'''[[Club Atlético Juventud (Las Piedras)|Juventud]]'''
+|[[Archivo:Coat of arms of Canelones Department.svg|17x17px]] [[Las Piedras (Uruguay)|Las Piedras]]
+|[[Estadio Juventud Parque Artigas|Juventud Parque Artigas]]
+| align="center" |6.148
+|24 de diciembre de 1935
+| align="center" |15
+| align="center" |2
+| align="center" |–
+| align="center" |–
+|{{bandera|Italia}} [[Macron (marca)|Macron]]
+| align="center" |4°
+|-
+| align="center" |[[Archivo:Bandera Liverpool FC.png|borde|20x20px]] [[Archivo:Escudo-Liverpool.png|20x20px]]
+|'''[[Liverpool Fútbol Club|Liverpool]]'''
+| rowspan="7" |[[Archivo:Escudo Montevideo.png|15x15px]] [[Montevideo]]
+|[[Estadio Alfredo Víctor Viera|Alfredo Víctor Viera]]''<ref>[[Liverpool Fútbol Club]] oficia de local en el [[Estadio Alfredo Víctor Viera]] de [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]], debido a la remodelación total del [[Estadio Belvedere]].</ref>''
+| align="center" |10.071
+|15 de febrero de 1915
+| align="center" |85
+| align="center" |12
+| align="center" |1
+| align="center" |1
+|{{bandera|Uruguay}} Mgr Sport
+| align="center" |3°
+|-
+| align="center" |[[Archivo:Flag blue HEX-99CBFF.svg|borde|20x20px]] [[Archivo:City Football Group Limited ®.png|20x20px]]
+|'''[[Montevideo City Torque]]'''
+|[[Estadio Charrúa|Charrúa]]''<ref>[[Montevideo City Torque]] no posee estadio propio. Oficia de local en el [[Estadio Charrúa]].</ref>''
+| align="center" |11.226
+|26 de diciembre de 2007
+| align="center" |7
+| align="center" |2
+| align="center" |–
+| align="center" |–
+|{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |8°
+|-
+| align="center" |[[Archivo:Bandera Montevideo Wanderers FC.png|borde|20x20px]] [[Archivo:Escudo del Montevideo Wanderers Futbol Club.png|20x20px]]
+|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''
+|[[Estadio Alfredo Víctor Viera|Alfredo Víctor Viera]]
+| align="center" |10.071
+|15 de agosto de 1902
+| align="center" |110
+| align="center" |27
+| align="center" |3
+| align="center" |8
+| rowspan="2" |{{bandera|Reino Unido}} [[Umbro (marca)|Umbro]]
+| align="center" |13°
+|-
+| align="center" |[[Archivo:Bandera del Club Nacional de Football.svg|borde|20x20px]] [[Archivo:Club Nacional de Football.png|20x20px]]
+|'''[[Club Nacional de Football|Nacional]]'''
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |34.000
+|14 de mayo de 1899
+| align="center" |122
+| align="center" |122
+| align="center" |50
+| align="center" |46
+| align="center" |1°
+|-
+| align="center" |[[Archivo:Bandera-club-atletico-penarol.png|borde|20x20px]] [[Archivo:Escudo-club-atletico-penarol.png|20x20px]]
+|'''[[Club Atlético Peñarol|Peñarol]]'''
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40.700
+|28 de septiembre de 1891
+| align="center" |111
+| align="center" |99
+| align="center" |47
+| align="center" |37
+|{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |2°
+|-
+| align="center" |[[Archivo:Bandera C.A. Progreso.png|borde|20x20px]] [[Archivo:Escudo Club Atlético Progreso.png|20x20px]]
+|'''[[Club Atlético Progreso|Progreso]]'''
+|[[Estadio Abraham Paladino|Abraham Paladino]]
+| align="center" |3.800
+|30 de abril de 1917
+| align="center" |28
+| align="center" |3
+| align="center" |1
+| align="center" |–
+|{{bandera|Uruguay}} Zenit
+| align="center" |12°
+|-
+| align="center" |[[Archivo:Bandera Racing Club de M.png|borde|20x20px]] [[Archivo:Racing Club Escudo.png|20x20px]]
+|'''[[Racing Club de Montevideo|Racing]]'''
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+| align="center" |4.500
+|6 de abril de 1919
+| align="center" |57
+| align="center" |4
+| align="center" |–
+| align="center" |–
+|{{Bandera|Alemania}} [[Adidas]]
+| align="center" |7°
+|}
+<small>'''Nota''': Los datos estadísticos acerca de temporadas disputadas, títulos y subtítulos correspondientes al [[Club Atlético Peñarol]] incluyen la trayectoria del [[Central Uruguay Railway Cricket Club]]. Para más información, véase: [[Decanato en el fútbol uruguayo]].</small>
+
+=== Distribución geográfica de los equipos ===
+{| class="wikitable"
+|+
+!Ciudad 
+!Cantidad
+!Equipos
+|-
+|'''[[Archivo:Escudo Montevideo.png|18x18px]] [[Montevideo]]'''
+| align="center" |13
+| align="center" |Albion, Boston River, Central Español, Cerro, Danubio, Defensor Sporting, Liverpool, Montevideo City, Montevideo Wanderers, Nacional, Peñarol, Progreso, Racing
+|-
+|'''[[Archivo:Coat_of_arms_of_Canelones_Department.svg|13x13px]] [[Las Piedras (Uruguay)|Las Piedras]]'''
+| rowspan="3" align="center" |1
+| align="center" |Juventud
+|-
+|'''[[Archivo:Coat_of_arms_of_Maldonado_Department.png|15x15px]] [[Maldonado]]'''
+| align="center" |Deportivo Maldonado
+|-
+|'''[[Archivo:Coat_of_arms_of_Cerro_Largo_Department.png|14x14px]] [[Melo]]'''
+| align="center" |Cerro Largo
+|}
+'''Nota:''' 
+{{listaref|group=n.}}
+
+== Entrenadores ==
+Listado de entrenadores de cada uno de los equipos participantes. En el caso de los entrenadores sustitutos, entre paréntesis se aclara la fecha del debut del nuevo entrenador.
+{| class="wikitable" style="white-space:nowrap; font-size:90%;"
+|- 
+!style=min-width:14em|Equipo
+!style=min-width:14em|Inicial
+!style=min-width:14em|Sustituto(s)
+|-
+|'''[[Archivo:Kit_icon_URU_Albion_v1.png|20x20px]]''' '''[[Albion Football Club|Albion]]'''
+|{{bandera|URU}} [[Federico Nieves]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} Diego Franco Peraza (9° Cl)<ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/albion-vs-defensor-en-vivo-el-pionero-como-local-en-el-parque-saroldi-en-busca-de-salir-de-zona-de-descenso|título=Albion 3-2 Defensor: el Pionero logró sus primeros puntos en el Torneo Clausura y salió de la zona de descenso|fechaacceso=2026-10-09|apellido=País|nombre=El|fecha=2026-10-03|sitioweb=EL PAIS|idioma=es-UY}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_Boston_River_v1.png|20x20px]] [[Club Atlético Boston River|Boston River]]'''
+|{{bandera|ARG}} [[Israel Damonte]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Ignacio Ithurralde]] (7° Ap)<ref>{{Cita web|url=https://www.montevideo.com.uy/Deportes/Ignacio-Ithurralde-fue-confirmado-como-nuevo-director-tecnico-de-Boston-River-uc956292|título=Ignacio Ithurralde fue confirmado como nuevo director técnico de Boston River|fechaacceso=2026-10-09|sitioweb=futbol.com.uy - Montevideo Portal|idioma=es}}</ref><br>{{bandera|URU}} ''[[Diego Jaume]] <sup>'''interino'''</sup>'' (8° Cl)<br>{{bandera|URU}} [[Jorge Cazulo]] (9° Cl)
+|-
+|'''[[Archivo:Kit_icon_URU_Central_Español_v1.png|20x20px]] [[Central Español Fútbol Club|Central Español]]'''
+|{{bandera|URU}} [[Pablo De Ambrosio]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} ''Santiago Sosa'' <sup>'''''interino'''''</sup> ''(1° Int)''<br>{{bandera|ARG}} [[Diego Mario Osella|Diego Osella]] (3° Int)<br>{{bandera|URU}} [[Antonio Pacheco D'Agosti|Antonio Pacheco]] (4° Cl)
+|-
+|'''[[Archivo:Kit_icon_URU_Cerro_v1.png|20x20px]] [[Club Atlético Cerro|Cerro]]'''
+|{{bandera|Uruguay}} [[Nelson Abeijón]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} ''[[Álvaro Pintos (futbolista)|Alvaro Pintos]]'' <sup>'''''interino'''''</sup> ''(7° Ap)''<br>{{bandera|Uruguay}} [[Alejandro Apud]] (8° Ap)<br>{{bandera|URU}} ''[[Jorge Damián Rodríguez Larraura|Jorge Rodríguez]]'' <sup>'''''interino'''''</sup> ''(1° Int)''<br>{{bandera|URU}} [[Alejandro Cappuccio]] (2° Int)
+|-
+|'''[[Archivo:Kit_icon_URU_Cerro_Largo_v1.png|20x20px]] [[Cerro Largo Fútbol Club|Cerro Largo]]'''
+|{{bandera|URU}} [[Danielo Núñez]] <sup>'''Continúa'''</sup>
+|''{{bandera|URU}} Ignacio Ordóñez  <sup>'''interino'''</sup> (2° Int- 1° Cl)''<br>{{bandera|URU}} Ignacio Ordóñez (6° Cl)<br>{{bandera|URU}} [[Bruno Silva]] (10° Cl)<ref>{{Cita web|url=https://www.espn.com.uy/futbol/uruguay/nota/_/id/17343646/bruno-silva-vuelve-a-ser-el-director-tecnico-de-cerro-largo|fechaacceso=2026-10-09|sitioweb=www.espn.com.uy}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_Danubio_v1.png|20x20px]] [[Danubio Fútbol Club|Danubio]]'''
+|{{bandera|ARG}} [[Diego Monarriz]] <sup>'''Nuevo'''</sup>
+|''{{bandera|URU}} [[Gustavo Matosas]]  <sup>'''interino'''</sup> (11° Ap)''<br>{{bandera|URU}} [[Leonardo Ramos]] (1° Int)<br>{{bandera|URU}} [[Gustavo Matosas]] (1° Cl)<br>{{bandera|URU}} [[Leonel Rocco]] (3° Cl)
+|-
+|'''[[Archivo:Kit_icon_URU_Defensor_Sporting_v1.png|20x20px]] [[Defensor Sporting Club|Defensor Sporting]]'''
+|{{bandera|URU}} [[Román Cuello]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} ''Gerardo Miranda  <sup>'''interino'''</sup>  (3° Int- 4° Int)''<br>{{bandera|URU}} [[Mauricio Larriera]] (5° Int)
+|-
+|'''[[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|{{bandera|ARG}} [[Gabriel Di Noia]] <sup>'''Continúa'''</sup>
+|
+|-
+|[[Archivo:Kit_icon_URU_Juventud_v1.png|20x20px]] '''[[Club Atlético Juventud (Las Piedras)|Juventud]]'''
+|{{bandera|ARG}} [[Sebastián Ariel Méndez|Sebastián Méndez]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Sergio Rubén Blanco|Sergio Blanco]] (11°Ap) <ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/sergio-chapita-blanco-es-el-dt-elegido-por-juventud-de-las-piedras-para-reemplazar-al-gallego-mendez|título=Sergio "Chapita" Blanco es el DT elegido por Juventud de Las Piedras para reemplazar al Gallego Méndez|fechaacceso=2026-10-09|apellido=País|nombre=El|fecha=2026-04-06|sitioweb=EL PAIS|idioma=es-UY}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]]'''
+|{{bandera|URU}} [[Camilo Speranza]]  <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} ''[[Gustavo Ferrín]] <sup>'''interino'''</sup>'' ''(11°Ap)''<br>{{bandera|URU}} [[Jorge Fossati]] (14°Ap)<ref>{{Cita web|url=https://www.montevideo.com.uy/Deportes/Apertura-Liverpool-en-el-debut-de-Fossati-goleo-3-0-a-Danubio-en-el-Parque-Viera-uc960791|título=Apertura: Liverpool, en el debut de Fossati, goleó 3-0 a Danubio en el Parque Viera|fechaacceso=2026-11-27|sitioweb=futbol.com.uy - Montevideo Portal|idioma=es}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_City_Torque_v1.png|20x20px]] [[Montevideo City Torque|Montevideo City]]'''
+|{{bandera|URU}} [[Marcelo Méndez Russo|Marcelo Méndez]] <sup>'''Continúa'''</sup>
+|
+|-
+|'''[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]]''' '''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''
+|{{bandera|URU}} [[Mathías Corujo]] <sup>'''Nuevo'''</sup>
+|
+|-
+|'''[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]]'''
+|{{bandera|URU}} [[Jadson Viera]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Jorge Bava]] (8° Ap)<ref>{{Cita web|url=https://www.espn.com.uy/futbol/uruguay/nota/_/id/16484392/jorge-bava-declaraciones-tras-debut-nacional-vs-cerro-largo|fechaacceso=2026-10-09|sitioweb=www.espn.com.uy}}</ref><br>{{bandera|URU}} [[Daniel Carreño]] (3° Cl)<ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/el-debut-de-carreno-en-nacional-el-gesto-a-coates-el-dialogo-con-los-jugadores-y-como-gestiono-los-cambios|título=El debut de Carreño en Nacional: el gesto a Coates, el diálogo con los jugadores y cómo gestionó los cambios|fechaacceso=2026-10-09|apellido=País|nombre=El|fecha=2026-08-24|sitioweb=EL PAIS|idioma=es-UY}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]]'''
+|{{bandera|URU}} [[Diego Aguirre]] <sup>'''Continúa'''</sup>
+|
+|-
+|'''[[Archivo:Kit_icon_URU_Progreso_v1.png|20x20px]] [[Club Atlético Progreso|Progreso]]'''
+|{{bandera|URU}} [[Leonel Rocco]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Tabaré Silva]] (12° Ap)<ref>{{Cita web|url=https://www.espn.com.uy/futbol/uruguay/nota/_/id/16591467/progreso-vs-wanderers-tabare-silva-estreno-dt-victoria-torneo-apertura|título=Tabaré Silva se estrenó como DT de Progreso con victoria sobre Wanderers|fechaacceso=2026-11-27|apellido=ESPN.com|fecha=2026-04-18|sitioweb=ESPN.com.ar|idioma=es}}</ref>
+|-
+|'''[[Archivo:Kit_icon_URU_Racing_v1.png|20x20px]] [[Racing Club de Montevideo|Racing]]'''
+|{{bandera|URU}} [[Cristian Chambian]] <sup>'''Continúa'''</sup>
+|
+|}
+
+== Desarrollo ==
+=== [[Torneo Apertura 2026 (Uruguay)|Torneo Apertura]] - "Rafael Peña" ===
+{{Extracto|Torneo Apertura 2026 (Uruguay)|fragmento=Tabla de posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+=== [[Torneo Intermedio 2026|Torneo Intermedio]] - "Héctor «Manco» Castro" ===
+==== Serie A ====
+{{Extracto|Torneo Intermedio 2026|fragmento=Serie A}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Serie B ====
+{{Extracto|Torneo Intermedio 2026|fragmento=Serie B}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Final ====
+{{Extracto|Torneo Intermedio 2026|fragmento=Final|aviso=no}}
+<!-- Para editar la plantilla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener dos de las mismas. -->
+
+=== [[Torneo Clausura 2026 (Uruguay)|Torneo Clausura]] - "Juan Lema Benso" ===
+{{Extracto|Torneo Clausura 2026 (Uruguay)|fragmento=Tabla de posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+== Tabla anual ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://auf.org.uy/uruguayo-1-division/ AUF]
+<!--Actualizar las posiciones de los equipos aquí-->
+|orden_equipo=PEÑ, MCI, RAC, DPM, LIV, NAC, WAN, ALB, CES, DFS, CRR, JUV, BRI, CRL, PRO, DAN
+<!--Actualizar las clasificaciones de los equipos aquí (definidas a continuación)-->
+|resultado1=CP |resultado2=SF |resultado3=CS |resultado4=CS |resultado5=CP |resultado6=PF |resultado7=CS |resultado8=CS
+<!--Actualice los resultados de los equipos aquí y luego (si es necesario) las posiciones anteriores. No olvides actualizar la fecha anterior (parámetro "actualizado")-->
+|ganados_ALB=13 |empates_ALB=10 |perdidos_ALB=14 |gf_ALB=49 |gc_ALB=46 <!-- Albion -->
+|ganados_BRI=11 |empates_BRI=7 |perdidos_BRI=19 |gf_BRI=35 |gc_BRI=48 <!-- Boston River -->
+|ganados_CES=12 |empates_CES=8 |perdidos_CES=17 |gf_CES=36 |gc_CES=49 <!-- Central Español -->
+|ganados_CRR=12 |empates_CRR=7 |perdidos_CRR=18 |gf_CRR=32 |gc_CRR=53 <!-- Cerro -->
+|ganados_CRL=9 |empates_CRL=11 |perdidos_CRL=17 |gf_CRL=35 |gc_CRL=46 <!-- Cerro Largo -->
+|ganados_DAN=6 |empates_DAN=15 |perdidos_DAN=16 |gf_DAN=31 |gc_DAN=48 <!-- Danubio -->
+|ganados_DFS=10 |empates_DFS=13 |perdidos_DFS=14 |gf_DFS=37 |gc_DFS=44 <!-- Defensor Sporting -->
+|ganados_DPM=18 |empates_DPM=9 |perdidos_DPM=10 |gf_DPM=54 |gc_DPM=34 <!-- Deportivo Maldonado -->
+|ganados_JUV=10 |empates_JUV=11 |perdidos_JUV=16 |gf_JUV=38 |gc_JUV=46 <!-- Juventud -->
+|ganados_LIV=17 |empates_LIV=11 |perdidos_LIV=9 |gf_LIV=49 |gc_LIV=34 <!-- Liverpool -->
+|ganados_MCI=19 |empates_MCI=8 |perdidos_MCI=10 |gf_MCI=62 |gc_MCI=44 <!-- Montevideo City -->
+|ganados_WAN=16 |empates_WAN=9 |perdidos_WAN=12 |gf_WAN=46 |gc_WAN=45 <!-- Montevideo Wanderers -->
+|ganados_NAC=19 |empates_NAC=5 |perdidos_NAC=13 |gf_NAC=54 |gc_NAC=45 <!-- Nacional -->
+|ganados_PEÑ=20 |empates_PEÑ=10 |perdidos_PEÑ=7 |gf_PEÑ=56 |gc_PEÑ=29 <!-- Peñarol -->
+|ganados_PRO=10 |empates_PRO=7 |perdidos_PRO=20 |gf_PRO=34 |gc_PRO=52 <!-- Progreso -->
+|ganados_RAC=17 |empates_RAC=13 |perdidos_RAC=7 |gf_RAC=48 |gc_RAC=33 <!-- Racing -->
+|ajustar_puntos_PEÑ=-1
+|hth_PEÑ=La Comisión Disciplinaria de la Asociación Uruguaya de Fútbol sancionó al Club Atlético Peñarol con la quita de un punto en el Torneo Clausura 2026, cuatro partidos como local a puertas cerradas. Esta medida se tomó tras los incidentes ocurridos entre su parcialidad y la seguridad en el CDS.
+|ajustar_puntos_CRR=-1
+|hth_CRR=La Comisión Disciplinaria de la Asociación Uruguaya de Fútbol sancionó al Club Atlético Cerro con la quita de un punto en el Torneo Intermedio 2026, un partido como local a puertas cerradas y dar por perdido el partido 4-0. Esta medida se tomó tras los incidentes ocurridos entre su parcialidad y la seguridad del Club Nacional de Football en el Gran Parque Central.
+<!--Definiciones de equipo (enlaces wiki en la tabla)-->
+|nombre_ALB={{AUF|Albion}}
+|nombre_BRI={{AUF|Boston River}}
+|nombre_CES={{AUF|Central Español}}
+|nombre_CRR={{AUF|Cerro}}
+|nombre_CRL={{AUF|Cerro Largo}}
+|nombre_DAN={{AUF|Danubio}}
+|nombre_DFS={{AUF|Defensor Sporting}}
+|nombre_DPM={{AUF|Deportivo Maldonado}}
+|nombre_JUV={{AUF|Juventud}}
+|nombre_LIV={{AUF|Liverpool}}
+|nombre_MCI={{AUF|Montevideo City Torque}}
+|nombre_WAN={{AUF|Montevideo Wanderers}}
+|nombre_NAC={{AUF|Nacional}}
+|nombre_PEÑ={{AUF|Peñarol}}
+|nombre_PRO={{AUF|Progreso}}
+|nombre_RAC={{AUF|Racing}}
+<!--Definiciones de las columnas de clasificación y descenso, usar verde para los mejores clasificados, luego azul seguido de amarillo. Los diferentes niveles de las mismas competiciones deberían tener diferentes tonos de color como verde1, verde2, etc.-->
+|color_CP = verde1
+|color_FG = verde2
+|color_SF = verde3
+|color_PF = verde4
+|color_CS = azul1
+<!--Configuración y reglas de tabla-->
+|reglas_clasificacion = 1) puntos; 2) diferencia de goles; 3) número de goles marcados.
+}}
+{| border="1" cellspacing="0" cellpadding="3" align="center" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #88DE88;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase de grupos''' de la [[Copa Libertadores 2027]] como finalista del [[Campeonato Uruguayo de Primera División 2026|Campeonato Uruguayo 2026]].
+|-
+| width="20" style="background: #BCF9BC;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase 2''' de la [[Copa Libertadores 2027]] como el equipo no finalista mejor ubicado en la tabla anual.
+|-
+| width="20" style="background: #D0FFD0;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase 1''' de la [[Copa Libertadores 2027]] como campeón de la [[Copa AUF Uruguay 2026|Copa Uruguay 2026]].
+|-
+| width="20" style="background: #C1DCF1;" |[[Archivo:Conmebol-sudamericana.svg|50px]]
+| align="left" bgcolor="#ffffff" |Clasificados a la [[Copa Sudamericana 2027]].
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]]
+| bgcolor="#BCF9BC" |3
+|8
+| bgcolor="#C1DCF1" |5
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |5
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_City_Torque_v1.png|20x20px]] [[Montevideo City Torque|Montevideo City]]
+|15
+|12
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+|9
+|8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Racing_v1.png|20x20px]] [[Racing Club de Montevideo|Racing]]
+|14
+|13
+|8
+| bgcolor="#C1DCF1" |4
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#BCF9BC" |3
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#C1DCF1" |4
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]]
+| bgcolor="#C1DCF1" |4
+|9
+|10
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+|8
+|9
+| bgcolor="#C1DCF1" |5
+|9
+|10
+|8
+|9
+|10
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]]
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#BCF9BC" |3
+|8
+|10
+|8
+|10
+| bgcolor="#C1DCF1" |5
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |5
+|8
+| bgcolor="#C1DCF1" |5
+|8
+|9
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+|8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]] [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|9
+| bgcolor="#C1DCF1" |5
+|11
+|10
+|9
+|10
+|8
+|11
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+|12
+|13
+|11
+|13
+|10
+|9
+|8
+|8
+|8
+|8
+|8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Albion_v1.png|20x20px]] [[Albion Football Club|Albion]]
+|10
+| bgcolor="#C1DCF1" |7
+|9
+|11
+|11
+|12
+|12
+|10
+|10
+|8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+|8
+|9
+|9
+|9
+|9
+|9
+|10
+|11
+|9
+|8
+|8
+|8
+|8
+|8
+|8
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Central_Español_v1.png|20x20px]] [[Central Español Fútbol Club|Central Español]]
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#9DEF9D" |2
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |7
+|9
+|9
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |4
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+|8
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|10
+|10
+|10
+|10
+|9
+|9
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Defensor_Sporting_v1.png|20x20px]] [[Defensor Sporting Club|Defensor Sporting]]
+|8
+| bgcolor="#C1DCF1" |4
+| bgcolor="#9DEF9D" |2
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+|9
+| bgcolor="#C1DCF1" |7
+|8
+|9
+|10
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+|8
+|8
+|10
+|11
+|11
+|11
+|11
+|11
+|11
+|11
+|12
+|13
+|13
+|12
+|12
+|10
+|11
+|11
+|13
+|13
+|11
+|11
+|10
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Cerro_v1.png|20x20px]] [[Club Atlético Cerro|Cerro]]
+|12
+|15
+|15
+|14
+|15
+|16
+|16
+|15
+|15
+|14
+|14
+|15
+|15
+|16
+|16
+|16
+|15
+|16
+|16
+|16
+|15
+|15
+|15
+|14
+|15
+|14
+|14
+|13
+|13
+|13
+|13
+|12
+|12
+|14
+|14
+|12
+|11
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Juventud_v1.png|20x20px]] [[Club Atlético Juventud (Las Piedras)|Juventud]]
+|13
+|11
+|13
+|15
+|12
+|14
+|15
+|16
+|16
+|16
+|15
+|16
+|16
+|14
+|14
+|12
+|13
+|13
+|14
+|14
+|12
+|12
+|13
+|13
+|13
+|11
+|11
+|11
+|9
+|9
+|10
+|9
+|9
+|9
+|9
+|10
+|12
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Boston_River_v1.png|20x20px]] [[Club Atlético Boston River|Boston River]]
+|11
+|14
+|14
+|13
+|14
+|15
+|13
+|14
+|13
+|13
+|13
+|12
+|13
+|12
+|13
+|11
+|12
+|12
+|12
+|12
+|13
+|14
+|12
+|12
+|11
+|12
+|12
+|14
+|14
+|14
+|14
+|13
+|11
+|12
+|13
+|14
+|13
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Cerro_Largo_v1.png|20x20px]] [[Cerro Largo Fútbol Club|Cerro Largo]]
+| bgcolor="#C1DCF1" |6
+|10
+|12
+|12
+|13
+|11
+|11
+|12
+|12
+|11
+|11
+|11
+|12
+|11
+|12
+|14
+|11
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|11
+|12
+|12
+|14
+|14
+|11
+|12
+|13
+|14
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Progreso_v1.png|20x20px]] [[Club Atlético Progreso|Progreso]]
+|16
+|16
+|16
+|16
+|16
+|13
+|14
+|13
+|14
+|15
+|16
+|14
+|14
+|15
+|15
+|15
+|16
+|15
+|15
+|15
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|15
+|16
+|16
+|16
+|15
+|15
+|15
+|15
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Danubio_v1.png|20x20px]] [[Danubio Fútbol Club|Danubio]]
+| bgcolor="#C1DCF1" |7
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |6
+|9
+|8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+|11
+|12
+|10
+|10
+|9
+|10
+|11
+|13
+|14
+|14
+|13
+|13
+|14
+|13
+|14
+|15
+|14
+|15
+|15
+|15
+|15
+|16
+|15
+|15
+|15
+|16
+|16
+|16
+|16
+|}
+
+== Tabla del descenso ==
+{| align="center" border="0" cellspacing="0" cellpadding="3" style="font-size: 90%; border-collapse:collapse"
+! width="30" |<span style="color:#000000">{{abreviatura|Pos.|Posición}}</span>
+! width="180" |<span style="color:#000000">Equipo</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2025|Partidos Jugados 2025}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2025|Puntos Tabla Anual 2025}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2026|Partidos Jugados 2026}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2026|Puntos Tabla Anual 2026}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PTS|Puntos Totales}}</span>
+! width="45" |<span style="color:#000000">{{abreviatura|DG|Diferencia de goles}}</span>
+! width="70" |<span style="color:#000000">{{abreviatura|Prom.|Promedio}}</span>
+|- align="center" bgcolor="#f5f5f5"
+|'''1.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]]
+| 37
+| 78
+| 37
+| 69
+| 74
+|'''147'''
+| +59
+|'''1,986'''
+|- align="center" bgcolor="#f5f5f5"
+|'''2.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]]
+| 37
+| 79
+| 37
+| 62
+| 74
+|'''141'''
+| +52
+|'''1,905'''
+|- align="center" bgcolor="#f5f5f5"
+|'''3.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]]
+| 37
+| 65
+| 37
+| 62
+| 74
+|'''127'''
+| +28
+|'''1,716'''
+|- align="center" bgcolor="f5f5f5"
+|'''4.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]
+| –
+| –
+| 37
+| 63
+| 37
+|'''63'''
+| +20
+|'''1,703'''
+|- align="center" bgcolor="#f5f5f5"
+|'''5.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Racing_v1.png|20x20px]] [[Racing Club de Montevideo|Racing]]
+| 37
+| 53
+| 37
+| 64
+| 74
+|'''117'''
+| +16
+|'''1,581'''
+|- align="center" bgcolor="#f5f5f5"
+|'''6.°'''
+| align="left" |[[Archivo:Kit_icon_URU_City_Torque_v1.png|20x20px]] [[Montevideo City Torque|Montevideo City]]
+| 37
+| 49
+| 37
+| 65
+| 74
+|'''114'''
+| +19
+|'''1,541'''
+|- align="center" bgcolor="#f5f5f5"
+|'''7.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Defensor_Sporting_v1.png|20x20px]] [[Defensor Sporting Club|Defensor Sporting]]
+| 37
+| 61
+| 37
+| 43
+| 74
+|'''104'''
+| −3
+|'''1,405'''
+|- align="center" bgcolor="#f5f5f5"
+|'''8.°'''
+| align="left" | [[Archivo:Kit_icon_URU_Juventud_v1.png|20x20px]] [[Club Atlético Juventud (Las Piedras)|Juventud]]
+| 37
+| 61
+| 37
+| 41
+| 74
+|'''102'''
+| −2
+|'''1,378'''
+|- align="center" bgcolor="#f5f5f5"
+|'''9.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Albion_v1.png|20x20px]] [[Albion Football Club|Albion]]
+| –
+| –
+| 37
+| 49
+| 37
+|'''49'''
+| +3
+|'''1,324'''
+|- align="center" bgcolor="#f5f5f5"
+|'''10.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Boston_River_v1.png|20x20px]] [[Club Atlético Boston River|Boston River]]
+| 37
+| 55
+| 37
+| 40
+| 74
+|'''95'''
+| −2
+|'''1,284'''
+|- align="center" bgcolor="#f5f5f5"
+|'''11.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]] [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+| 37
+| 31
+| 37
+| 57
+| 74
+|'''88'''
+| −22
+|'''1,189'''
+|- align="center" bgcolor="#f5f5f5"
+|'''12.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Central_Español_v1.png|20x20px]] [[Central Español Fútbol Club|Central Español]]
+| –
+| –
+| 37
+| 44
+| 37
+|'''44'''
+| −13
+|'''1,189'''
+|- align="center" bgcolor="#f5f5f5"
+|'''13.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Cerro_v1.png|20x20px]] [[Club Atlético Cerro|Cerro]]
+| 37
+| 46
+| 37
+| 42
+| 74
+|'''88'''
+| −31
+|'''1,189'''
+|- align="center" bgcolor="#FFB0B0"
+|'''14.°'''
+| align="left" |'''[[Archivo:Kit_icon_URU_Cerro_Largo_v1.png|20x20px]] [[Cerro Largo Fútbol Club|Cerro Largo]] (D)'''
+| 37
+| 49
+| 37
+| 38
+| 74
+|'''87'''
+| −9
+|'''1,176'''
+|- align="center" bgcolor="#FFB0B0"
+|'''15.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Danubio_v1.png|20x20px]] '''[[Danubio Fútbol Club|Danubio]]''' '''(D)'''
+| 37
+| 43
+| 37
+| 33
+| 74
+|'''76'''
+| −18
+|'''1,027'''
+|- align="center" bgcolor="FFB0B0"
+|'''16.°'''
+| align="left" |[[Archivo:Kit_icon_URU_Progreso_v1.png|20x20px]] '''[[Club Atlético Progreso|Progreso]]''' '''(D)'''
+| 37
+| 39
+| 37
+| 37
+| 74
+|'''76'''
+| −40
+|'''1,027'''
+|- align="center"
+| colspan="10" style="color:#000000;" |Última actualización: '''{{fecha|23|11|2026}}'''
+|}
+{| align="center"
+|
+{| border="1" cellspacing="0" cellpadding="3" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FFB0B0" |[[Archivo:Logo_Campeonato_Uruguayo_Segunda_División_Profesional.png|50px]]
+| align="left" bgcolor="#ffffff" |Descendieron al [[Campeonato Uruguayo de Segunda División 2027]]
+|}
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]]
+|4
+|4
+|3
+|3
+|1
+|2
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|2
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]]
+|3
+|3
+|2
+|4
+|2
+|3
+|2
+|2
+|2
+|2
+|3
+|2
+|2
+|2
+|2
+|3
+|2
+|3
+|3
+|3
+|2
+|2
+|2
+|3
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]]
+|5
+|5
+|5
+|5
+|5
+|4
+|4
+|4
+|4
+|5
+|4
+|4
+|6
+|5
+|5
+|7
+|6
+|6
+|7
+|7
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|3
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]
+|2
+|1
+|4
+|1
+|3
+|1
+|3
+|3
+|3
+|3
+|2
+|3
+|3
+|3
+|3
+|2
+|3
+|2
+|1
+|2
+|3
+|3
+|3
+|2
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|4
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_Racing_v1.png|20x20px]] [[Racing Club de Montevideo|Racing]]
+|9
+|10
+|8
+|8
+|8
+|7
+|6
+|6
+|6
+|6
+|5
+|5
+|5
+|6
+|6
+|6
+|5
+|5
+|6
+|6
+|6
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_City_Torque_v1.png|20x20px]] [[Montevideo City Torque|Montevideo City]]
+|11
+|12
+|11
+|10
+|9
+|9
+|8
+|8
+|9
+|10
+|11
+|11
+|11
+|11
+|10
+|11
+|10
+|10
+|10
+|9
+|8
+|9
+|9
+|7
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_Defensor_Sporting_v1.png|20x20px]] [[Defensor Sporting Club|Defensor Sporting]]
+|6
+|6
+|6
+|6
+|6
+|6
+|5
+|5
+|5
+|7
+|7
+|6
+|7
+|7
+|7
+|8
+|8
+|8
+|8
+|8
+|9
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|7
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_Juventud_v1.png|20x20px]] [[Club Atlético Juventud (Las Piedras)|Juventud]]
+|7
+|7
+|7
+|7
+|7
+|8
+|7
+|7
+|8
+|9
+|9
+|10
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|10
+|10
+|10
+|10
+|10
+|9
+|7
+|7
+|7
+|7
+|7
+|7
+|7
+|7
+|7
+|7
+|7
+|8
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Albion_v1.png|20x20px]] [[Albion Football Club|Albion]]
+| bgcolor="#FFB0B0" |16
+|8
+|10
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |16
+|13
+|10
+|11
+|12
+|8
+|7
+|4
+|4
+|4
+|4
+|4
+|7
+|4
+|4
+|5
+|6
+|7
+|9
+|10
+|11
+|12
+|12
+|12
+| bgcolor="#FFB0B0" |14
+|12
+|10
+|10
+|9
+|9
+|9
+|9
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_Boston_River_v1.png|20x20px]] [[Club Atlético Boston River|Boston River]]
+|8
+|9
+|9
+|9
+|10
+|10
+|10
+|11
+|10
+|8
+|10
+|9
+|10
+|10
+|11
+|10
+|11
+|11
+|11
+|11
+|12
+|11
+|11
+|11
+|11
+|10
+|10
+|10
+|10
+|9
+|9
+|9
+|9
+|10
+|10
+|10
+|10
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]] [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+|13
+|13
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|12
+|13
+|13
+|13
+|13
+|13
+|13
+|11
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Central_Español_v1.png|20x20px]] [[Central Español Fútbol Club|Central Español]]
+|1
+|2
+|1
+|2
+|4
+|5
+|9
+|9
+|7
+|4
+|6
+|8
+|8
+|8
+|8
+|5
+|7
+|4
+|5
+|5
+|7
+|7
+|6
+|6
+|7
+|9
+|9
+|9
+|9
+|10
+|10
+|12
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|12
+|11
+|12
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Cerro_v1.png|20x20px]] [[Club Atlético Cerro|Cerro]]
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFBOBO" |14
+| bgcolor="#FFBOBO" |14
+| bgcolor="#FFBOBO" |14
+| bgcolor="#FFBOBO" |14
+| bgcolor="#FFBOBO" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|13
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|12
+|12
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|13
+|- style="font-size: 86%;"
+| [[Archivo:Kit_icon_URU_Cerro_Largo_v1.png|20x20px]] [[Cerro Largo Fútbol Club|Cerro Largo]]
+|10
+|11
+|12
+|11
+|11
+|11
+|11
+|12
+|12
+|11
+|12
+|12
+|12
+|12
+|12
+|12
+|12
+|12
+|12
+|12
+|11
+|12
+|12
+|12
+|12
+|12
+|11
+|11
+|11
+|11
+|11
+|11
+|11
+|11
+|11
+|12
+|bgcolor="#FFB0B0" |14
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Danubio_v1.png|20x20px]] [[Danubio Fútbol Club|Danubio]]
+|12
+|13
+|13
+|12
+|12
+|12
+|12
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+|- style="font-size: 86%;"
+|[[Archivo:Kit_icon_URU_Progreso_v1.png|20x20px]] [[Club Atlético Progreso|Progreso]]
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+|}
+
+== Definición del campeonato ==
+{| class="wikitable" style="font-size:95%"
+!Equipo
+!Método de clasificación
+|-
+|{{AUF|Racing}}
+|Campeón del [[Torneo Apertura 2026 (Uruguay)|Torneo Apertura]]
+|-
+|{{AUF|Liverpool}}
+|Campeón del [[Torneo Clausura 2026 (Uruguay)|Torneo Clausura]]
+|-
+|{{AUF|Peñarol}}
+|Ganador de la Tabla Anual
+|}
+
+=== Cuadro ===
+{| border="0" cellpadding="0" cellspacing="0" style="font-size: 90%; margin:1em 2em 1em 1em;"
+|&nbsp;
+| colspan="2" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Semifinal
+| colspan="2" |
+| colspan="3" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Final
+|-
+|&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Racing}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |2&nbsp;{{small|(2)}}
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''{{AUF|Liverpool}}'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''2&nbsp;{{small|(4)}}'''
+| rowspan="2" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="7" |
+| colspan="4" |
+| colspan="2" |
+|
+|-
+| height="6" |
+| colspan="3" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Liverpool}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" | 1
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" | 0 
+|-
+| height="3" |
+| colspan="3" |
+|
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''{{AUF|Peñarol}}'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''1'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''1'''
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+* ''<small>Los horarios corresponden al [[huso horario]] de [[Uruguay]] ([[UTC-03:00]]).</small>''
+
+=== Semifinal ===
+{{Partido
+|fecha= {{fecha|27|11|}}
+|hora= 20:30 
+|local= [[Racing Club de Montevideo|Racing]] [[Archivo:Racing Club Escudo.png|11px]]
+|resultado= 2:2 {{sin negrita|(2:2, 1:0)}}
+|visita= '''{{AUF|Liverpool}}
+|prórroga= sí
+|resultado penalti= 2:4
+|goleslocal= [[Esteban Da Silva|E. Da Silva]] {{gol|22}}<br />[[Thiago Caetano Fernández|Fernández]] {{gol|90+1}}
+|golesvisita= [[Rubén Bentancourt|Bentancourt]] {{gol|61}}<br />[[Santiago Laquidaín|Laquidaín]] {{gol|90+7}}
+|penaltis1= [[Ramiro Brazionis|Brazionis]] {{penfallo}}<br />[[Franco Suárez|Suárez]] {{pengol}}<br />[[José Varela Rebollo|Varela]] {{pengol}}<br />[[Juan Pablo Bosca|Bosca]] {{penfallo}}
+|penaltis2= {{pengol}} [[Diego Zabala|Zabala]]<br />{{pengol}} [[Facundo Barceló|Barceló]]<br />{{penfallo}} Bentancourt<br />{{pengol}} [[Diego Romero Lanz|Romero]]<br />{{pengol}} [[Federico Martínez Berroa|Martínez]]
+|reporte= https://ar.soccerway.com/partido/liverpool-m-0KuKBKxT/racing-montevideo-thR1R82f/?mid=j10uaST6
+|estadio= [[Estadio Domingo Burgueño Miguel]]
+|ciudad= [[Maldonado]]
+|refe= Javier Burgos
+|var= Christian Ferreyra
+}}
+
+=== Final ===
+{{Partido
+|competición=Ida
+|fecha={{fecha|3|12|}}
+|hora=20:00
+|local=[[Liverpool Fútbol Club|Liverpool]] [[Archivo:Escudo-Liverpool.png|11px]]
+|resultado= 1:1 {{sin negrita|(1:0)}}
+|visita={{AUF|Peñarol}}
+|goleslocal= [[Rubén Bentancourt|Bentancourt]] {{gol|45}}
+|golesvisita= [[Matías Arezo|Arezo]] {{gol|53}}
+|reporte= https://ar.soccerway.com/partido/liverpool-m-0KuKBKxT/penarol-r1hkKQek/?mid=6RRAAbc2
+|estadio= [[Estadio Alfredo Víctor Viera]]
+|ciudad= [[Montevideo]]
+|refe= [[Andrés Matonte]]
+|var=Antonio García
+}}
+{{Partido
+|competición=Vuelta
+|fecha={{fecha|6|12|}}
+|hora=19:00
+|local='''[[Club Atlético Peñarol|Peñarol]]''' [[Archivo:Escudo-club-atletico-penarol.png|11px]]
+|resultado= 1:0 {{sin negrita|(1:0)}}
+|visita={{AUF|Liverpool}}
+|global = 2:1
+|goleslocal= [[Matías Arezo|Arezo]] {{gol|8}}
+|golesvisita=
+|reporte= https://ar.soccerway.com/partido/liverpool-m-0KuKBKxT/penarol-r1hkKQek/?mid=z16fIAG8
+|estadio=[[Estadio Campeón del Siglo]]
+|ciudad=[[Montevideo]]
+|refe= [[Esteban Ostojich]]
+|var= [[Leodán González]]
+}}
+<br>
+{| cellspacing=0 width=100%
+|-
+|align="center" |[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=50px}}
+|-
+| align="center" |'''Campeón Uruguayo 2026<br>[[Archivo:Escudo-penarol-2015.svg|60px]]<br />[[Club Atlético Peñarol|Peñarol]]<br />53º título'''{{Refn|La controversia parte de la cantidad de Campeonatos Uruguayos obtenidos por Peñarol, que varía si se lo considera como la continuación del CURCC (53) o no (48). Al respecto, véase la [[Decanato en el fútbol uruguayo|controversia por el decanato]].|name="Peñarol+CURCC/Títulos"|group=n.}}
+|}
+{{clear}}
+
+== Estadísticas ==
+
+=== Máximos goleadores ===
+{| align="center" cellpadding="2" cellspacing="0" style="background:#F5FAFF; border:1px #AAA solid; border-collapse:collapse; font-size:90%" width="50%"
+|- align="center" style="color:white" bgcolor="#006699"
+! width="20%" |Jugador
+! width="20%" |Club
+! width="5%" |Goles
+! width="5%" |Minutos
+|- bgcolor="D0E7FF"
+| {{bandera|URU}} '''[[Maxi Gómez|Maximiliano Gómez]]'''
+| '''[[Club Nacional de Football|Nacional]]'''
+| <center>'''19'''
+| <center>'''2365''''
+|-
+| {{bandera|ARG}} [[Álvaro López (futbolista argentino)|Álvaro López]]
+| [[Albion Football Club|Albion]]
+| <center>'''18'''
+| <center>2180'
+|-
+| {{bandera|URU}} [[Matías Arezo]]
+| [[Club Atlético Peñarol|Peñarol]]
+| <center>'''17'''
+| <center>2803'
+|-
+| {{bandera|URU}} [[Salomón Rodríguez]]
+| [[Montevideo City Torque]]
+| <center>'''14'''
+| <center>2358'
+|-
+| {{bandera|URU}} [[Federico Martínez]]
+| [[Liverpool Fútbol Club|Liverpool]]
+| <center>'''14'''
+| <center>2652'
+|}
+<center>'''Fuente:''' [https://www.auf.org.uy/liga-auf-uruguaya/ Liga AUF Uruguaya]</center>
+
+== Récords ==
+
+* '''Mayor número de goles marcados en un partido''':
+
+* '''Mayor victoria local''':
+
+* '''Mayor victoria visitante''':
+
+* '''Mayor racha de victorias consecutivas''':
+
+* '''Mayor racha de partidos sin perder''':
+
+* '''Mayor racha de partidos sin ganar''':
+
+* '''Mayor racha de derrotas consecutivas''':
+
+* '''Partido con mayor asistencia de público''':
+
+== Resumen de la temporada ==
+
+=== Campeones y subcampeones ===
+{| cellspacing="0" cellpadding="2" border="20" width="70%" align="center" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 100%;"
+|- align="center" bgcolor="#004799" style="color:white;"
+!Competición
+!Campeón
+!Subcampeón
+|- align="center"
+|[[Supercopa Uruguaya 2026|Supercopa Uruguaya]]
+|'''[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]] (3)'''
+|[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]]
+|- align="center"
+|[[Torneo Apertura 2026 (Uruguay)|Torneo Apertura]]
+|'''[[Archivo:Kit_icon_URU_Racing_v1.png|20x20px]] [[Racing Club de Montevideo|Racing]] (1)'''
+|[[Archivo:Kit_icon_URU_Deportivo_Maldonado_v1.png|20x20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]
+|- align="center"
+|[[Torneo Intermedio 2026|Torneo Intermedio]]
+|'''[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]] (2)'''
+|[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]] [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|- align="center"
+|[[Torneo Clausura 2026 (Uruguay)|Torneo Clausura]]
+|'''[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]] (3)'''
+|[[Archivo:Kit_icon_URU_City_Torque_v1.png|20x20px]] [[Montevideo City Torque|Montevideo City]]
+|- align="center"
+|[[Primera División de Uruguay|Campeonato Uruguayo]]
+|'''[[Archivo:Kit_icon_URU_Peñarol_v1.png|20x20px]] [[Club Atlético Peñarol|Peñarol]] (55)'''
+|[[Archivo:Kit_icon_URU_Liverpool_v1.png|20x20px]] [[Liverpool Fútbol Club|Liverpool]]
+|- align="center"
+|[[Copa AUF Uruguay 2026|Copa Uruguay]]
+|'''[[Archivo:Kit_icon_URU_Nacional_v1.png|20x20px]] [[Club Nacional de Football|Nacional]] (1)'''
+|[[Archivo:Kit_icon_URU_Juventud_v1.png|20x20px]] [[Club Atlético Juventud (Las Piedras)|Juventud]]
+|}
+
+=== Clasificados a la [[Copa Libertadores 2027]] ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Escudo del Club Atlético Peñarol.svg|60x60px]]
+| width="10%" |[[Archivo:Escudo-Liverpool.png|60x60px]]
+| width="10%" |[[Archivo:City Football Group Limited ®.png|60x60px]]
+| width="10%" |[[Archivo:Club Nacional de Football logo.svg|60x60px]]
+|- align="center"
+![[Club Atlético Peñarol|Peñarol]]
+![[Liverpool Fútbol Club|Liverpool]]
+![[Montevideo City Torque]]
+![[Club Nacional de Football|Nacional]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+=== Clasificados a la [[Copa Sudamericana 2027]] ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Racing Club Escudo.png|60x60px]]
+| width="10%" |[[Archivo:Escudo Deportivo Maldonado.png|60x60px]]
+| width="10%" |[[Archivo:Escudo del Montevideo Wanderers Futbol Club.png|60x60px]]
+| width="10%" |[[Archivo:Emblem icon dark blue-red.png|60x60px]]
+|- align="center"
+![[Racing Club de Montevideo|Racing]]
+![[Club Deportivo Maldonado|Deportivo Maldonado]]
+![[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+![[Albion Football Club|Albion]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2026]] ''(segunda categoría)''
+* [[Campeonato Uruguayo de Primera Divisional C 2026]] (''tercera categoría)''
+* [[Campeonato Uruguayo de Divisional D 2026]] ''(cuarta categoría)''
+* [[Copa AUF Uruguay 2026]]
+
+== Notas ==
+<references group="n."/>
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2025|2025]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo]]
+| período = '''2026'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2027|2027]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Fútbol en Uruguay en 2026]]

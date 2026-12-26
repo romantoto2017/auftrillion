@@ -1,0 +1,3349 @@
+{{Ficha de campeonato
+| nombre        = Campeonato Uruguayo<br /> 2014-15
+| imagen        = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_tamaño = 200x200px
+| imagen_pie    = 
+| ubicación     = {{Bandera|Uruguay}}
+| fecha         = 16 de agosto de 2014<br />14 de junio de 2015
+| edición       = CXI
+| participantes = 16
+| primero       = '''{{AUF|Nacional}}'''
+| segundo       = {{AUF|Peñarol}}
+| tercero       = {{AUF|River Plate}}
+| cuarto        = {{AUF|Danubio}}
+| est_nombre1   = Máximo goleador
+| est1          = {{bandera|Uruguay}} [[Iván Alonso]] <br /> ({{AUF|Nacional}})<br />(23 goles)
+| est_nombre2   = Valla menos vencida
+| est2          = {{bandera|Uruguay}} [[Gustavo Munúa]]<br /> ({{AUF|Nacional}})<br />(28 goles)
+| est_nombre3   = Premio Fair Play
+| est3          = {{AUF|Nacional}}
+| est_nombre4   = Mejor jugador 
+| est4          = {{bandera|URU|tamaño=15px}} [[Gonzalo Porras]]<br />({{AUF|Nacional}})
+| est_nombre5   = Joven Talento 
+| est5          = {{Bandera|URU}} [[Michael Santos]]<br />({{AUF|River Plate}})
+| goles         = 685
+| Ascendidos    = {{AUF|Tacuarembó}}<br /> {{AUF|Atenas}}<br /> {{AUF|Rampla Juniors}}                         
+| Descendidos   = {{AUF|Liverpool}}<br /> {{AUF|Cerro Largo}}<br /> {{AUF|Miramar Misiones}}
+| anterior      = [[Campeonato Uruguayo de Primera División 2013-14|Campeonato Uruguayo<br />2013-14]]
+| siguiente     = [[Campeonato Uruguayo de Primera División 2015-16|Campeonato Uruguayo<br />2015-16]]
+}}
+
+El '''[[Primera División Profesional de Uruguay|Campeonato Uruguayo]] 2014-15''', denominado '''Torneo Uruguayo Copa [[Coca-Cola]] 2014-15''' por motivos publicitarios, es el '''111.º'''&nbsp;torneo de [[Primera División Profesional de Uruguay|primera división]] del [[fútbol uruguayo]] organizado por la [[Asociación Uruguaya de Fútbol|AUF]], correspondiente a la temporada 2014-2015. 
+
+El campeonato empezó a disputarse el 16 de agosto de 2014. El torneo Apertura se denominó «100 años de [[Rampla Juniors Fútbol Club|Rampla Juniors]]», mientras que el Clausura se llamó «100 años de [[Liverpool Fútbol Club]]».
+
+El campeón fue el [[Club Nacional de Football]], luego de derrotar al [[Club Atlético Peñarol]] en la semifinal. Habiendo sido al mismo tiempo vencedor de la Tabla Anual no hubo necesidad de jugar finales.<ref>{{cita web|url=http://www.ovaciondigital.com.uy/futbol/clasico-finales-uruguayo-nacional-penarol.html|título=Sentite campeón|editorial=Ovación|fechaacceso=8 de julio de 2015}}</ref>
+
+== Equipos participantes ==
+
+=== Relevos temporada anterior ===
+{|width=100%
+|valign=top width=50%|
+{| align=center border=1 width=90% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ '''Ascensos'''
+|- bgcolor=#ACE1AF style="color:black;"
+!Club
+!Ascendido como
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Green_Arrow_Up.svg|15px]] [[Tacuarembó Fútbol Club|Tacuarembó]]||Campeón [[Campeonato Uruguayo de Segunda División 2013-14|Segunda División 2013-14]]
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Green_Arrow_Up.svg|15px]] [[Club Atlético Atenas (San Carlos)|Atenas]]||Subcampeón [[Campeonato Uruguayo de Segunda División 2013-14|Segunda División 2013-14]]
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Green_Arrow_Up.svg|15px]] [[Rampla Juniors Fútbol Club|Rampla Juniors]] ||Ganador playoffs [[Campeonato Uruguayo de Segunda División 2013-14|Segunda División 2013-14]]
+|}
+|valign=top width=50%|
+{| align=center border=1 width=90% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|+ '''Descensos'''
+|- bgcolor=#FFCCCC style="color:black;"
+!Club
+!Descendido como
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Red_Arrow_Down.svg|15px]] [[Liverpool Fútbol Club|Liverpool ]]||14° [[Campeonato Uruguayo de Fútbol 2013-14#Tabla del descenso|Tabla del descenso 2013-14]]
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Red_Arrow_Down.svg|15px]] [[Cerro Largo Fútbol Club|Cerro Largo ]]||15° [[Campeonato Uruguayo de Fútbol 2013-14#Tabla del descenso|Tabla del descenso 2013-14]]
+|- style="text-align:center;"
+|style="text-align:left;"|[[Archivo:Red_Arrow_Down.svg|15px]] [[Club Sportivo Miramar Misiones|Miramar Misiones ]] ||16° [[Campeonato Uruguayo de Fútbol 2013-14#Tabla del descenso|Tabla del descenso 2013-14]]
+|}
+|}
+
+=== Datos de los equipos ===
+Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]], [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Las fechas de fundación de los equipos son las declaradas por los propios clubes implicados.Existe [[Decanato en el fútbol uruguayo|controversia]] en la fecha de fundación del [[Club Atlético Peñarol]] en virtud de la continuidad o no del club con el [[Central Uruguay Railway Cricket Club]]. La posición oficial del club asume un cambio de nominación del antiguo club fundado el 28 de diciembre de 1891. La otra posición figura a Peñarol como un club original fundado el 13 de diciembre de 1913. Por su parte, las fechas de fundación de [[Central Español Fútbol Club|Central]], [[Defensor Sporting Club|Defensor]] y [[Centro Cultural y Deportivo El Tanque Sisley|El Tanque]] referencian a la fundación original del equipo de fútbol y no toman en cuenta las futuras fusiones con otras entidades que estos clubes sufrieron.
+
+La columna "estadio" refleja el estadio dónde el equipo más veces oficia de local en sus partidos, pero no indica que el equipo en cuestión sea propietario del mismo. El estadio presentado en exclusividad por el [[Club Atlético Peñarol]] es el [[Estadio José Pedro Damiani|José Pedro Damiani]], pero en la práctica no disputa nunca sus partidos en ese estadio, arrendando el [[Estadio Centenario]] de propiedad municipal. Por su parte, tanto [[Cerro Largo Fútbol Club|Cerro Largo]] como [[Club Atlético Juventud de Las Piedras|Juventud]] y [[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]], presentan al [[Estadio Arquitecto Antonio Eleuterio Ubilla|Ubilla]], al [[Estadio Parque Artigas (Las Piedras)|Parque Artigas]] y al [[Estadio Campeones Olímpicos|Campeones Olímpicos]] respectivamente, como su estadio exclusivo, pero es pertinente aclarar que no les pertenecen, siendo propiedad municipal.''
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=100%
+|- align=center bgcolor=#004799 style="color:white;"
+!
+! '''Club'''
+!
+! '''Ciudad'''
+! '''Estadio'''
+! '''Capacidad'''
+! '''Fundación'''
+! '''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|<span style="color: #FFFFFF">Temporadas</span>]]'''
+! '''Temporadas Consecutivas'''
+! '''Títulos'''
+! '''[[Campeonato Uruguayo de Fútbol 2013-14|<span style="color: #FFFFFF">2013/14</span>]]'''
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Escudo Club Atlético Atenas.png|15x15px]]
+|'''[[Club Atlético Atenas (San Carlos)|Atenas]]'''
+|align=center|[[Archivo:Escudosancarlos.jpg|15x15px]]
+|[[San Carlos (Uruguay)|San Carlos]]
+|[[Estadio Domingo Burgueño Miguel]]
+|align=center|6.000
+|1 de mayo de 1928
+|align=center|2
+|align=center|1
+|align=center|-
+|align=center|([[Segunda División Profesional de Uruguay|SD]]) 2º
+|- align=left bgcolor=#F3F5F7
+|align=center|[[Archivo:Escudo Club Atlético Cerro.png|15x15px]]
+|'''[[Club Atlético Cerro|Cerro]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+|align=center|25.000
+|1 de diciembre de 1922
+|align=center|69
+|align=center|8
+|align=center|-
+|align=center|10°
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Escudo oficial de Danubio FC.png|15x15px]]
+|'''[[Danubio Fútbol Club|Danubio]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|align=center|18.000
+|1 de marzo de 1932
+|align=center|65
+|align=center|45
+|align=center|4
+|align=center|'''1°'''
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|align=center|16.000
+|15 de marzo de 1913
+|align=center|88
+|align=center|50
+|align=center|4
+|align=center|11°
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Escudo actual El Tanque Sisley.png|15x15px]]
+|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''
+|align=center|[[Archivo:Florida Department Coa.png|15x15px]]
+|[[Florida (Uruguay)|Florida]]*
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|align=center|7.000
+|17 de marzo de 1955
+|align=center|6
+|align=center|5
+|align=center|-
+|align=center|13°
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Centro Atlético Fénix|Fénix]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|align=center|5.500
+|7 de julio de 1916
+|align=center|33
+|align=center|6
+|align=center|-
+|align=center|7°
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Juventud de Las Piedras.png|15x15px]]
+|'''[[Club Atlético Juventud de Las Piedras|Juventud]]'''
+|align=center|[[Archivo:Coat of arms of Canelones Department.svg|15x15px]]
+|[[Las Piedras (Uruguay)|Las Piedras]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|align=center|15.000
+|24 de diciembre de 1935
+|align=center|9
+|align=center|3
+|align=center|-
+|align=center|14º
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Viera]]
+|align=center|10.000
+|15 de agosto de 1902
+|align=center|98
+|align=center|15
+|align=center|3
+|align=center|2º
+|- align=left bgcolor=#D8E2EE
+|align=center| 
+|'''[[Club Nacional de Football|Nacional]]<ref>Nacional fue declarado por la AUF como ''primero e invicto'' pero no ''campeón'' en dos oportunidades. La primera ocurrió en el Campeonato Uruguayo de 1925, tras ser suspendido por la intervención del Estado Uruguayo para unificar a los clubes que disputaban la AUF con los que integraron la FUF, mientras que la segunda fue en el Campeonato Uruguayo de 1948, producto de una huelga laboral de futbolistas que provocó que la AUF lo dictaminara como ''inconcluso''.</ref>'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|align=center|26.500
+|14 de mayo de 1899
+|align=center|110
+|align=center|110
+|align=center|45
+|align=center|3°
+|- align=left bgcolor=#F3F5F7
+|align=center|[[Archivo:Escudo-club-atletico-penarol.png|15x15px]]
+|'''[[Club Atlético Peñarol|Peñarol]] / [[Central Uruguay Railway Cricket Club|CURCC]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+|align=center|40.000
+|28 de septiembre de 1891
+|align=center|109
+|align=center|88
+| align="center" |47
+|align=center|5°
+|- align=left bgcolor=#D8E2EE
+|align=center|
+|'''[[Racing Club de Montevideo|Racing]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|align=center|8.500
+|6 de abril de 1919
+|align=center|48
+|align=center|7
+|align=center|-
+|align=center|8º
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Olímpico de Montevideo|Estadio Olímpico]]
+|align=center|6.000
+|7 de enero de 1914
+|align=center|67
+|align=center|1
+|align=center|1
+|align=center|([[Segunda División Profesional de Uruguay|SD]]) 6º
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Escudo Club Atlético Rentistas.gif|15x15px]]
+|'''[[Club Atlético Rentistas|Rentistas]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|align=center|10.600
+|26 de marzo de 1933
+|align=center|25
+|align=center|2
+|align=center|-
+|align=center|6º
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|align=center|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]]
+|[[Montevideo]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|align=center|5.165
+|11 de mayo de 1932
+|align=center|66
+|align=center|11
+|align=center|-
+|align=center|4º
+|- align=left bgcolor=#D8E2EE
+|align=center|[[Archivo:Escudo IASA.png|15x15px]]
+|'''[[Institución Atlética Sud América|Sud América]]'''
+|align=center|[[Archivo:San_Jose_Department_Coa.png|15x15px]]
+|[[San José de Mayo|San José]]*
+|[[Estadio Casto Martínez Laguarda|C. Martínez Laguarda]]
+|align=center|3.810
+|15 de febrero de 1914
+|align=center|48
+|align=center|2
+|align=center|-
+|align=center|12º
+|- align=left bgcolor=#F3F5F7
+|align=center|
+|'''[[Tacuarembó Fútbol Club|Tacuarembó]]'''
+|align=center|[[Archivo:Tacuarembo Department Coa.png|15x15px]]
+|[[Tacuarembó]]
+|[[Estadio Raúl Goyenola|Raúl Goyenola]]
+|align=center|8.000
+|11 de noviembre de 1998
+|align=center|14
+|align=center|1
+|align=center|-
+|align=center|([[Segunda División Profesional de Uruguay|SD]]) 1º
+|}
+<br />
+{| border="0" cellpadding="5" cellspacing="0" align="center"
+|+'''Ubicación de los Estadios donde generalmente ofician de local los equipos'''
+|-
+! style="background:#004799; color:White"|Escala Nacional
+! colspan="2" style="background:#004799; color:White"|Escala Montevideana
+|-
+| style="border-bottom:3px solid grey;" style="background:#DDDDDD;" | {{Etiqueta imagen inicio|imagen=Uruguay location map.svg|ancho=260|posición=left}}
+{{Etiqueta imagen pequeña|x=0.435|y=0.97|escala=260|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.48|y=0.97|escala=260|texto=<center>[[Club Atlético Juventud de Las Piedras|Juventud]]</center>}}
+ {{Etiqueta imagen pequeña|x=0.35|y=0.92|escala=260|texto=[[Archivo:Blue pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.30|y=0.96|escala=260|texto=<center>[[Institución Atlética Sud América|IASA]]*</center>}}
+ {{Etiqueta imagen pequeña|x=0.44|y=0.86|escala=260|texto=[[Archivo:Blue pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.485|y=0.86|escala=260|texto=<center>[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque]]*</center>}}
+{{Etiqueta imagen pequeña|x=0.44|y=1.01|escala=260|texto=[[Archivo:Red pog.svg|8px]]<br /><center>'''Montevideo'''<br />(11 equipos)</center>}}
+{{Etiqueta imagen pequeña|x=0.65|y=1.00|escala=260|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Atenas de San Carlos|Atenas]]</center>}}
+{{Etiqueta imagen pequeña|x=0.48|y=0.40|escala=260|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Tacuarembó Fútbol Club|Tacuarembó]]</center>}}
+{{Etiqueta imagen fin}}
+| style="border-bottom:3px solid grey;" style="background:#DDDDDD;" |
+{{Etiqueta imagen inicio|imagen=Location map Uruguay Montevideo.png|ancho=350|posición=left
+}}
+{{Etiqueta imagen pequeña|x=0.16|y=0.57|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Cerro|Cerro]]</center>}}
+{{Etiqueta imagen pequeña|x=0.18|y=0.66|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Rampla Juniors Fútbol Club|Rampla]]</center>}}
+{{Etiqueta imagen pequeña|x=0.60|y=0.88|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Defensor Sporting Club|Defensor]]</center>}}
+{{Etiqueta imagen pequeña|x=0.63|y=0.68|escala=270|texto=[[Archivo:Red pog.svg|8px]]}}
+{{Etiqueta imagen pequeña|x=0.67|y=0.68|escala=270|texto=<center>[[Club Nacional de Football|Nacional]]</center>}}
+{{Etiqueta imagen pequeña|x=1.12|y=0.10|escala=270|texto=[[Archivo:Red pog.svg|8px]]}}
+{{Etiqueta imagen pequeña|x=0.99|y=0.12|escala=270|texto=<center>[[Club Atlético Peñarol|Peñarol]]</center>}}
+{{Etiqueta imagen pequeña|x=0.34|y=0.37|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Racing Club de Montevideo|Racing]]</center>}}
+{{Etiqueta imagen pequeña|x=0.39|y=0.515|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.385|y=0.495|escala=270|texto=[[Archivo:Red pog.svg|8px]]</center>}}
+{{Etiqueta imagen pequeña|x=0.43|y=0.47|escala=270|texto=<center>[[Montevideo Wanderers Fútbol Club|Wanderers]]</center>}}
+{{Etiqueta imagen pequeña|x=0.43|y=0.55|escala=270|texto=<center>[[Club Atlético River Plate (Uruguay)|River]]</center>}}
+{{Etiqueta imagen pequeña|x=0.37|y=0.6|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Centro Atlético Fénix|Fénix]]</center>}}
+{{Etiqueta imagen pequeña|x=0.78|y=0.38|escala=270|texto=[[Archivo:Red pog.svg|8px]]<br /><center>[[Danubio Fútbol Club|Danubio]]</center>}}
+{{Image label small|x=0.605|y=0.04|scale=270|text=[[Archivo:Red pog.svg|8px]]<br /><center>[[Club Atlético Rentistas|Rentistas]]</center>}}
+| rowspan=2 style="border-bottom:3px solid grey;" style="background:#DDDDDD;" valign="top" |
+Tres de los equipos participantes no pertenecen a [[Montevideo]]: [[Club Atlético Atenas de San Carlos|Atenas]] ([[San Carlos (Uruguay)|San Carlos]]), [[Juventud de Las Piedras|Juventud]] ([[Las Piedras (Uruguay)|Las Piedras]]) y [[Tacuarembó Fútbol Club|Tacuarembó]]; están ubicados a 134, 23 y 388 [[kilómetros]] de distancia respectivamente de la capital del país.
+
+* [[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]] está oficiando de local en el estadio [[Estadio Campeones Olímpicos|Campeones Olímpicos]] de la ciudad de [[Florida (Uruguay)|Florida]] a 98 kilómetros de Montevideo.
+* La [[Institución Atlética Sud América|IASA]] está oficiando de local en el estadio [[Estadio Casto Martínez Laguarda|Casto Martínez Laguarda]] de la ciudad de San José a 95 kilómetros de Montevideo.
+* El [[Club Atlético Atenas (San Carlos)|Club Atlético Atenas]] de la ciudad de San Carlos está oficiando de local en el [[Estadio Domingo Burgueño Miguel]] de la ciudad de Maldonado.
+|}
+
+==== Entrenadores ====
+<!-- Verifique que realmente quiere cambiar esta información, ya que aquí se incluye únicamente los entrenadores que dirigían a cada equipo al COMIENZO del CAMPEONATO URUGUAYO (i.e.: al comenzar el Torneo APERTURA), Y NO DEL TORNEO CLAUSURA. Los cambios van el la lista que aparece más abajo.-->
+Listado de los entrenadores que empezaron el campeonato dirigiendo a cada uno de los equipos.
+{| border="0" style="background:##f9f9f9" align="top" class="wikitable" align="center"
+! width="180 px" style="background:#004799; color:White"|Club
+! width="180 px" style="background:#004799; color:White"|Entrenador
+! width="500 px" style="background:#004799; color:White"|Comentarios
+|-
+|'''[[Club Atlético Atenas (San Carlos)|Atenas]]'''||{{bandera|URU}} [[Edgardo Arias]]||Continúa de la temporada anterior
+|-
+|'''[[Club Atlético Cerro|Cerro]]'''||{{bandera|ARG}} [[Pablo Rodríguez]]||Continúa de la temporada anterior
+|-
+|'''[[Danubio Fútbol Club|Danubio]]'''||{{bandera|URU}} [[Leonardo Ramos]]||Continúa de la temporada anterior
+|-
+|'''[[Defensor Sporting Club|Defensor Sporting]]'''||{{bandera|URU}} [[Fernando Curutchet]]||Continúa de la temporada anterior
+|-
+|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''||{{bandera|URU}}  [[Raúl Möller]]||Continúa de la temporada anterior
+|-
+|'''[[Centro Atlético Fénix|Fénix]]'''||{{bandera|URU}} [[Gustavo Bueno (futbolista)|Gustavo Bueno]]||Nuevo
+|-
+|'''[[Club Atlético Juventud de Las Piedras|Juventud]]'''||{{bandera|URU}} [[Jorge Giordano]]||Continúa de la temporada anterior
+|-
+|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]'''||{{bandera|URU}} [[Alfredo Arias Sánchez|Alfredo Arias]]||Continúa de la temporada anterior
+|-
+|'''[[Club Nacional de Football|Nacional]]'''|| {{bandera|URU}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]]||Continúa de la temporada anterior
+|-
+|'''[[Club Atlético Peñarol|Peñarol]]'''|| {{bandera|URU}} [[Jorge Fossati]]||Continúa de la temporada anterior
+|-
+|'''[[Racing Club de Montevideo|Racing]]'''|| {{bandera|URU}} [[Mauricio Larriera]]||Continúa de la temporada anterior
+|-
+|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''||{{bandera|URU}} [[Marcelo Saralegui]]||Continúa de la temporada anterior
+|-
+|'''[[Club Atlético Rentistas|Rentistas]]'''||{{bandera|URU}} [[Adolfo Barán]]||Continúa de la temporada anterior
+|-
+|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''||{{bandera|URU}} [[Guillermo Almada]]||Continúa de la temporada anterior
+|-
+|'''[[Institución Atlética Sud América|Sud América]]'''||{{bandera|ARG}} [[Jorge Vivaldo]]||Nuevo
+|-
+|'''[[Tacuarembó Fútbol Club|Tacuarembó]]'''||{{bandera|URU}} [[Jorge Moncecchi]]||Nuevo
+|}
+
+==== Cambios de entrenador ====
+{| border="0" style="background:##f9f9f9" align="top" class="wikitable" align="center"
+!  style="background:#004799; color:White"|Día
+! style="background:#004799; color:White"|Equipo
+! style="background:#004799; color:White"|Fecha
+! style="background:#004799; color:White"|Posición
+! style="background:#004799; color:White"|DT saliente
+! style="background:#004799; color:White"|Situación
+! style="background:#004799; color:White"|Motivo
+! style="background:#004799; color:White"|DT nuevo
+! style="background:#004799; color:White"|Debut
+|-
+|08/09/14||[[Club Atlético Cerro|Cerro]]||4.ªAp||16º||{{bandera|ARG}} [[Pablo Rodríguez]]||Cesado||Malos resultados<br />(4 PJ: 0-0-4)||{{bandera|URU}} [[Juan Tejera (entrenador)|Juan Tejera]]||vs. [[Defensor Sporting Club|Defensor Sporting]] (0-3)
+|-
+|12/10/14||[[Tacuarembó Fútbol Club|Tacuarembó]]||9.ªAp||16º||{{bandera|URU}} Jorge Moncecchi||Renuncia||Malos resultados<br />(9 PJ: 1-1-7)||{{bandera|URU}}  [[Mario Saralegui]]|| vs. [[Club Atlético River Plate (Uruguay)|River Plate]] (2-2)
+|-
+|09/11/14||[[Club Atlético Peñarol|Peñarol]]||12.ªAp||4º||{{bandera|URU}} [[Jorge Fossati]]||Renuncia||Malos resultados y derrota en [[Clásico del fútbol uruguayo|clásico]]||{{bandera|URU}} [[Paolo Montero]] ''([[Interinato|interino]])'' ||  vs. [[Club Atlético Rentistas|Rentistas]] (4-0)
+|-
+|16/11/14||[[Defensor Sporting Club|Defensor Sporting]]||13.ªAp||8º||{{bandera|URU}} [[Fernando Curutchet]]||Renuncia||Malos resultados<br />(13 PJ: 5-2-6)||{{bandera|URU}} [[Heber Silva Cantera]] ''([[Interinato|interino]])'' ||  vs. [[Montevideo Wanderers Fútbol Club|Wanderers]] (1-1)
+|-
+|22/11/14||[[Centro Atlético Fénix|Fénix]] ||14.ªAp||14º||{{bandera|URU}} [[Gustavo Bueno (futbolista)|Gustavo Bueno]]||Renuncia||Malos resultados<br />(14 PJ: 4-2-8)||{{bandera|URU}} [[Rosario Martínez]]||vs. [[Club Atlético Cerro|Cerro]] (3-1)
+|-
+|24/11/14||[[Club Atlético Cerro|Cerro]]||14.ªAp||15º||{{bandera|URU}} [[Juan Tejera (entrenador)|Juan Tejera]]||Renuncia||Malos resultados<br />(10 PJ: 3-2-5)||{{bandera|URU}} Santiago Kalemkerian ''([[Interinato|interino]])''||vs. [[Centro Atlético Fénix|Fénix]] (1-3)
+|-
+|20/12/14||[[Racing Club de Montevideo|Racing]]||Receso||2º||{{bandera|URU}} [[Mauricio Larriera]]||Fin de contrato||Nuevos objetivos del DT.||{{bandera|URU}} [[Pablo Alonso (futbolista)|Pablo Alonso]] ||vs. [[Danubio Fútbol Club|Danubio]] (0-1)
+|-
+|22/12/14||[[Club Atlético Peñarol|Peñarol]]||Receso||3º||{{bandera|URU}} [[Paolo Montero]]||Fin del interinato||Elección de nuevo DT||{{bandera|URU}} [[Pablo Bengoechea]]||vs.[[Club Atlético Cerro|Cerro]] (3-0)
+|-
+|23/12/14||[[Club Atlético Rentistas|Rentistas]]||Receso||11º||{{bandera|URU}} [[Adolfo Barán]]||Fin de contrato||Final de ciclo.||{{bandera|URU}} [[Manuel Keosseián]]||vs. [[Tacuarembó Fútbol Club|Tacuarembó]] (1-0)
+|-
+|27/12/14||[[Club Atlético Cerro|Cerro]]||Receso||15º||{{bandera|URU}} Santiago Kalemkerian||Fin del interinato||Elección de nuevo DT||{{bandera|URU}} [[Miguel Falero]]||vs. [[Club Atlético Peñarol|Peñarol]] (0-3)
+|-
+|29/12/14||[[Tacuarembó Fútbol Club|Tacuarembó]]||Receso||16º||{{bandera|URU}} [[Mario Saralegui]]||Rescisión de contrato||Reducción de costos|| {{bandera|URU}} [[Jorge Ramón Castelli|Jorge Castelli]] ||vs. [[Club Atlético Rentistas|Rentistas]] (0-1)
+|-
+|01/01/15||[[Defensor Sporting Club|Defensor Sporting]]||Receso||6º||{{bandera|URU}} [[Heber Silva Cantera]]||Fin del interinato||Elección de nuevo DT|| {{bandera|URU}} [[Mauricio Larriera]]||vs. [[Club Nacional de Football|Nacional]] (0-0)
+|-
+|03/01/15||[[Rampla Juniors Fútbol Club|Rampla Juniors]]||Receso||14º||{{bandera|URU}} [[Marcelo Saralegui]]||Rescisión de mutuo acuerdo||Varios|| {{bandera|URU}} [[Jorge Barrios]]||vs. [[Institución Atlética Sud América|Sud América]] (1-1)
+|-
+|06/04/15||[[El Tanque Sisley]]||7.ªCl||14º (Cl)<br />10º (An)<br />12º (Des)||{{bandera|URU}} [[Raúl Möller]]||Cesado||Peligro de descenso|| {{bandera|URU}} [[Julio César Antúnez]]||vs. [[Club Atlético Juventud de Las Piedras|Juventud]] (1-1)
+|-
+|06/04/15||[[Racing Club de Montevideo|Racing]]||7.ªCl||15º (Cl)<br />4º (An)||{{bandera|URU}} [[Pablo Alonso (futbolista)|Pablo Alonso]]||Cesado||Malos Resultados <br />(7 PJ: 2-0-5)|| {{bandera|URU}} [[Darío Larrosa]] ''([[Interinato|interino]])''||vs. [[Defensor Sporting Club|Defensor Sporting]] (1-2)
+|-
+|12/04/15||[[Racing Club de Montevideo|Racing]]||8.ªCl||16º (Cl)<br />4º (An)||{{bandera|URU}} [[Darío Larrosa]]||Fin del interinato||Elección de nuevo DT|| {{bandera|URU}} [[Santiago Ostolaza]]||vs. [[Club Nacional de Football|Nacional]] (2-4)
+|-
+|25/05/15||[[Rampla Juniors Fútbol Club|Rampla Juniors]]||13.ªCl||13º (Cl)<br />15º (An)<br />15º (Des)||{{bandera|URU}} [[Jorge Barrios]]||Renuncia||Malos resultados<br />(13 PJ: 4-1-8)|| {{bandera|URU}} [[Nelson Olveira]]||vs. [[Juventud de Las Piedras|Juventud]] (0-2)
+|-
+|}
+
+== Sistema de disputa ==
+Los 16 equipos participantes disputarán dos torneos, ''Apertura'' y ''Clausura'', a fines de 2014 y principios de 2015 respectivamente. Ambos torneos serán en la modalidad de [[Sistema de todos contra todos|todos contra todos]] a una sola ronda. También se confeccionará una ''Tabla Anual'' que se calculará como la suma de las tablas de ambos torneos.
+
+=== Campeón uruguayo ===
+Para determinar el equipo que se consagrará campeón de la temporada, se jugarán una semifinal y dos posteriores finales, todas en caso de ser necesario. Primero se disputará un partido entre los campeones de los torneos cortos. El ganador de este partido se enfrentará al ganador de la ''Tabla Anual'' en una serie final de dos partidos. El ganador de la serie se determinará en primera instancia por puntos, luego por diferencia de goles; y en caso de permanecer empatados se procederá a disputar un alargue y penales en caso de mantenerse la paridad.
+
+Vale aclarar ciertas excepciones a estos procedimientos de disputa. En caso de que el mismo equipo obtenga los torneos ''Apertura'' y ''Clausura'', y por consiguiente la ''Tabla Anual'', se convertirá en el campeón uruguayo. También podría suceder que el ganador de la semifinal fuese el mismo equipo que el ganador de la ''Tabla Anual'', por lo que también así se consagraría automáticamente campeón.
+
+=== Cobertura mediática ===
+
+El canal [[VTV (Uruguay)|VTV]] transmitirá hasta tres partidos por jornada en vivo y por [[Gol TV]] en diferido.
+
+== Torneo Apertura ==
+El Apertura consta de una ronda de [[todos contra todos]] que se disputa a partir del mes de agosto y finalizará en diciembre. El ganador del mismo se clasificara para disputar la semifinal por el título de campeón uruguayo de la temporada contra el equipo que resulte ganador del Torneo Clausura.
+
+=== Fixture ===
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 1
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Luis Méndez Piana|Parque Luis Méndez Piana]]
+|rowspan=4|16 de agosto
+|rowspan=1|11:00
+|rowspan=3|''Ninguno''
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|rowspan=3|15:00
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|2:4
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|3:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|rowspan=4|17 de agosto
+|rowspan=1|11:00
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Palermo|Parque Palermo]]
+|rowspan=2|15:00
+|rowspan=2|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|3:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|5:2
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|rowspan=1|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 2
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|22 de agosto
+|19:00
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|Omar Odriozola
+|rowspan=2|23 de agosto
+|rowspan=2|15:00
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario|Centenario]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|4:1
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+|rowspan=5|24 de agosto
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=4|15:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''3:3
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|rowspan=3|''Ninguno''
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|1:0
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 3
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|3:4
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=2|30 de agosto
+|rowspan=2|15:00
+|''Ninguno''
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''
+|[[Estadio Gran Parque Central|Parque Central]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|[[Estadio Olímpico de Montevideo|Estadio Olímpico]]
+|rowspan=6|31 de agosto
+|rowspan=4|15:00
+|rowspan=3|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]'''
+|3:1
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]'''
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]'''
+|4:1
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]'''
+|[[Estadio Luis Tróccoli|Estadio Tróccoli]]
+|15:30
+|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]'''
+|2:0
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Centenario]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 4
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|rowspan=3|6 de septiembre
+|rowspan=3|15:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=2|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|5:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+|rowspan=5|7 de septiembre
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|4:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Raúl Goyenola|Raúl Goyenola]]
+|rowspan=4|15:00
+|rowspan=2|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|2:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|''Ninguno''
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 5
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=1| 12 de septiembre
+|19:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|2:0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=3| 13 de septiembre
+|13:30
+|''Ninguno''
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=2|15:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|4:2
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Olímpico de Montevideo|Olímpico]]
+|rowspan=4|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|1:0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=4|14 de septiembre
+|rowspan=3|15:30
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|4:2
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|3:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Gran Parque Central|Parque Central]]
+|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 6
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=2|20 de septiembre
+|15:30
+|''Ninguno''
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|1:0
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+|rowspan=5|21 de septiembre
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|2:0
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|rowspan=3|15:30
+|rowspan=3|''Ninguno''
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Belvedere|Belvedere]]
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|rowspan=2|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|3:1
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|22 de septiembre
+|''Ninguno''
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 7
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Luis Tróccoli]]
+|rowspan=2|27 de septiembre
+|15:30
+|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|2:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|[[Estadio Olímpico de Montevideo|Estadio Olímpico]]
+|rowspan=6|28 de septiembre
+|rowspan=5|15:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|rowspan=4|''Ninguno''
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|1:4
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Raúl Goyenola]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|3:1
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Centenario]]
+|18:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 8
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|2:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=2|4 de octubre
+|15:30
+|''ninguno''
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|16:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]'''
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|rowspan=6|5 de octubre
+|rowspan=5|16:30
+|rowspan=2|''ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|3:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|1:6
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]'''
+|3:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|rowspan=2|''ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]'''
+|3:2
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Belvedere|Belvedere]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]'''
+|[[Estadio Centenario]]
+|19:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 9
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]'''
+|4:1
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Centenario]]
+|10 de octubre
+|20:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|rowspan=3|11 de octubre
+|rowspan=3|16:30
+|rowspan=2|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]'''
+|2:1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]'''
+|2:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Luis Tróccoli]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=4|12 de octubre
+|rowspan=3|16:30
+|rowspan=3|Ninguno
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''1:1'''
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Luis Franzini|Estadio Franzini]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]'''
+|2:0
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Gran Parque Central|Parque Central]]
+|17:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 10
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|1:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Olímpico]]
+|rowspan=2|18 de octubre
+|16:30
+|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]'''
+|2:1
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario|Estado Centenario]]
+|17:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|3:2
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|rowspan=6|19 de octubre
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''0:0'''
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|rowspan=3|16:30
+|rowspan=3|Ninguno
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|bgcolor=#D0E7FF|'''2:2'''
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]'''
+|2:1
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]'''
+|2:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Gran Parque Central|Parque Central]]
+|17:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]'''
+|3:1
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|20:00
+|Ninguno
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 11
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|[[Estadio Luis Franzini|Estadio Franzini]]
+|rowspan=3|1 de noviembre
+|rowspan=2|17:30
+|rowspan=2|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]'''
+|1:0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]'''
+|[[Estadio Centenario]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|rowspan=5|2 de noviembre
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]'''
+|2:1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Luis Tróccoli|Estadio Tróccoli]]
+|rowspan=3|17:30
+|rowspan=3|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]'''
+|2:1
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Raúl Goyenola|Raúl Goyenola]]
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|[[Estadio Centenario]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 12
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|3:1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|rowspan=5|8 de noviembre
+|rowspan=5|17:30
+|rowspan=4| Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2:1
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|1:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|1:0
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|[[Estadio Olímpico]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|2:1
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|rowspan=3|9 de noviembre
+|10:30
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|2:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|15:30
+|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|2:1
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 13
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Luis Franzini|Estadio Franzini]]
+|14 de noviembre
+|19:30
+|rowspan=2|Ninguno
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=2|15 de noviembre
+|17:30
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|4:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Centenario]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|2:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=5|16 de noviembre
+|rowspan=3|17:30
+|rowspan=4|Ninguno
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|1:0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+||[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=2|18:00
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|1:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 14
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|21 de noviembre
+|20:00
+|rowspan=4|Ninguno
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|rowspan=4|22 de noviembre
+|rowspan=3|17:30
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|3:1
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|4:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|18:00
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+|rowspan=3|23 de noviembre
+|10:30
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Olímpico de Montevideo|Estadio Olímpico]]
+|17:30
+|Ninguno
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|18:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 15
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="80" |Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|3:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=4|6 de diciembre
+|rowspan=2|16:30
+|rowspan=2|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|1:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Municipal Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|17:00
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Raúl Goyenola|Raúl Goyenola]]
+|20:30
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+|rowspan=4|7 de diciembre
+|rowspan=3|18:00
+|rowspan=3|Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|2:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|[[Estadio Centenario|Centenario]]
+|19:00
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+=== Posiciones Apertura ===
+
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=2
+|- align=center bgcolor=#004799
+! width="10" |
+! width=30|<span style="color:#FFFFFF">Pos.</span>
+! width=150|<span style="color:#FFFFFF">Equipos</span>
+! width=40 |
+! width=40|<span style="color:#FFFFFF">PJ</span>
+! width=40|<span style="color:#FFFFFF">PG</span>
+! width=40|<span style="color:#FFFFFF">PE</span>
+! width=40|<span style="color:#FFFFFF">PP</span>
+! width=40|<span style="color:#FFFFFF">GF</span>
+! width=40|<span style="color:#FFFFFF">GC</span>
+! width=40|<span style="color:#FFFFFF">DG</span>
+! width=40|<span style="color:#FFFFFF">Puntos</span>
+|- align="center" style="background:#B0C4DE;"
+|
+||'''1'''||align=left|'''[[Club Nacional de Football|Nacional]] (C)'''|| [[Archivo:Straight_Line_Steady.svg|12px]]
+||15||14||0||1||34||7||+27||'''42'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''2'''|| align="left"|[[Racing Club de Montevideo|Racing]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||10||2||3||32||26||+6||'''32'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''3'''||align=left|[[Club Atlético Peñarol|Peñarol]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||7||4||4||28||16||+12||'''25'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''4'''||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||8||1||6||26||18||+8||'''25'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''5'''||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||6||5||4||18||18||0||'''23'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''6'''||align=left|[[Defensor Sporting Club|Defensor Sporting]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||6||3||6||28||22||+6||'''21'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''7'''|| align="left"|[[Institución Atlética Sud América|Sud América]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||5||5||5||17||17||0||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''8'''||align="left"|[[Club Atlético Juventud de Las Piedras|Juventud]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||6||2||7||21||22||-1||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''9'''|| align="left"|[[Club Atlético Atenas (San Carlos)|Atenas]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||6||2||7||18||20||-2||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''10'''||align=left|[[Danubio Fútbol Club|Danubio]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||5||5||5||18||21||-3||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''11'''||align=left|[[Club Atlético Rentistas|Rentistas]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||6||2||7||18||24||-6||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''12'''|| align="left"|[[Montevideo Wanderers Fútbol Club|Wanderers]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||6||1||8||21||21||0||'''19'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''13'''||align=left|[[Centro Atlético Fénix|Fénix]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||5||2||8||20||26||-6||'''17'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''14'''||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||5||2||8||18||27||-9||'''17'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''15'''|| align="left"|[[Club Atlético Cerro|Cerro]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||3||2||10||10||31||-21||'''11'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''16'''||align=left|[[Tacuarembó Fútbol Club|Tacuarembó]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||1||4||10||17||28||-11||'''7'''
+|- align=center bgcolor=#2269BB
+| colspan="12" style="color:White;"|'''Última actualización:''' 7 de diciembre de 2014 15:40 ([[GMT]]-2)
+|}
+<small>
+
+* El campeón del Torneo Apertura clasifica (en caso de no hacerlo a la Copa Libertadores) a la Copa Sudamericana automáticamente, perdiendo su cupo el peor clasificado a este torneo de la Tabla Anual.
+</small>
+
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #B0C4DE;" width="20" | '''(C)'''
+| bgcolor="#ffffff" align="left" | Ganador del Torneo Apertura. Avanza a la '''[[#Definición_del_campeonato|Semifinal del Campeonato Uruguayo]]'''.
+|}
+|}
+</center>
+
+=== Evolución de la clasificación ===
+
+<center>
+{| class="wikitable sortable" style="text-align:center;"
+|Equipo
+!1||2||3||4||5||6||7||8||9||10||11||12||13||14||15
+|- align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+||14||15||15||14||15||15||14||12||13||12||13||11||7||8||9
+
+|- align=center
+|[[Club Atlético Cerro|Cerro]]
+||16||16||16||16||16||16||16||16||15||16||15||15||15||15||15
+
+|- align=center
+|[[Danubio Fútbol Club|Danubio]]
+||12||8||12||7||10||13||11||13||14||14||14||14||12||12||10
+
+|- align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+||15||14||11||13||8||6||4||3||4||5||6||6||8||9||6
+
+|- align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+||6||5||4||3||5||5||6||8||6||4||5||5||5||5||5
+
+|- align=center
+|[[Centro Atlético Fénix|Fénix]]
+||5||4||8||5||4||7||7||9||7||7||11||13||14||14||13
+
+|- align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+||13||13||9||11||7||9||10||10||10||13||9||12||9||11||8
+
+|- align=center
+|[[Club Nacional de Football|Nacional]]
+|style="background:#D0E7FF"|1||style="background:#EBF5FF"|2||5||4||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1
+
+|- align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|style="background:#EBF5FF"|2||3||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||3||4||3||4||style="background:#EBF5FF"|2||3||3||4||3||3||3
+
+|- align=center
+|[[Racing Club de Montevideo|Racing]]
+||3||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#EBF5FF"|2||3||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2
+
+|- align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+||10||11||13||15||14||10||12||14||11||10||8||9||13||13||14
+
+|- align=center
+|[[Club Atlético Rentistas|Rentistas]]
+||8||6||3||6||6||3||5||5||9||9||10||7||10||6||11
+
+|- align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+||4||7||7||9||11||8||9||6||5||6||4||3||4||4||4
+
+|- align=center
+|[[Institución Atlética Sud América|Sud América]]
+||7||10||10||12||12||12||8||7||8||8||7||8||11||10||7
+
+|- align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+||9||12||14||10||13||14||15||15||16||15||16||16||16||16||16
+
+|- align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+||11||9||6||8||9||11||13||11||12||11||12||10||6||7||12
+|}
+</center>
+
+=== Goleadores Apertura ===
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=45%
+|- align=center bgcolor=#004799 style="color:White;"
+!width=44% align=center|Jugador
+!width=47% align=center|Equipo
+!width=9% align=center|Goles
+!width=9% align=center|Penal
+|- bgcolor=#D0E7FF
+|{{bandera|URU}} '''[[Iván Alonso]]'''||'''[[Club Nacional de Football|Nacional]]'''||align=center|'''15||align=center|'''3
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Michel Santos]]||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|'''11||align=center|'''1
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Santiago Barboza]]||[[Club Atlético Atenas (San Carlos)|Atenas]]||align=center|'''10||align=center|'''4
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Joel Burgueño|Yoel Burgueño]]||[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||align=center|'''9||align=center|'''0
+|- bgcolor=#F3F5F7
+|{{bandera|CAN}} [[Lucas Cavallini]]||[[Centro Atlético Fénix|Fénix]]||align=center|'''8||align=center|'''0
+|- bgcolor=#F3F5F7
+
+|}
+
+== Torneo Clausura ==
+El Clausura consta de una ronda de todos contra todos que se disputa a partir del mes de febrero y finalizará en junio. El ganador del mismo se clasificara para disputar la semifinal por el título de campeón uruguayo de la temporada contra el equipo que resultó ganador del Torneo Apertura.
+
+=== Fixture ===
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 1
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=4|14 de febrero
+|rowspan=4|17:30
+|Jonhatan Fuentes
+|rowspan=3|''Ninguno''
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2:5
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|Federico Armán
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|1:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Esteban Ostojich
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Luis Tróccoli]]
+|[[Darío Ubríaco]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=4|15 de febrero
+|rowspan=3|17:30
+|Oscar Rojas
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|Fernando Falce
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|Daniel Fedorczuk
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Luis Franzini]]
+|20:00
+|Andrés Cunha
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 2
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=4|21 de febrero
+|rowspan=4|17:30
+|Leodán González
+|rowspan=3|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|3:2
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Olímpico]]
+|Daniel Rodríguez
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+|Jonathan Fuentes
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|Pablo Giménez
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]'''
+|1:0
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Luis Tróccoli]]
+|rowspan=4|22 de febrero
+|rowspan=3|17:30
+|Andrés Cunha
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|2:6
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|Adrián Sánchez
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]'''
+|3:1
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|[[Darío Ubríaco]]
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]'''
+|4:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Centenario]]
+|20:00
+|Javier Bentancor
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 3
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]'''
+|1:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Luis Franzini]]
+|rowspan=4|7 de marzo
+|rowspan=3|17:00
+|Daniel Fedorczuk
+|rowspan=3|''Ninguno
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]'''
+|[[Estadio Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|Esteban Ostojich
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|bgcolor=#D0E7FF|'''0:0'''
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|Diego Riveiro
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|bgcolor=#D0E7FF|'''1:1'''
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|rowspan=1|21:00
+|Andrés Cunha
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|3:2
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|rowspan=4|8 de marzo
+|rowspan=1|10:30
+|Pablo Giménez
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|4:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|rowspan=2|16:00
+|Óscar Rojas
+|rowspan=2|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|4:3
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Juventud Parque Artigas|Parque Artigas]]
+|Federico Arman
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|rowspan=1|20:30
+|Fernando Falce
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 4
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|bgcolor=#D0E7FF|'''0:0'''
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=3|14 de marzo
+|rowspan=2|16:00
+|Andrés Cunha
+|rowspan=2|''Ninguno
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Olímpico]]
+|Federico Arman
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Gran Parque Central|Parque Central]]
+|17:00
+|Daniel Fedorczuk
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|rowspan=5|15 de marzo
+|10:00
+|Leodán González
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|1:0
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=3|16:00
+|Daniel Rodríguez
+|rowspan=3|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+|Javier Bentacor
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|Diego Riveiro
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2:0
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Centenario]]
+|17:00
+|Óscar Rojas
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 5
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]'''
+|1:0
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario]]
+|rowspan=2|21 de marzo
+|16:00
+|Leodán González
+|rowspan=3|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''1:1'''
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Luis Franzini]]
+|19:00
+|Daniel Rodríguez
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|2:1
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|rowspan=5|22 de marzo
+|rowspan=5|16:00
+|Andrés Cunha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|2:1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|Fernando Falce
+|rowspan=5|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+|Walter Juncal
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Pablo Giménez
+|-align=center
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|2:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Raúl Goyenola|Raúl Goyenola]]
+|Oscar Rojas
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:4
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|26 de marzo
+|20:00
+|Daniel Fedorczuk
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 6
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|1:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|rowspan=2|28 de marzo
+|16:00
+|Pablo Giménez
+|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2:1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Centenario]]
+|19:00
+|Daniel Fedorczuk
+||[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|1:0
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|rowspan=6|29 de marzo
+|rowspan=5|16:00
+|Diego Riveiro
+|rowspan=5|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|5:0
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|Esteban Ostojich
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Luis Tróccoli]]
+|Oscar Rojas
+|-align=center
+|[[Centro Atlético Fénix|Fénix]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|[[Darío Ubríaco]]
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Olímpico]]
+|Andrés Cunha
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|5:3
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|17:30
+|Javier Bentancor
+||[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 7
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|2:0
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|rowspan=2|4 de abril
+|rowspan=2|16:00
+|Oscar Rojas
+||[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Municipal Casto Martínez Laguarda|Castro Martínez Laguarda]]
+|Daniel Fedorczuk
+|''Ninguno
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|0:3
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+|rowspan=6|5 de abril
+|10:30
+|[[Darío Ubríaco]]
+||[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|rowspan=5|16:00
+|Fernando Falce
+|rowspan=2|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|3:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|Javier Bentancor
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario]]
+|Jonathan Fuentes
+||[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Esteban Ostojich
+|rowspan=2|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|1:0
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+|Andrés Cunha
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 8
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|3:2
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|rowspan=2|11 de abril
+|15:30
+|Oscar Rojas
+|''Ninguno''
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Centenario]]
+|16:00
+|[[Darío Ubríaco]]
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=6|12 de abril
+|10:00
+|Javier Bentancor
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|2:1
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Luis Franzini]]
+|rowspan=4|15:30
+|Gustavo Tejera
+|rowspan=4|''Ninguno''
+|-align=center
+|[[Club Atlético Cerro|Cerro]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Luis Tróccoli]]
+|Andrés Cunha
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|Pablo Giménez
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|Daniel Fedorczuk
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|3:1
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Gran Parque Central|Parque Central]]
+|16:00
+|Fernando Falce
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 9
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|2:4
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|rowspan=3|18 de abril
+|rowspan=3|15:30
+|Daniel Fedorczuk
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Olímpico]]
+|Oscar Rojas
+|rowspan=2|''Ninguno
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Municipal Casto Martínez Laguarda|Castro Martínez Laguarda]]
+|Diego Riveiro
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|2:0
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|rowspan=4|19 de abril
+|10:30
+|Fernando Falce
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|1:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|rowspan=2|15:30
+|Jonathan Fuentes
+|rowspan=2|''Ninguno
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Leodán González
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|17:30
+|Andrés Cunha
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|21 de abril
+|15:30
+|Esteban Ostojich
+|''Ninguno
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 10
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|3:1
+|[[Racing Club de Montevideo|Racing]]
+||[[Estadio Municipal Casto Martínez Laguarda|Castro Martínez Laguarda]]
+|rowspan=2|25 de abril
+|15:30
+|[[Darío Ubríaco]]
+|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2:1
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Centenario]]
+|16:00
+|Leodán González
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=6|26 de abril
+|rowspan=5|15:30
+|Daniel Rodríguez
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Luis Franzini]]
+|Jonathan Fuentes
+|rowspan=4|''Ninguno
+|-align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|Federico Arman
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2:1
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Luis Tróccoli]]
+|Pablo Giménez
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|1:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|Andrés Cunha
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|2:4
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|18:00
+|Esteban Ostojich
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 11
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|4:1
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|rowspan=2|2 de mayo
+|15:30
+|Javier Bentancor
+|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Nacional de Football|Nacional]]
+|1:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|16:00
+|Jonathan Fuentes
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|1:4
+|bgcolor=#D0E7FF|'''[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|rowspan=6|3 de mayo
+|rowspan=5|15:30
+|Yimmy Álvarez
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|0:4
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|Daniel Fedorczuk
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|Fernando Falce
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|[[Darío Ubríaco]]
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Oscar Rojas
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario]]
+|18:00
+|Pablo Giménez
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 12
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|0:4
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|rowspan=6|16 de mayo
+|rowspan=4|15:30
+|Javier Bentancor
+|rowspan=2|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|4:2
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|Jonathan Fuentes
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2:0
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Luis Tróccoli]]
+|Oscar Rojas
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|4:1
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|Fernando Falce
+|''Ninguno
+|-align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Luis Franzini]]
+|18:00
+|Daniel Fedorczuk
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|20:00
+|Héctor Martínez
+|rowspan=2|''Ninguno
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|1:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]
+|rowspan=2|17 de mayo
+|14:00
+|Federico Arman
+|-align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|16:00
+|[[Darío Ubríaco]]
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 13
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|4:0
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|rowspan=2|23 de mayo
+|15:00
+|Pablo Giménez
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|0:2
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario]]
+|18:00
+|Oscar Rojas
+|-align=center
+|bgcolor=#D0E7FF|'''[[Racing Club de Montevideo|Racing]]
+|2:1
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Parque Osvaldo Roberto|Parque Roberto]]
+|rowspan=6|24 de mayo
+|rowspan=6|15:00
+|Leodán González
+|rowspan=5|''Ninguno''
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|1:3
+|bgcolor=#D0E7FF|'''[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Olímpico]]
+|Jonathan Fuentes
+|-align=center
+|bgcolor=#D0E7FF|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|4:1
+|bgcolor=#FFCCCC| [[Archivo:Sub off.svg|10px]] [[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|Daniel Rodríguez
+|-align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|Fernando Falce
+|-align=center
+|[[Danubio Fútbol Club|Danubio]]
+|0:1
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|Esteban Ostojich
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|1:0
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Luis Tróccoli]]
+|Andrés Cunha
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 14
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Club Nacional de Football|Nacional]]
+|[[Estadio Centenario]]
+|rowspan=2|30 de mayo
+|15:00
+|Leodán González
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Defensor Sporting Club|Defensor Sporting]]
+|2:0
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|[[Estadio Luis Franzini]]
+|17:30
+|Diego Riveiro
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1:0
+|[[Racing Club de Montevideo|Racing]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Saroldi]]
+|rowspan=6|31 de mayo
+|rowspan=6|15:00
+|Andrés Cunha
+|rowspan=5|''Ninguno''
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|1:0
+|[[Danubio Fútbol Club|Danubio]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]
+|Fernando Falce
+|-align=center
+|[[Institución Atlética Sud América|Sud América]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|[[Estadio Casto Martínez Laguarda|Casto Martínez Laguarda]]
+|Federico Armán
+|-align=center
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|4:2
+|bgcolor=#FFCCCC| [[Archivo:Sub off.svg|10px]] [[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|[[Estadio Raúl Goyenola|Estadio Goyenola]]
+|Estebán Ostojich
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Cerro|Cerro]]
+|2:0
+|[[Club Atlético Rentistas|Rentistas]]
+|[[Estadio Luis Tróccoli]]
+|Jonathan Fuentes
+|-align=center
+|bgcolor=#D0E7FF|'''[[Club Atlético Peñarol|Peñarol]]
+|2:0
+|[[Centro Atlético Fénix|Fénix]]
+|[[Estadio Centenario]]
+|Javier Bentancor
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|}
+
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 100%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 15
+|-
+!width="150"|Local
+!width="75"|Resultado
+!width="150"|Visitante
+!width="150"|Estadio
+!width="95"|Fecha
+!width="75"|Hora
+!width="85"|Árbitro
+!width="80"|Directo TV
+|-align=center
+|[[Club Nacional de Football|Nacional]]
+|2:3
+|bgcolor=#D0E7FF|'''[[Tacuarembó Fútbol Club|Tacuarembó]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+|5 de junio
+|20:00
+|rowspan=8|N/A
+|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Centro Atlético Fénix|Fénix]]
+|3:0
+|[[Club Atlético Cerro|Cerro]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+|6 de junio
+|rowspan=3|11:00
+|rowspan=2|''Ninguno''
+|-align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|1:2
+|bgcolor=#D0E7FF|'''[[Institución Atlética Sud América|Sud América]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|rowspan=6|7 de junio
+|-align=center
+|bgcolor=#FFCCCC| [[Archivo:Sub off.svg|10px]] [[Club Atlético Atenas (San Carlos)|Atenas]]
+|2:4
+|bgcolor=#D0E7FF|'''[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+|rowspan=2|[[VTV (Uruguay)|VTV]] y [[GolTV]]
+|-align=center
+|[[Racing Club de Montevideo|Racing]]
+|bgcolor=#D0E7FF|'''2:2
+|[[Club Atlético Peñarol|Peñarol]]
+|[[Estadio Centenario|Centenario]]
+|rowspan=4|15:00
+|-align=center
+|[[Club Atlético Rentistas|Rentistas]]
+|bgcolor=#D0E7FF|'''1:1
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+|rowspan=3|''Ninguno''
+|-align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|bgcolor=#D0E7FF|'''0:0
+|[[Defensor Sporting Club|Defensor Sporting]]
+|[[Estadio Olímpico]]
+|-align=center
+|bgcolor=#D0E7FF|'''[[Danubio Fútbol Club|Danubio]]
+|2:0
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|[[Estadio Jardines del Hipódromo|Jardines del Hipódromo]]
+|}
+
+=== Posiciones Clausura ===
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=2
+|- align=center bgcolor=#004799
+! width="10" |
+! width=30|<span style="color:#FFFFFF">Pos.</span>
+! width=150|<span style="color:#FFFFFF">Equipos</span>
+! width=40 |
+! width=40|<span style="color:#FFFFFF">PJ</span>
+! width=40|<span style="color:#FFFFFF">PG</span>
+! width=40|<span style="color:#FFFFFF">PE</span>
+! width=40|<span style="color:#FFFFFF">PP</span>
+! width=40|<span style="color:#FFFFFF">GF</span>
+! width=40|<span style="color:#FFFFFF">GC</span>
+! width=40|<span style="color:#FFFFFF">DG</span>
+! width=40|<span style="color:#FFFFFF">Puntos</span>
+|- align="center" style="background:#D0E7FF;"
+|- align="center" style="background:#B0C4DE;"
+|
+||'''1'''||align=left|'''[[Club Atlético Peñarol|Peñarol]] (C)'''||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||9||4||2||28||13||+15||'''31'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''2'''||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||9||2||4||30||17||+13||'''29'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''3'''||align=left|[[Danubio Fútbol Club|Danubio]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||8||2||5||17||12||+5||'''29'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''4'''|| align="left" |[[Defensor Sporting Club|Defensor Sporting]]||[[Archivo:Straight_Line_Steady.svg|12px]]                             ||15||7||6||2||20||16||+4||'''27''' 
+|- align="center" style="background:#F5F5F5;"
+|
+||'''5'''|| align="left" |[[Club Atlético Juventud de Las Piedras|Juventud]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||7||4||4||25||17||+8||'''25'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''6'''||align=left|[[Tacuarembó Fútbol Club|Tacuarembó]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||7||3||5||23||22||+1||'''24'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''7'''|| align="left" |[[Club Atlético Cerro|Cerro]]<ref name=-1>Se le descontó 1 punto.</ref> ||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||7||3||5||21||23||-2||'''23'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''8'''||align=left|[[Institución Atlética Sud América|Sud América]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||5||7||3||19||19||0||'''22'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''9'''||align=left|[[Club Nacional de Football|Nacional]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||15||6||3||6||24||21||+3||'''21'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''10'''||align=left|[[Centro Atlético Fénix|Fénix]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||6||2||7||18||16||+2||'''20'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''11'''||align=left|[[Montevideo Wanderers Fútbol Club|Wanderers]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||4||3||8||19||18||+1||'''15'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''12'''|| align="left" |[[Club Atlético Atenas (San Carlos)|Atenas]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||4||2||9||27||37||-10||'''14'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''13'''|| align="left" |[[Rampla Juniors Fútbol Club|Rampla Juniors]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||4||2||9||18||28||-10||'''14'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''14'''||align=left|[[Club Atlético Rentistas|Rentistas]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||4||2||9||16||27||-11||'''14'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''15'''||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||15||4||4||7||17||25||-8||'''13'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''16'''||align=left|[[Racing Club de Montevideo|Racing]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||15||4||1||10||17||28||-11||'''13'''
+|- align=center bgcolor=#2269BB
+| colspan="12" style="color:White;"|'''Última actualización:''' 7 de junio de 2015 17:10 ([[GMT]]-3)
+|}
+<small>
+
+* El campeón del Torneo Clausura clasifica (en caso de no hacerlo a la Copa Libertadores) a la Copa Sudamericana automáticamente, perdiendo su cupo el peor clasificado a este torneo de la Tabla Anual.
+</small>
+
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #B0C4DE;" width="20" | '''(C)'''
+| bgcolor="#ffffff" align="left" | Ganador del Torneo Clausura. Avanza a la '''[[#Definición_del_campeonato|Semifinal del Campeonato Uruguayo]]'''.
+|}
+|}
+</center>
+
+=== Evolución de la clasificación ===
+
+<center>
+{| class="wikitable sortable" style="text-align:center;"
+!width="100" rowspan=2 align=left|Equipo
+!1||2||3||4||5||6||7||8||9||10||11||12||13||14||15
+|-
+|- align=center
+|[[Club Atlético Atenas (San Carlos)|Atenas]]
+|style="background:#D0E7FF"|1||style="background:#EBF5FF"|2||3||style="background:#EBF5FF"|2||4||7||5||6||7||10||13||12||12||12||13
+
+|- align=center
+|[[Club Atlético Cerro|Cerro]]
+||16||9||14||10||11||11||9||8||12||9||10||9||7||6||7
+
+|- align=center
+|[[Danubio Fútbol Club|Danubio]]
+||4||8||9||5||3||5||4||style="background:#EBF5FF"|2||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#EBF5FF"|2||3||4||5||4
+
+|- align=center
+|[[Defensor Sporting Club|Defensor Sporting]]
+||11||3||style="background:#EBF5FF"|2||3||5||9||6||5||4||5||5||6||5||3||3
+
+|- align=center
+|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]
+||5||6||12||7||12||14||14||15||15||15||15||15||16||14||11
+
+|- align=center
+|[[Centro Atlético Fénix|Fénix]]
+||6||11||16||16||14||15||16||14||11||8||9||8||10||10||10
+
+|- align=center
+|[[Club Atlético Juventud de Las Piedras|Juventud]]
+||8||15||10||6||9||3||style="background:#EBF5FF"|2||3||5||7||6||4||3||4||5
+
+|- align=center
+|[[Club Nacional de Football|Nacional]]
+||10||12||7||11||15||10||13||9||6||4||4||5||6||7||9
+
+|- align=center
+|[[Club Atlético Peñarol|Peñarol]]
+|style="background:#EBF5FF"|2||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1||style="background:#D0E7FF"|1
+
+|- align=center
+|[[Racing Club de Montevideo|Racing]]
+||13||16||13||14||10||13||15||16||16||16||16||16||15||16||16
+
+|- align=center
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+||7||4||11||13||8||12||7||11||8||11||11||11||13||13||14
+
+|- align=center
+|[[Club Atlético Rentistas|Rentistas]]
+||3||10||4||8||13||8||11||12||13||13||12||13||14||15||15
+
+|- align=center
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+||15||14||5||4||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||3||4||3||3||3||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||style="background:#EBF5FF"|2||2
+
+|- align=center
+|[[Institución Atlética Sud América|Sud América]]
+||9||5||6||9||6||6||10||10||10||6||7||10||8||9||8
+
+|- align=center
+|[[Tacuarembó Fútbol Club|Tacuarembó]]
+||14||7||8||12||7||4||8||7||9||12||8||7||9||8||6
+
+|- align=center
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+||12||13||14||15||16||16||12||13||14||14||14||14||11||11||12
+|}
+</center>
+
+=== Goleadores Clausura ===
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=45%
+|- align=center bgcolor=#004799 style="color:White;"
+!width=44% align=center|Jugador
+!width=47% align=center|Equipo
+!width=9%  align=center|Goles
+|- bgcolor=#D0E7FF
+|{{bandera|URU}} '''[[Cristian Palacios]]''' || '''[[Club Atlético Juventud de Las Piedras|Juventud]]''' ||align=center|'''13'''
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Michael Santos]] || [[Club Atlético River Plate (Uruguay)|River Plate]] ||align=center|10
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Facundo Peraza]] || [[Club Atlético Atenas (San Carlos)|Atenas]] ||align=center|7
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Yoel Burgueño]] || [[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]] ||align=center|7
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Jonathan Urretaviscaya]] || [[Club Atlético Peñarol|Peñarol]] ||align=center|7
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Maureen Franco]] || [[Institución Atlética Sud América|Sud América]] ||align=center|7
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Aldo Díaz]] || [[Tacuarembó Fútbol Club|Tacuarembó]] ||align=center|7
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Iván Alonso]] || [[Club Nacional de Football|Nacional]] ||align=center|7
+|}
+* ''Actualizado a la 15ª fecha''
+
+== Tabla Anual ==
+=== Posiciones ===
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=2
+|- align=center bgcolor=#004799
+! width="50" |
+! width=30|<span style="color:#FFFFFF">Pos.</span>
+! width=150|<span style="color:#FFFFFF">Equipos</span>
+! width=40 |
+! width=40|<span style="color:#FFFFFF">PJ</span>
+! width=40|<span style="color:#FFFFFF">PG</span>
+! width=40|<span style="color:#FFFFFF">PE</span>
+! width=40|<span style="color:#FFFFFF">PP</span>
+! width=40|<span style="color:#FFFFFF">GF</span>
+! width=40|<span style="color:#FFFFFF">GC</span>
+! width=40|<span style="color:#FFFFFF">DG</span>
+! width=40|<span style="color:#FFFFFF">Puntos</span>
+|- align="center" style="background:#FECC00;"
+|[[Archivo:Logo Copa TOTAL Sudamericana B&W.png|30px]] ||'''1'''||align=left|[[Club Nacional de Football|Nacional]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||20||3||7||58||28||+30||'''63'''
+|- align="center" style="background:#FEDF68;"
+|
+||'''2'''||align=left|[[Club Atlético Peñarol|Peñarol]]<ref name=cap>A Peñarol se le sancionó con la quita de 1 punto en la Tabla Anual en virtud de los disturbios acontecidos en la semifinal ante [[Club Nacional de Football|Nacional]].</ref>||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||16||8||6||56||29||+27||'''55'''
+|- align="center" style="background:#FDEEB4;"
+|
+||'''3'''||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||17||3||10||56||35||+21||'''54'''
+|- align="center" style="background:#B0C4DE;"
+|[[Archivo:Logo Copa TOTAL Sudamericana B&W.png|30px]]
+||'''4'''||align=left|[[Danubio Fútbol Club|Danubio]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||30||13||7||10||34||32||+2||'''49'''
+|- align="center" style="background:#B0C4DE;"
+|[[Archivo:Logo Copa TOTAL Sudamericana B&W.png|30px]]
+||'''5'''|| align="left"|[[Defensor Sporting Club|Defensor Sporting]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||30||13||9||8||48||38||+10||'''48'''
+|- align="center" style="background:#B0C4DE;"
+|[[Archivo:Logo Copa TOTAL Sudamericana B&W.png|30px]]
+||'''6'''||align=left|[[Club Atlético Juventud de Las Piedras|Juventud]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||13||6||11||46||39||+7||'''45'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''7'''||align=left|[[Racing Club de Montevideo|Racing ]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||14||3||13||49||54||-5||'''45'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''8'''|| align="left"|[[Institución Atlética Sud América|Sud América]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||10||12||8||36||36||0||'''42'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''9'''|| align="left"|[[Centro Atlético Fénix|Fénix]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||30||11||4||15||38||42||-4||'''37'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''10'''||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||30||10||9||11||35||43||-8||'''36'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''11'''||align=left|[[Montevideo Wanderers Futbol Club|Wanderers]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||30||10||4||16||40||39||+1||'''34'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''12'''|| align="left"|[[Club Atlético Atenas (San Carlos)|Atenas]]||[[Archivo:Straight_Line_Steady.svg|12px]]
+||30||10||4||16||45||57||-12||'''34'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''13'''||align=left|[[Club Atlético Rentistas|Rentistas]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||30||10||4||16||34||51||-17||'''34'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''14'''|| align="left"|[[Club Atlético Cerro|Cerro]]<ref name=-1></ref>||[[Archivo:Red_Arrow_Down.svg|12px]]
+||30||10||5||15||29||52||-23||'''34'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''15'''||align=left|[[Tacuarembó Futbol Club|Tacuarembó]]||[[Archivo:Green_Arrow_Up.svg|12px]]
+||30||8||7||15||40||50||-10||'''31'''
+|- align="center" style="background:#F5F5F5;"
+|
+||'''16'''||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]||[[Archivo:Red_Arrow_Down.svg|12px]]
+||30||9||4||17||36||55||-19||'''31'''
+|- align=center bgcolor=#2269BB
+| colspan="12" style="color:White;"|'''Última actualización:''' 7 de junio de 2015 17:28 ([[GMT]]-3)
+|}
+
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #FECC00;" width="50" |
+| bgcolor="#ffffff" align="left" |[[#Definición_del_campeonato|Clasificado a la '''Final''' del campeonato]]. Clasificado a la '''Fase de grupos''' de la '''[[Copa Libertadores 2016]]''' y a los '''32º de final''' de la '''[[Copa Sudamericana 2015]]''' .
+|-
+| style="background: #FEDF68;" width="50" |
+| bgcolor="#ffffff" align="left" | Clasificado a la '''Fase de grupos''' de la '''[[Copa Libertadores 2016]]''' como segundo mejor puntaje.
+|-
+| style="background: #FDEEB4;" width="50" |
+| bgcolor="#ffffff" align="left" | Clasificado a la '''Primera fase''' de la '''[[Copa Libertadores 2016]]'''como tercer mejor puntaje.
+|-
+| style="background: #B0C4DE;" width="50" | [[Archivo:Logo Copa TOTAL Sudamericana B&W.png|30px]]
+| bgcolor="#ffffff" align="left" | Clasificados a los '''32º de final''' de la '''[[Copa Sudamericana 2015]]'''.
+|}
+|}
+</center>
+
+== Definición del campeonato ==
+{| border=0 cellpadding=0 cellspacing=0 style="font-size: 90%; margin:1em 2em 1em 1em;"
+| &nbsp;
+| align="center" colspan="2" style="border:1px solid #aaa;" bgcolor=#f2f2f2|Semifinal
+| colspan="2" |
+| align="center" colspan='''3''' style="border:1px solid #aaa;" bgcolor=#f2f2f2|Final
+|-
+| &nbsp;
+| width=220|&nbsp;
+| width=25|&nbsp;
+| width=20|&nbsp;
+| width=20|&nbsp;
+| width=220|&nbsp;
+| width=25|&nbsp;
+| width=25|&nbsp;
+|-
+| height=6|
+| colspan="6"|&nbsp;
+|-
+| height=6|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"|&nbsp; '''[[Club Nacional de Football|Nacional]]'''<small> (Ganador Apertura)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|3
+| align=center style="border-width:0 0 2px 0; border-style:solid;border-color:black;"|
+|-
+| height=6|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"|&nbsp; '''[[Club Atlético Peñarol|Peñarol]]'''<small> (Ganador Clausura)</small> </small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|2
+| rowspan="2" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+|-
+| height=6|
+| colspan="4"|
+| colspan="2"|
+|-
+| height=6|
+| colspan="3" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+| align=center style="border-width:0 0 2px 0; border-style:solid;border-color:black;"|
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; '''[[Club Nacional de Football|Nacional]]'''<small> (Ganador Semifinal)</small>
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|-
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|-
+|-
+| height=3|
+| colspan="3"|
+| |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9"| &nbsp; '''[[Club Nacional de Football|Nacional]]'''<small> (Ganador Tabla Anual)</small>
+
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|-
+| align=center style="border:1px solid #aaa;" bgcolor=#f9f9f9|-
+|-
+| height=6|
+| colspan="3"|
+|
+|
+|
+|}
+<br />
+Los equipos que disputen la final (no confundir con la semifinal) del Uruguayo clasifican a la '''Fase de Grupos''' de la [[Copa Libertadores 2016]]. El Campeón Uruguayo además clasifica a la [[Copa Sudamericana 2015]].
+<br />
+
+=== Semifinal ===
+La semifinal del Campeonato Uruguayo fue suspendida al minuto 113 del partido a raíz de incidentes entre hinchas (aficionados) de Peñarol y la policía. La Asociación Uruguaya de Fútbol resolvió no jugar los 7 minutos que restaban del encuentro y proclamó campeón a Nacional, además de aplicarle como sanción la quita de un punto en la tabla anual al conjunto aurinegro.
+
+{| width=100%
+|width=17%|{{Camiseta
+|pattern_la=_cndef_primera
+|pattern_b=_cndef_primera
+|pattern_ra=_cndef_primera
+|pattern_sh=_cndef_segunda
+|pattern_so=_cndef_segunda
+|leftarm=ffffff
+|body==ffffff
+|rightarm=ffffff
+|shorts=ffffff
+|socks=ffffff}}
+
+|width=66% rowspan=2|
+{| align=center cellpadding="-" cellspacing="-" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#004799 style="color:white;"
+!width=50%| <br />{{tc|Club Nacional de Football|Nacional}}<br />3
+!width=50%|[[Archivo:Escudo-club-atletico-penarol.png|50x50px]]<br />{{tc|Club Atlético Peñarol|Peñarol}}<br />2
+|- bgcolor=#004799 style="color:white;"
+|colspan=2|14 de junio de 2015, 15:30 (UTC-3)<br />{{tc|Estadio Centenario}}, {{tc|Montevideo}}</span> 
+|- style="border-bottom:1px solid #aaa;"
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;1||{{por}} {{bandera|URU}} [[Gustavo Munúa]] {{cap}}||
+|-
+|&nbsp;&nbsp;2||{{def}} {{bandera|URU}} [[Sebastián Gorga]]||
+|-
+|23||{{def}} {{bandera|URU}} [[Diego Polenta]]||
+|- style="border-bottom:1px solid #006699;"
+|22||{{def}} {{bandera|URU}} [[Luis Alfonso Espino García|Alfonso Espino]]||
+|-
+|19||{{mdc}} {{bandera|URU}} [[Santiago Romero]]||
+|-
+|14||{{mdc}} {{bandera|URU}} [[Gonzalo Porras]]||
+|-
+|&nbsp;&nbsp;8||{{mdc}} {{bandera|URU}} [[Diego Arismendi]]||{{salió|70}}
+|- style="border-bottom:1px solid #006699;"
+|16||{{mdc}} {{bandera|URU}} [[Carlos de Pena]]||{{salió|87}}
+|-
+|30||{{del}} {{bandera|URU}} [[Sebastián Fernández Miglierina|Sebastián Fernández]]||
+|-
+|24||{{del}} {{bandera|URU}} [[Iván Alonso]]||
+|- style="border-bottom:1px solid #006699;"
+|11||{{del}} {{bandera|URU}} [[Leandro Barcia]]||{{salió|75}}
+|-
+!colspan=2|Entrenador
+|{{bandera|URU}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]]
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|22||{{por}} {{bandera|ARG}} [[Pablo Migliore]]||
+|-
+|15||{{def}} {{bandera|URU}} [[Jonathan Sandoval]]||{{salió|46}}
+|-
+|23||{{def}} {{bandera|URU}} [[Carlos Adrián Valdez|Carlos Valdez]]||
+|-
+|&nbsp;&nbsp;4||{{def}} {{bandera|URU}} [[Emilio MacEachen]]||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;6||{{def}} {{bandera|BRA}} [[Diogo Silvestre Bittencourt|Diogo Silvestre]]||{{salió|46}}
+|-
+|32||{{mdc}} {{bandera|URU}} [[Jonathan Urretaviscaya]]||
+|-
+|41||{{mdc}} {{bandera|URU}} [[Luis Aguiar]]||
+|-
+|14||{{mdc}} {{bandera|URU}} [[Sebastián Píriz]]||
+|- style="border-bottom:1px solid #006699;"
+|10||{{mdc}} {{bandera|URU}} [[Jorge Marcelo Rodríguez|Jorge Rodríguez]]||
+|-
+|&nbsp;&nbsp;8||{{del}} {{bandera|URU}} [[Antonio Pacheco D'Agosti|Antonio Pacheco]] {{cap}}||{{salió|75}}
+|- style="border-bottom:1px solid #006699;"
+|17||{{del}} {{bandera|URU}} [[Marcelo Zalayeta]]||
+|-
+!colspan=2|Entrenador
+|{{bandera|URU}} [[Pablo Bengoechea]]
+|}
+|-
+!colspan=2|Sustituciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|15||width=10%|MED||width=65%|{{bandera|URU}} [[Nicolás Prieto]]||width=15%|{{entró|70}}
+|-
+|29||DEL||{{bandera|URU}} [[Christian Tabó]]||{{entró|75}}
+|-
+|20||MED||{{bandera|URU}} [[Álvaro Recoba]]||{{entró|87}}
+|}
+|width=50% colspan=2|
+{| cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|25||width=10%|MED||width=65%|{{bandera|URU}} [[Nahitan Nández]]||width=15%|{{entró|46}}
+|-
+|33||DEL||{{bandera|URU}} [[Gabriel Leyes]]||{{entró|46}}
+|-
+|&nbsp;&nbsp;7||MED||{{bandera|URU}} [[Hernán Novick]]||{{entró|75}}
+|}
+|-
+!colspan=2|Anotaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|{{gol}}||width=10%|20'||Sebastián Fernández||width=10%|1-0
+|-
+|width=10%|{{gol}}||width=10%|33'||Iván Alonso||width=10%|2-0
+|-
+|width=10%|{{gol}}||width=10%|109'||Santiago Romero||width=10%|3-2
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|{{gol}}||width=10%|69'||Luis Aguiar ([[Tiro libre (fútbol)|TL]])||width=10%|2-1
+|-
+|width=10%|{{gol}}||width=10%|90+1'||Luis Aguiar ([[Tiro penal|pen.]])||width=10%|2-2
+|}
+|-
+!colspan=2|Amonestaciones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|{{yel}}||width=10%|62'||Diego Arismendi
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|{{yel}}||width=10%|33'||Diogo Silvestre
+|-
+|width=10%|{{yel}}||width=10%|58'||Gabriel Leyes
+|-
+|width=10%|{{yel}}||width=10%|79'||Carlos Valdez
+|}
+|-
+!colspan=2|Expulsiones
+|- style="border-bottom:1px solid #aaa;" valign=top
+|width=50%|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|
+|}
+|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|{{sent off}}||width=10%|67'||Juan Manuel Olivera (Suplente)
+|-
+|width=10%|{{sent off|2}}||width=10%|84'||Jorge Rodríguez
+|}
+|-
+!Árbitro
+|align=left|{{bandera|Uruguay}} Javier Bentancor
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left|{{bandera|Uruguay}} Miguel Nievas
+|-
+|align=left|{{bandera|Uruguay}} Raúl Hartwig
+|-
+!Cuarto árbitro
+|align=left|{{bandera|Uruguay}} Esteban Ostojich
+|}
+|width=17%|{{Camisetas|patrón_izq =_penarol 14 15 | patrón_cuerpo =_penarol 14 15 | patrón_der =_penarol 14 15 | izquierdo = 000000 | cuerpo = 000000 | derecho = 000000 | shorts = 000000 | medias = 000000 |título=Peñarol}}
+|}
+{{clear}}
+
+=== Final ===
+
+Como Nacional ganó la semifinal y la Tabla Anual, no se tuvo que disputar la final y se coronó campeón automáticamente.
+
+{| cellspacing=0 width=100%
+|-
+|align=center|[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+|align=center|{{Bandera|URU|tamaño=50px}}
+|-
+|align=center|'''Campeón Uruguayo 2014-15'''<br /> '''[[Club Nacional de Football|Nacional]]'''<br />{{Ord|45.|to}} título<ref>Además, fue declarado por la AUF como ''primero e invicto'' pero no ''campeón'' en dos oportunidades. La primera ocurrió en el Campeonato Uruguayo de 1925, tras ser suspendido por la intervención del Estado Uruguayo para unificar a los clubes que disputaban la AUF con los que integraron la FUF, mientras que la segunda fue en el Campeonato Uruguayo de 1948, producto de una huelga laboral de futbolistas que provocó que la AUF lo dictaminara como ''inconcluso''.</ref>
+|}
+
+== Goleadores Campeonato Uruguayo ==
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=45%
+|- align=center bgcolor=#004799 style="color:White;"
+!width=44% align=left|Jugador
+!width=47% align=left|Equipo
+!width=9% align=left|Goles
+!width=9% align=left|Penal
+|- bgcolor=#D0E7FF
+|{{bandera|URU}} '''[[Ivan Alonso]]'''||'''[[Club Nacional de Football|Nacional]]'''||align=center|'''23||align=center|'''5
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Michael Santos]]||[[Club Atlético River Plate (Uruguay)|River Plate]]||align=center|21||align=center|3
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Yoel Burgueño]]||[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||align=center|16||align=center|2
+|- bgcolor=#F3F5F7
+|{{bandera|CAN}} [[Lucas Cavallini]]||[[Centro Atlético Fénix|Fénix]]||align=center|14||align=center|0
+|- bgcolor=#F3F5F7
+|{{bandera|URU}} [[Aldo Díaz]]||[[Tacuarembó Fútbol Club|Tacuarembó]]||align=center|13||align=center|3
+|- bgcolor=#F3F5F7
+|}
+* ''Actualizado a la 15ª fecha del Torneo Clausura''
+
+== Tabla del descenso ==
+La tabla del descenso se compone de la '''suma de los puntos de la tabla anual de esta temporada y los de la tabla anual de la temporada anterior'''. Aquellos equipos que ascendieron la temporada pasada, duplican su puntaje.
+
+Los tres últimos clasificados, descienden directamente a [[Segunda División Profesional de Uruguay|Segunda División]]. En caso de empates en puntos entre dos equipos habrán partidos de desempate; si los empatados son más de dos equipos, se ordenan por diferencia de gol, y jugarán partidos los dos últimos entre los ordenados.
+
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=2
+|- align=center bgcolor=#004799
+! width="10" |
+! width=30|<span style="color:#FFFFFF">Pos.</span>
+! width=170|<span style="color:#FFFFFF">Equipos</span>
+! width=40 |
+! width=40|<span style="color:#FFFFFF">PJ</span>
+! width=60 | [[Campeonato Uruguayo de Fútbol 2013-14#Tabla Anual|<span style="color:white;">2013/14</span>]]
+! width=60 | [[#Tabla Anual|<span style="color:white;">2014/15</span>]]
+! width=40|<span style="color:#FFFFFF">Pts.</span>
+|- align="center" style="background:#F5F5F5;"
+|
+|'''1'''||align=left|[[Club Nacional de Football|Nacional]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||57||63||'''120'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''2'''||align=left|[[Club Atlético River Plate (Uruguay)|River Plate]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||58||54||'''112'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''3'''||align=left|[[Club Atlético Peñarol|Peñarol]]<ref name=cap></ref>||[[Archivo:Straight_Line_Steady.svg|12px]]||60||52||55||'''107'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''4'''||align=left|[[Danubio Futbol Club|Danubio]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||58||49||'''107'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''5'''||align=left|[[Montevideo Wanderers Fútbol Club|Wanderers]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||62||34||'''96'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''6'''||align=left|[[Defensor Sporting Club|Defensor Sporting]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||36||48||'''84'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''7'''||align=left|[[Racing Club de Montevideo|Racing]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||39||45||'''84'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''8'''||align=left|[[Club Atlético Rentistas|Rentistas]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||45||34||'''79'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''9'''||align=left|[[Club Atlético Juventud de Las Piedras|Juventud]]||[[Archivo:Straight_Line_Steady.svg|12px]]||60||32||45||'''77'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''10'''||align=left|[[Institución Atlética Sud América|Sud América]]||[[Archivo:Straight_Line_Steady.svg|12px]]|||60||35||42||'''77'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''11'''|| align="left"|[[Centro Atlético Fénix|Fénix]]||[[Archivo:Straight_Line_Steady.svg|12px]]|||60||40||37||'''77'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''12'''||align=left|[[Club Atlético Cerro|Cerro]]<ref name=-1></ref> ||[[Archivo:Straight_Line_Steady.svg|12px]]||60||38||34||'''71'''
+|- align="center" style="background:#F5F5F5;"
+|
+|'''13'''||align=left|[[Centro Cultural y Deportivo El Tanque Sisley|El Tanque Sisley]]||[[Archivo:Green_Arrow_Up.svg|12px]]||60||33||36||'''69'''
+|- align="center" style="background:#F0A0A0;"
+|
+|'''14'''|| align="left"|[[Club Atlético Atenas (San Carlos)|Atenas]]||[[Archivo:Red_Arrow_Down.svg|12px]]||30||[[Segunda División Profesional de Uruguay|SD]]||34||'''68'''
+|- align="center" bgcolor=#F0A0A0
+|
+|'''15'''||align=left|[[Tacuarembó Futbol Club|Tacuarembó]]||[[Archivo:Green_Arrow_Up.svg|12px]]||30||[[Segunda División Profesional de Uruguay|SD]]||31||'''62'''
+|- align="center" bgcolor=#F0A0A0
+|
+|'''16'''||align=left|[[Rampla Juniors Fútbol Club|Rampla Juniors]]||[[Archivo:Red_Arrow_Down.svg|12px]]||30||[[Segunda División Profesional de Uruguay|SD]]||31||'''62'''
+|- align="center" bgcolor=#004799
+| colspan="9" style="color:White;"|'''Última actualización:''' 7 de junio de 2015 12:58 ([[GMT]]-3)
+|}
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #F0A0A0" width="20" |
+| bgcolor="#ffffff" align="left" | Descendió a la [[Segunda División Profesional de Uruguay|Segunda División Profesional]].
+|-
+|}
+|}
+</center>
+
+==Premiación postemporada==
+El domingo 9 de agosto, con motivo del sorteo del fixture de la [[Campeonato Uruguayo de Fútbol 2015-16|siguiente edición]] del campeonato, se realizó la entrega de premios correspondientes a los más destacados durante el campeonato 2014-15, los cuales fueron definidos por la Mesa Ejecutiva de Primera División.
+
+{| align=center cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=50%
+|- align=center bgcolor=#004799 style="color:white;"
+! '''Premio'''
+! '''Ganador'''
+! '''Equipo'''
+|- align=left bgcolor=#D8E2EE
+|align=center|'''Goleador del campeonato'''
+|{{bandera|URU}} '''[[Iván Alonso]]''' (23 goles)
+|[[Club Nacional de Football|Nacional]]
+|- align=left bgcolor=#F3F5F7
+|align=center|'''Mejor jugador'''
+|{{bandera|URU}} '''[[Gonzalo Porras]]'''
+|[[Club Nacional de Football|Nacional]]
+|- align=left bgcolor=#D8E2EE
+|align=center|'''Valla menos vencida'''
+|{{bandera|URU}} '''[[Gustavo Munúa]]'''
+|[[Club Nacional de Football|Nacional]]
+|- align=left bgcolor=#F3F5F7
+|align=center|'''Futbolista revelación'''
+|{{bandera|URU}} '''[[Michael Santos]]'''
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|- align=left bgcolor=#D8E2EE
+|align=center|'''Mejor entrenador'''
+|{{bandera|URU}} '''[[Mauricio Larriera]]'''
+|[[Racing Club de Montevideo|Racing]] / [[Defensor Sporting Club|Defensor Sporting]]
+|- align=left bgcolor=#F3F5F7
+|align=center|'''Mejor árbitro'''
+|colspan=2|'''[[Andrés Cunha]]'''
+|- align=left bgcolor=#D8E2EE
+|align=center|'''Premio Fair Play'''
+|colspan=2|'''[[Club Nacional de Football]]'''
+|}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2014-15]]
+* [[Campeonato Uruguayo de Segunda División Amateur 2014-15]]
+
+== Notas ==
+<references group=n/>
+{{listaref|group="nota"}}
+
+== Referencias ==
+{{listaref}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2013-14|2013-14]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2014-15'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2015-16|2015-16]]
+}}
+<br />
+{{Control de autoridades}}
+[[Categoría:Temporadas de la Primera División de Uruguay|2014]]
+[[Categoría:Fútbol en Uruguay en 2014]]
+[[Categoría:Fútbol en Uruguay en 2015]]

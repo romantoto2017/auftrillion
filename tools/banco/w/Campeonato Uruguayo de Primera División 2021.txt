@@ -1,0 +1,887 @@
+{{Ficha de campeonato
+| nombre        = Campeonato Uruguayo<br> 2021
+| imagen        = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_tamaño = 200x200px
+| imagen_pie    = ''Dr. Tabaré Vázquez''
+| deporte       = Fútbol
+| ubicación     = {{URU}}
+| fecha         = 15 de mayo de 2021<br>7 de diciembre de 2021
+| edición       = CXVIII
+| participantes = 16 equipos
+| est_nombre1   = Máximo Goleador
+| est1          = {{bandera|URU|tamaño=15px}} [[Maximiliano Silvera]]<br />{{AUF|Cerrito}}<br />(21 goles)
+| est_nombre2   = Valla menos vencida
+| est2          = {{AUF|Peñarol}}<br>{{bandera|URU|tamaño=15px}} [[Kevin Dawson]]<br>{{bandera|BRA|tamaño=15px}} [[Neto Volpi]]<br>(21 goles recibidos)
+| est_nombre3   = Premio Fair Play
+| est3          = {{AUF|Peñarol}}
+| est_nombre4   = Mejor jugador 
+| est4          = {{bandera|URU|tamaño=15px}}  [[Agustín Canobbio]]<br />{{AUF|Peñarol}}
+| est_nombre5   = Joven Talento 
+| est5          = {{bandera|URU|tamaño=15px}}  [[Agustín Álvarez Martínez]]<br />{{AUF|Peñarol}}
+| est_nombre6   = Jugador del público 
+| est6  = {{bandera|ARG|tamaño=15px}} [[Gonzalo Bergessio]]<br>{{AUF|Nacional}}
+| est_nombre7   = Máximo asistente
+| est7          = {{bandera|CHI|tamaño=15px}} [[Marcelo Allende]]<br />{{AUF|Montevideo City Torque}}<br />(9 asistencias)
+| goles         = 610 (2,53 por partido)
+| primero       = '''{{AUF|Peñarol}}'''
+| segundo       = [[Archivo:Club Nacional de Football logo (2012–2018).svg|15x15px]] [[Club Nacional de Football|Nacional]]
+| tercero       = [[Archivo:escudo Club Plaza Colonia de Deportes.png|15x15px]]  [[Club Plaza Colonia de Deportes|Plaza Colonia]]
+| cuarto        = {{AUF|Montevideo City Torque}} 
+| Ascendidos    = {{AUF|Cerrito}} <br> {{AUF|Villa Española}} <br> {{AUF|Sud América}}
+| Descendidos   = {{AUF|Defensor Sporting}}<br>{{AUF|Danubio}}<br>{{AUF|Cerro}}
+| anterior      = [[Campeonato Uruguayo de Primera División 2020|Campeonato Uruguayo<br>2020]]
+| siguiente     = [[Campeonato Uruguayo de Primera División 2022|Campeonato Uruguayo<br>2022]]
+}}
+
+El '''[[Primera División de Uruguay|Campeonato Uruguayo]] 2021''' fue el '''118.º''' torneo de primera división del fútbol uruguayo organizado por la [[AUF]], correspondiente al año 2021. El [[Campeonato Uruguayo de Primera División 2021|torneo]] llevó el nombre de '''[[Tabaré Vázquez]]''', [[Presidente de Uruguay|expresidente de la República Oriental del Uruguay]] y presidente del [[Club Atlético Progreso]] hasta 1989.
+
+== Sistema de disputa ==
+El sistema para esta edición, que empezó más tarde de lo usual (8 de mayo) por motivo del retraso en la definición del torneo de 2020 (extendiéndose hasta abril de 2021 por la [[Pandemia de COVID-19|pandemia de coronavirus]]), consistió en un formato más reducido que en las ediciones anteriores, contando con un Torneo Apertura y Torneo Clausura, pero suprimiéndose el Torneo Intermedio, que se ubicaba entre los dos restantes en el calendario. Tanto el Apertura como el Clausura se jugaron con 16 equipos en 15 fechas [[Sistema de todos contra todos|todos contra todos]]. Por otro lado, el Intermedio es una competición dividida en dos series, ambas de 8 equipos, determinados por su ubicación en la tabla del Torneo Apertura: si el equipo acabó en una posición impar pertenece a una serie, y si resultó en una par, a la otra. El formato también es todos contra todos en 7 fechas, los ganadores de cada serie juegan un partido para determinar al campeón del Torneo Intermedio. Cada torneo mencionado suma puntos para la tabla anual.
+
+Para determinar el campeón uruguayo de la temporada, se jugó una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual.
+
+Usualmente, como Uruguay carece de una copa nacional interdivisional, el campeón de la [[Supercopa Uruguaya]] se define entre el campeón de la Liga Uruguaya y el ganador del Torneo Intermedio. En este caso, al no disputarse tal certamen, resta la confirmación de la AUF si dicho torneo se disputa igual y bajo qué modalidad. 
+
+En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+*A) El campeón del Campeonato Uruguayo, clasificará como ''Uruguay 1'' a la Copa Libertadores inmediata siguiente.
+
+*B) El vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará como ''Uruguay 2'' a la Copa Libertadores inmediata siguiente.
+
+*C) El mejor ubicado en la Tabla Anual de la Temporada, excluyendo al campeón y vicecampeón, clasificará como ''Uruguay 3'' a la fase previa de la Copa Libertadores inmediata siguiente. De contemplarse otro cupo para la AUF, el cupo de ''Uruguay 4'' que disputará la fase previa de la Copa Libertadores, será el siguiente en la clasificación de la Tabla Anual. (literal G).
+
+*D) El campeón del Torneo Apertura o Clausura, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 1'' a la Copa Sudamericana inmediata siguiente
+
+*F) Los clubes no contemplados en los literales precedentes que obtengan la mejor ubicación en la Tabla Anual, clasificarán a la Copa Sudamericana inmediata siguiente, con los números correspondientes al orden deportivo determinado por la Tabla Anual, completando los 4 cupos definitivos a dicho Torneo.
+
+*G) En el caso de que la Conmebol amplíe de forma permanente o de manera transitoria el cupo de clubes de AUF a disputar cualquiera de los torneos internacionales que organiza, la clasificación a los mismos emanará de la tabla anual de la temporada respectiva, de acuerdo con los criterios deportivos previamente establecidos supra, para las Copas Libertadores y Sudamericana, aplicando los corrimientos respectivos.<ref>{{cita web|título=AUF: Asamblea aprobó nuevo formato de campeonato y calendario para 2017|url=https://www.futbol.com.uy/auc.aspx?282348|editorial=Fútbol.com.uy|fecha=28 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Un ajuste de fútbol: la AUF tendrá un calendario reforzado|url=https://www.ovaciondigital.com.uy/futbol/auf-calendario-campeonato-uruguayo.html|editorial=Ovación|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Se aprobó nuevo formato de Campeonato Uruguayo|url=http://www.lr21.com.uy/deportes/1251116-nuevo-formato-campeonato-uruguayo-2017|editorial=LaRed 21|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Régimen de disputa de los torneos oficiales - vigente desde el 2018|url=https://www.auf.org.uy/download.php?archivo=Contenidos/15488/R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&nombre=R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&tipo=application/pdf|editorial=AUF|fechaacceso=1 de setiembre de 2019}}</ref>
+
+== Equipos participantes ==
+
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos de la [[Campeonato Uruguayo de Primera División 2020|Primera División de Uruguay 2020]] y tres ascendidos desde la [[Campeonato Uruguayo de Segunda División 2020|Segunda División de Uruguay 2020]].
+
+{|width=100%
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Ascendidos a [[Campeonato Uruguayo de Primera División 2021|Primera División 2021]]'''
+|- align=center
+! '''Club'''
+! '''Ascendido como'''
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Cerrito}}
+| align=center | Campeón [[Campeonato Uruguayo de Segunda División 2020|Segunda División 2020]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Villa Española}}
+| align=center | Subcampeón [[Campeonato Uruguayo de Segunda División 2020|Segunda División 2020]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Sud América}} 
+| align=center | Ganador ''Play-Off'' [[Campeonato Uruguayo de Segunda División 2020|Segunda División 2020]]
+|}
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Descendidos a [[Campeonato Uruguayo de Segunda División 2021|Segunda División 2021]]'''
+|- align=center
+! '''Club'''
+! '''Descendido como'''
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Defensor Sporting}}
+| align=center | 14.° [[Campeonato Uruguayo de Primera División 2020#Tabla del descenso|Tabla del descenso 2020]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Danubio}}
+| align=center | 15.° [[Campeonato Uruguayo de Primera División 2020#Tabla del descenso|Tabla del descenso 2020]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Cerro}}
+| align=center | 16.° [[Campeonato Uruguayo de Primera División 2020#Tabla del descenso|Tabla del descenso 2020]]
+|}
+|}
+
+=== Información de equipos ===
+Datos hasta antes del inicio del torneo. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]], [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Las fechas de fundación de los equipos son las declaradas por los propios clubes implicados.
+{| class="wikitable" border="1" width="100%" style="font-size:82%"
+!'''Equipo'''
+!'''Ciudad'''
+!'''Estadio de localía'''
+!'''Capacidad'''
+!'''Fundación'''
+!'''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temporadas]]'''
+!'''Temp. Consecutivas'''
+!'''Títulos'''
+!Indumentaria
+!'''[[Campeonato Uruguayo de Primera División 2020|2020]]'''
+|Aforo permitido en el [[Torneo Clausura 2021 (Uruguay)|Torneo Clausura<br>2021]]
+|-
+|'''{{AUF|Boston River}}'''
+|rowspan=2|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Juventud Parque Artigas|Juventud Parque Artigas]]
+| align="center" |12 000
+|20 de febrero de 1939
+| align="center" colspan=2|6
+| align="center" rowspan=7|0
+| align="center" |{{Bandera|Uruguay}} Mgr Sport
+| align="center" |13°
+| align="center" |4 800 espectadores
+|-
+|'''{{AUF|Cerrito}}'''
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16 000
+|28 de octubre de 1929
+| align="center" |7
+| align="center" |1
+| align="center" |{{Bandera|España}} [[Joma]]
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+| align="center" |5 600 espectadores
+|-
+|'''{{AUF|Cerro Largo}}'''
+|[[Archivo:Coat_of_arms_of_Cerro_Largo_Department.png|14x14px]] [[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Municipal Arq. Antonio E. Ubilla]]
+| align="center" |10.000
+|19 de noviembre de 2002
+| align="center" rowspan=2|8
+| align="center" |3
+| align="center" |{{Bandera|Uruguay}} Matgeor
+| align="center" |6.º
+| align="center" | 4 000 espectadores
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|[[Archivo:Coat_of_arms_of_Maldonado_Department.png|15x15px]] [[Maldonado]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+| align="center" |25 000
+|25 de agosto de 1928
+| align="center" |2
+| align="center" |{{Bandera|España}} [[Joma]]
+| align="center" |11.º
+| align="center" |10 000 espectadores 
+|-
+|'''{{AUF|Fénix}}'''
+|rowspan=6|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+| align="center" |5 500
+|7 de julio de 1916
+| align="center" |39
+| align="center" |12
+| align="center" rowspan=2|{{Bandera|Uruguay}} Mgr Sport
+| align="center" |7.º
+| align="center" | 2 440 espectadores
+|-
+|'''{{AUF|Liverpool}}'''
+|[[Estadio Belvedere|Belvedere]]
+| align="center" |8 384
+|15 de febrero de 1915
+| align="center" |78
+| align="center" |5
+| align="center" |2.º
+| align="center" | 3 354 espectadores
+|-
+|'''{{AUF|Montevideo City Torque}}'''
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16 000
+|26 de diciembre de 2007
+| align="center" |3
+| align="center" |2
+| align="center" |{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |4.º
+| align="center" | 24 094 espectadores
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+| align="center" |15 000
+|15 de agosto de 1902
+| align="center" |104
+| align="center" |21
+| align="center" |3
+| align="center" rowspan=2|{{Bandera|Reino Unido}} [[Umbro (marca)|Umbro]]
+| align="center" |5.º
+| align="center" | 6 000 espectadores
+|-
+|'''{{AUF|Nacional}}'''
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |34 000
+|14 de mayo de 1899
+| align="center" colspan=2|116
+| align="center" |48
+| align="center" |1.º
+| align="center" | 13 600 espectadores
+|-
+|'''{{AUF|Peñarol}}'''
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40 005
+|28 de septiembre de 1891
+| align="center" |115
+| align="center" |92
+| align="center" |50
+| align="center" |{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |3.º
+| align="center" | 16 002 espectadores
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|[[Archivo:Coat_of_arms_of_Colonia_Department.svg|13x13px]] [[Colonia del Sacramento]]
+|[[Estadio Juan Gaspar Prandi|Juan Gaspar Prandi]]
+| align="center" |6 000
+|22 de abril de 1917
+| align="center" |10
+| align="center" |3
+| align="center" |0
+| align="center" rowspan=2|{{Bandera|Uruguay}} Mgr Sport
+| align="center" |10.º
+| align="center" | 2 400 espectadores
+|-
+|'''{{AUF|Progreso}}'''
+|rowspan=5|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Abraham Paladino|Abraham Paladino]]
+| align="center" |5 400
+|30 de abril de 1917
+| align="center" |25
+| align="center" |4
+| align="center" |1
+| align="center" |14.º
+| align="center" | 2 160 espectadores
+|-
+|'''{{AUF|Rentistas}}'''
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+| align="center" |10.600
+|26 de marzo de 1933
+| align="center" |28
+| align="center" |2
+| align="center" rowspan=4|0
+| align="center" |{{Bandera|España}} [[Kelme]]
+| align="center" |9.º
+| align="center" | 4 240  espectadores
+|-
+|'''{{AUF|River Plate}}'''
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+| align="center" |5.165
+|11 de mayo de 1932
+| align="center" |73
+| align="center" |18
+| align="center" |{{Bandera|Uruguay}} Mgr Sport
+| align="center" |8.º
+| align="center" | 2 066 espectadores
+|-
+|'''{{AUF|Sud América}}'''
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|Jardines del Hipódromo]]
+| align="center" |18 000
+|15 de febrero de 1914
+| align="center" |51
+| align="center" rowspan=2|1
+| align="center" |{{Bandera|Uruguay}} Starbade
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+| align="center" rowspan=2| 3 200 espectadores
+|-
+|'''{{AUF|Villa Española}}'''
+|[[Estadio Obdulio Varela|Obdulio Varela]]
+| align="center" |8 000
+|18 de agosto de 1940
+| align="center" |7
+| align="center" |{{Bandera|Uruguay}} Cultura de Barrio
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|}
+* Posición en 2020 en la tabla anual.
+
+== Entrenadores ==
+
+{| class="wikitable" style="font-size:82%" border="1"
+!'''Equipo'''
+!'''Entrenador inicial'''
+!'''Entrenadores sustitutos'''
+|-
+|'''{{AUF|Boston River}}'''
+|{{bandera|URU}} [[Juan Ramón Tejera|Juan Tejera]] (7 partidos / hasta 7.ª apertura)
+|{{bandera|URU}} [[Ignacio Ithurralde]]
+|-
+|'''{{AUF|Cerrito}}'''
+|colspan=2|{{bandera|URU}} [[Roland Marcenaro]]
+|-
+|'''{{AUF|Cerro Largo}}'''
+|colspan=2|{{bandera|URU}} [[Danielo Núñez]]
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|colspan=2|{{bandera|URU}} [[Francisco Palladino]]
+|-
+|'''{{AUF|Fénix}}'''
+|{{bandera|URU}} [[Juan Ramón Carrasco]] (7 partidos / hasta 7.ª Apertura)
+|{{bandera|URU}} [[Ignacio Pallas]]
+|-
+|'''{{AUF|Liverpool}}'''
+|{{bandera|URU}} [[Marcelo Méndez Russo|Marcelo Méndez]] (6 partidos / hasta 6.ª apertura)
+|{{bandera|URU}} [[Jorge Bava]]
+|-
+|'''{{AUF|Montevideo City Torque}}'''
+|{{bandera|ARG}} [[Pablo Marini]] (8 partidos / hasta 8.ª Apertura)
+|{{bandera|URU}} [[Román Cuello]]
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|colspan=2|{{bandera|URU}} [[Daniel Carreño]]
+|-
+|'''{{AUF|Nacional}}'''
+|{{bandera|URU}} [[Alejandro Cappuccio]] (15 partidos / hasta 15.ª fecha Apertura)
+|{{bandera|URU}} [[Martín Ligüera]] 
+|-
+|'''{{AUF|Peñarol}}'''
+|colspan=2|{{bandera|URU}} [[Mauricio Larriera]]
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|colspan=2|{{bandera|URU}} [[Eduardo Espinel]] 
+|-
+|'''{{AUF|Progreso}}'''
+|{{bandera|URU}} [[Maxi Viera |Maximiliano Viera]] (15 partidos / hasta 15.ª fecha Apertura)
+|{{bandera|URU}} [[Álvaro Fuerte]]
+|-
+|'''{{AUF|Rentistas}}'''
+|{{bandera|URU}} [[ Martín Varini|Martín Varini]] (19 partidos/hasta 4.ª fecha Clausura)
+|{{bandera|URU}} [[Diego Jaume]]
+|-
+|'''{{AUF|River Plate}}'''
+|colspan=2|{{bandera|URU}} [[Gustavo Díaz]]
+|-
+|'''{{AUF|Sud América}}'''
+|{{bandera|ARG}} [[Claudio Biaggio]] (19 partidos / hasta 4.ª fecha Clausura)
+|{{Bandera|URU}} [[Luis López|Luis "Ronco" López]]
+|-
+|'''{{AUF|Villa Española}}'''
+|{{bandera|URU}} [[Bruno Piano]] (6 partidos / hasta 6.ª fecha Apertura)
+|{{bandera|URU}} [[Julio Mozzo]]
+|}
+
+== Clasificación ==
+=== Torneo Apertura ===
+{{Extracto|Torneo Apertura 2021 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+=== Torneo Clausura ===
+{{Extracto|Torneo Clausura 2021 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+== Tabla anual ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado={{fecha|5|12|2021}}
+|fuente=AUF
+
+<!--Definiciones de los equipos (wikilinks en tabla)-->
+|nombre_BOS={{AUF|Boston River}}
+|nombre_CRT={{AUF|Cerrito}}
+|nombre_CRL={{AUF|Cerro Largo}}
+|nombre_DPM={{AUF|Deportivo Maldonado}}
+|nombre_FEN={{AUF|Fénix}}
+|nombre_LIV={{AUF|Liverpool}}
+|nombre_MCT={{AUF|Montevideo City Torque}}
+|nombre_WAN={{AUF|Montevideo Wanderers}}
+|nombre_NAC={{AUF|Nacional}}
+|nombre_PEÑ={{AUF|Peñarol}}
+|nombre_PLZ={{AUF|Plaza Colonia}}
+|nombre_PRO={{AUF|Progreso}}
+|nombre_REN={{AUF|Rentistas}}
+|nombre_RIV={{AUF|River Plate}}
+|nombre_SUD={{AUF|Sud América}}
+|nombre_VIL={{AUF|Villa Española}}
+  
+<!--Actualizar los resultados de los equipos aquí, (no hace falta modificar las posiciones en está sección, el modelo lo hace automaticamente). No olvides actualizar la fecha a través del parámetro actualizado-->
+|ganados_BOS=9 |empates_BOS=9 |perdidos_BOS=12 |gf_BOS=38 |gc_BOS=44 <!-- Boston River -->
+|ganados_CRT=11 |empates_CRT=7 |perdidos_CRT=12 |gf_CRT=34 |gc_CRT=37 <!-- Cerrito -->
+|ganados_CRL=12 |empates_CRL=11 |perdidos_CRL=7 |gf_CRL=44 |gc_CRL=33 <!-- Cerro Largo -->
+|ganados_DPM=8 |empates_DPM=7 |perdidos_DPM=15 |gf_DPM=21 |gc_DPM=40 <!-- Maldonado -->
+|ganados_LIV=12 |empates_LIV=6 |perdidos_LIV=12 |gf_LIV=53 |gc_LIV=39 <!-- Liverpool -->
+|ganados_FEN=10 |empates_FEN=10 |perdidos_FEN=10 |gf_FEN=37 |gc_FEN=39 <!-- Fénix -->
+|ganados_MCT=15 |empates_MCT=5 |perdidos_MCT=10 |gf_MCT=51 |gc_MCT=38 <!-- MC Torque -->
+|ganados_WAN=13 |empates_WAN=5 |perdidos_WAN=12 |gf_WAN=35 |gc_WAN=34 <!-- Wanderers -->
+|ganados_NAC=17 |empates_NAC=6 |perdidos_NAC=7 |gf_NAC=46 |gc_NAC=29 <!-- Nacional -->
+|ganados_PEÑ=16 |empates_PEÑ=12 |perdidos_PEÑ=2 |gf_PEÑ=49 |gc_PEÑ=21 <!-- Peñarol -->
+|ganados_PLZ=16 |empates_PLZ=8 |perdidos_PLZ=6 |gf_PLZ=40 |gc_PLZ=25 <!-- Plaza Colonia -->
+|ganados_PRO=9 |empates_PRO=9 |perdidos_PRO=12 |gf_PRO=25 |gc_PRO=32 <!-- Progreso -->
+|ganados_REN=8 |empates_REN=6 |perdidos_REN=16 |gf_REN=30 |gc_REN=45 <!-- Rentistas -->
+|ganados_RIV=11 |empates_RIV=9 |perdidos_RIV=10 |gf_RIV=45 |gc_RIV=42 <!-- River Plate -->
+|ganados_SUD=8 |empates_SUD=7 |perdidos_SUD=15 |gf_SUD=29 |gc_SUD=48 <!-- Sud América -->
+|ganados_VIL=2 |empates_VIL=9 |perdidos_VIL=19 |gf_VIL=26 |gc_VIL=60 <!-- Villa Española -->
+
+<!--Actualizar las posiciones de los equipos aquí-->
+|orden_equipo=PEÑ, NAC, PLZ, MCT, CRL, WAN, LIV, RIV, FEN, CRT, PRO, BOS, DPM, SUD, REN, VIL
+
+|nota_NAC=Nacional fue adjudicado con 2 puntos, reclamados ante el Tribunal de Apelaciones en el partido ante Cerro Largo.<ref name="#1">{{cita web|título=AUF: Tribunal de Apelaciones revocó el fallo de Contiendas y le dio los puntos a Nacional|url=https://www.futbol.com.uy/Deportes/AUF-Tribunal-de-Apelaciones-revoco-el-fallo-de-Contiendas-y-le-dio-los-puntos-a-Nacional-uc805397|fecha=26 de noviembre de 2021|fechaacceso=26 de noviembre de 2021}}</ref>
+|nota_CRL=Cerro Largo se le restó 1 punto por el partido ante Nacional.<ref name="#1"/>
+|ajustar_puntos_NAC=2
+|ajustar_puntos_CRL=1
+|ajustar_puntos_VIL=-1
+
+<!--|encabezado_notas=Clasificación-->
+|color_CP=#FECC00
+|color_FG=#FFD83F
+|color_SF=#FFE377
+|color_PF=#FFEA99
+|color_CS=#D0E7FF
+
+<!--Acceso de las diferentes posiciones a otras competiciones (definidas debajo)-->
+|resultado1=CP |resultado2=FG |resultado3=SF |resultado4=PF |resultado5=CS |resultado6=CS |resultado7=CS |resultado8=CS 
+}}
+
+{| border="1" cellspacing="0" cellpadding="3" align="center" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FECC00;" |
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Final''' del Campeonato Uruguayo 2021 y a la '''Fase de grupos''' de la [[Copa Libertadores 2022]].
+|-
+| width="20" style="background: #ffd83f;" |
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase de grupos''' de la [[Copa Libertadores 2022]].
+|-
+| width="20" style="background: #ffe377;" |
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase 2''' de la [[Copa Libertadores 2022]].
+|-
+| width="20" style="background: #ffea99;" |
+| align="left" bgcolor="#ffffff" |Clasificado a la '''Fase 1''' de la [[Copa Libertadores 2022]].
+|-
+| width="20" style="background: #D0E7FF;" |
+| align="left" bgcolor="#ffffff" |Clasificado a la [[Copa Sudamericana 2022]].
+|}
+
+== Definición del campeonato ==
+{| class="wikitable" style="font-size:95%"
+!Equipo!!Método de clasificación
+|- 
+| {{AUF|Plaza Colonia}}
+| Ganador del [[Torneo Apertura 2021 (Uruguay)|Torneo Apertura]]
+|-
+| rowspan=2|{{AUF|Peñarol}}
+| Ganador del [[Torneo Clausura 2021 (Uruguay)|Torneo Clausura]]
+|-
+| Ganador de la Tabla anual
+|}
+{| style="font-size: 90%; margin:1em 2em 1em 1em;" cellspacing="0" cellpadding="0" border="0"
+|&nbsp;
+| colspan="2" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Semifinal
+| colspan="2" |
+| colspan="3" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Final
+|-
+|&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;{{AUF|Plaza Colonia}}
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | 1&nbsp;<small>(7)</small>
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" | 
+|
+|
+|
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''{{AUF|Peñarol}}''' <small>([[Tiros desde el punto penal|p.]])</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" |'''1&nbsp;<small>(8)</small>'''
+| rowspan="2" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+|
+|
+|
+|
+|-
+| height=7|
+| colspan="4"|
+| colspan="2"|
+|
+|-
+| height="6" |
+| colspan="3" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" align="center" |
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;{{AUF|Peñarol}} 
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+
+|-
+| height="3" |
+| colspan="3" |
+| |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |{{nowrap|&nbsp;{{AUF|Peñarol}}}}
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+
+=== Semifinal ===
+{{Partidos
+| competición = Semifinal
+| local = [[Club Plaza Colonia de Deportes|Plaza Colonia]] [[Archivo:Nuevo escudo Club Plaza Colonia de Deportes.png|15px]]
+| resultado = 1:1 {{sin negrita|(1:1, 1:1)}}
+| resultado penalti = 7:8
+| prórroga = sí
+| visita = {{AUF|Peñarol}}
+| fecha = 7 de diciembre
+| hora = 20:30 ([[UTC-03:00|UTC-3]])
+| estadio = [[Estadio Centenario]]
+| ciudad = [[Montevideo]]
+| asistencia = 49{{esd}}687 
+| refe = [[Daniel Fedorczuk]]
+| var = [[Esteban Ostojich]]
+| goleslocal = [[Renzo López|López]] {{gol|35|pen.}}
+| golesvisita = [[Facundo Torres|Torres]] {{gol|40}}
+| reporte = https://el.soccerway.com/matches/2021/12/08/uruguay/primera-division/club-plaza-colonia/club-atletico-penarol/3705662/
+| penaltis1 = [[Juan Cruz Mascia|Cruz Mascia]] {{pengol}}<br>Ruiz Díaz {{pengol}}<br>Umeres {{pengol}}<br>Calleros {{penfallo}}<br>Leonai Souza {{pengol}}<br>[[Leandro Suhr|Suhr]] {{pengol}}<br>Redín {{pengol}}<br>Olivera Moreira {{pengol}}<br>[[Emilio Zeballos|Zeballos]] {{penfallo}}
+| penaltis2 = {{pengol}} [[Agustín Álvarez Martínez|Álvarez Martínez]]<br>{{penfallo}} [[Damián Musto|Musto]]<br>{{pengol}} [[Agustín Canobbio|Canobbio]]<br>{{pengol}} [[Rubén Bentancourt|Bentancourt]]<br>{{pengol}} Álvarez Wallace<br>{{pengol}} [[Ezequiel Busquets|Busquets]]<br>{{pengol}} [[Édgar Elizalde|Elizalde]]<br>{{pengol}} [[Giovanni González Apud|González]]<br>{{pengol}} [[Nicolás Gaitán|Gaitán]]
+| estado = plegada
+}}
+<br>
+{| width="100%" cellspacing="0"
+|-
+| align="center" |[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+| align="center" |'''Campeón Uruguayo 2021'''<br />[[Archivo:Escudo-penarol-2015.svg|50px]]<br />'''[[Club Atlético Peñarol|Peñarol]]'''<br />'''51º título'''{{Refn|La controversia parte de la cantidad de Campeonatos Uruguayos obtenidos por Peñarol, que varía si se lo considera como la continuación del CURCC (51) o no (45). Al respecto, véase la [[Decanato en el fútbol uruguayo|controversia por el decanato]].|name="Peñarol+CURCC/Títulos"|group=n.}}
+|}
+{{clear}}
+
+== Tabla del descenso ==
+Habrá tres descensos directos al torneo de [[Campeonato Uruguayo de Segunda División 2022|Segunda División 2022]]. El criterio de descenso sería el tradicional en el Campeonato Uruguayo; una tabla de promedios sumando los puntos obtenidos de las últimas dos temporadas: [[Campeonato Uruguayo de Primera División 2020|Campeonato Uruguayo 2020]] y Campeonato Uruguayo 2021, en el que los tres peores clasificados al final de la temporada, descienden.
+
+Para obtener el cociente se suma la cantidad de puntos obtenidos y se divide entre los partidos jugados.
+{|align="center" style="font-size: 90%; border-collapse:collapse" border="0" cellspacing="0" cellpadding="3"
+|- align="center" bgcolor="#f5f5f5"
+! width="30" |<span style="color:#000000">{{abreviatura|Pos.|Posición}}</span>
+! width="180" |<span style="color:#000000">Equipo</span>
+! width="59" |<span style="color:#000000f">{{abreviatura|PJ 2020|Partidos Jugados}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|Pts. 2020|Puntos Tabla Anual 2019}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2021|Partidos Jugados}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|Pts. 2021|Puntos Tabla Anual 2020}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|Pts.|Puntos Totales}}</span>
+! width="45" |<span style="color:#000000">{{abreviatura|DG|Diferencia de goles}}</span>
+! width="70" | <span style="color:#000000">{{abreviatura|Prom.|Promedio}}</span>
+|- align="center" bgcolor="#f5f5f5"
+|'''1.°'''
+| align="left" |{{AUF|Nacional}}
+|37
+|69
+|30
+|59
+|67
+|'''128'''
+| +36
+|'''1.910'''
+|- bgcolor="#f5f5f5" align="center"
+|'''2.°'''
+| align="left" |{{AUF|Peñarol}}
+|37
+|65
+|30
+|60
+|67
+|'''125'''
+| +46
+|'''1.866'''
+|- bgcolor="#f5f5f5" align="center"
+|'''3.°'''
+| align="left" |{{AUF|Montevideo City Torque}}
+|37
+|61
+|30
+|50
+|67
+|'''111'''
+| +38
+|'''1.657'''
+|- align="center" bgcolor="#f5f5f5"
+|'''4.°'''
+| align="left" |{{AUF|Liverpool}}
+|37
+|65
+|30
+|42
+|67
+|'''107'''
+| +34
+|'''1.597'''
+|- align="center" bgcolor="#f5f5f5"
+|'''5.°'''
+| align="left" |{{AUF|Plaza Colonia}}
+|37
+|46
+|30
+|56
+|67
+|'''102'''
+| +20
+|'''1.522'''
+|- align="center" bgcolor="#f5f5f5"
+|'''6.°'''
+| align="left" |{{AUF|Cerro Largo}}
+|37
+|50
+|30
+|48
+|67
+|'''98'''
+| +14
+|'''1.463'''
+|- align="center" bgcolor="#f5f5f5"
+|'''7.°'''
+| align="left" |{{AUF|Montevideo Wanderers}}
+|37
+|52
+|30
+|44
+|67
+|'''96'''
+| −3
+|'''1.433'''
+|- bgcolor="#f5f5f5" align="center"
+|'''8.°'''
+| align="left" |{{AUF|River Plate}}
+|37
+|49
+|30
+|42
+|67
+|'''91'''
+| +4
+|'''1.358'''
+|- align="center" bgcolor="#f5f5f5"
+|'''9.°'''
+| align="left" |{{AUF|Cerrito}}
+| –
+| –
+|30
+|40
+|30
+|'''40'''
+| −3
+|'''1.333'''
+|- align="center" bgcolor="#f5f5f5"
+|'''10.°'''
+| align="left" |{{AUF|Fénix}}
+|37
+|49
+|30
+|40
+|67
+|'''89'''
+| +2
+|'''1.328'''
+|- bgcolor="#f5f5f5" align="center"
+|'''11.°'''
+| align="left" |{{AUF|Rentistas}}
+|37
+|47
+|30
+|30
+|67
+|'''77'''
+| −18
+|'''1.149'''
+|- bgcolor="#f5f5f5" align="center"
+|'''12.°'''
+| align="left" |{{AUF|Deportivo Maldonado}}
+|37
+|46
+|30
+|31
+|67
+|'''77'''
+| −31
+|'''1.149'''
+|-bgcolor="#f5f5f5"  align="center"
+|'''13.°'''
+| align="left" |{{AUF|Boston River}}
+| 37
+| 40
+|30
+|36
+|67
+|'''76'''
+| −20
+|'''1.134'''
+|- bgcolor="#FFCCCC" align="center"
+|'''14.°'''
+| align="left" |'''{{AUF|Progreso}}''' '''(D)'''
+|37
+|38
+|30
+|36
+|67
+|'''74'''
+|−15
+|'''1.104'''
+|- bgcolor="#FFCCCC" align="center"
+|'''15.°'''
+| align="left" |'''{{AUF|Sud América}}''' '''(D)'''
+| –
+| –
+|30
+|31
+|30
+|'''31'''
+|−19
+|'''1.033'''
+|- bgcolor="#FFCCCC" align="center"
+|'''16.°'''
+| align="left" |'''{{AUF|Villa Española}}''' '''(D)'''
+| –
+| –
+|30
+|14
+|30
+|'''14'''
+|−34
+|'''0.467'''
+|-align="center"
+| colspan="11" style="color:#000000;"|Última actualización: 5 de diciembre de 2021
+|}
+{|align="center"
+|
+{| border="1" cellspacing="0" cellpadding="3" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FFCCCC" |
+| align="left" bgcolor="#ffffff" |Descendieron al [[Campeonato Uruguayo de Segunda División 2022]]
+|}
+|}
+
+== Tabla de Goleadores ==
+* <small>Actualizado al 17 de diciembre de 2021.</small>
+{| class="wikitable sortable" border="1" style="font-size:95%;" width="45%"
+!Jugador
+!Club
+![[Archivo:Soccerball_shade.svg|15x15px|Goles]]
+!PJ
+!{{Abreviatura|Prom.|Goles por partido}}
+|- style="background: #d0e7ff;"
+|'''{{bandera|URU}} [[Maximiliano Silvera]]'''
+|'''{{AUF|Cerrito}}'''
+|<center>'''21
+|<center>'''30
+|<center>'''{{#expr:21/30 round 2}}'''
+|-
+|{{bandera|URU}} [[Douglas Matías Arezo Martínez|Matías Arezo]]
+|{{AUF|River Plate}}
+|<center>16
+|<center>29
+|<center>'''{{#expr:16/29 round 2}}'''
+|-
+|-|{{bandera|ARG}} [[Gonzalo Bergessio]]
+|{{bandera|URU}} [[Gonzalo Bergessio]]
+|{{AUF|Nacional}}
+|<center>15
+|<center>29
+|<center>'''{{#expr:15/29 round 2}}'''
+|-
+|{{bandera|URU}} [[Federico Martínez]]
+|{{AUF|Liverpool}}
+|<center>14
+|<center>28
+|<center>'''{{#expr:14/27 round 2}}'''
+|-
+|{{bandera|URU}} [[Agustín Álvarez Martínez]]
+|{{AUF|Peñarol}}
+|<center>13
+|<center>26
+|<center>'''{{#expr:13/25 round 2}}'''
+|}
+
+== Premios AUF ==
+La [[Asociación Uruguaya de Fútbol|AUF]], con el apoyo de la [[Mutual Uruguaya de Futbolistas Profesionales]], premia a los mejores jugadores, técnicos y árbitros del torneo. El Equipo Técnico de análisis para designar las premiaciones estuvo integrado por Eduardo Arismendi, Gustavo Bañales, Luciano Cafú Barbosa, Pablo Fandiño, Ernesto Filippi, [[Jorge Giordano]], [[Richard Pellejero]], [[Gregorio Pérez]], [[Ignacio Risso]], [[Rodrigo Romano]] y [[Jorge Seré]].
+
+=== Premios mensuales ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! width="16%" | Mes
+! width="18%" | Jugador del Mes
+! width="19%" | Joven Talento sub-21
+! width="17%" | Mejor Gol del Mes
+! width="18%" | Mejor atajada
+! width="18%" | Extra / Especial
+! width="21%" | Fechas
+! width="9%" | Referencia
+|-
+| Mayo de 2021
+| {{bandera|URU}} '''[[Juan Ignacio Ramírez]]'''<br>{{AUF|Liverpool}}
+| {{bandera|URU}} '''[[Agustín Álvarez Martínez]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Nicolás Rodríguez]]'''<br>{{AUF|River Plate}}
+| {{bandera|URU}} '''[[Gonzalo Falcón]]'''<br>{{AUF|Boston River}}
+| -
+| 1-3 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-mayo-2021/ AUF]
+|-
+|Junio de 2021
+|{{bandera|URU}} '''[[Federico Martínez (futbolista nacido en 1996)|Federico Martínez]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Douglas Matías Arezo Martínez|Matías Arezo]]'''<br>{{AUF|River Plate}}
+|{{bandera|URU}} '''[[Douglas Matías Arezo Martínez|Matías Arezo]]'''<br>{{AUF|River Plate}}
+|{{bandera|URU}} '''[[Rodrigo Formento]]'''<br>{{AUF|Progreso}}
+|{{bandera|ARG}} '''[[Gonzalo Bergessio]]'''<br>{{AUF|Nacional}}<br>''(Dos hat-trick)''<br>{{bandera|URU}} '''[[Facundo Silva (futbolista uruguayo)|Facundo Silva]]'''<br>{{AUF|Villa Española}}<br>''(Gol destacado)''
+|4-8 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-junio-2021/ AUF]
+|-
+| Julio-2021
+| {{bandera|URU}} '''[[Santiago Mele]]'''<br>{{AUF|Plaza Colonia}}
+| {{bandera|URU}} '''[[Joaquín Sosa (futbolista uruguayo)|Joaquín Sosa]]'''<br>{{AUF|Rentistas}}
+| {{bandera|URU}} '''[[Agustín Álvarez Martínez]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Gastón Guruceaga]]'''<br>{{AUF|Montevideo City Torque}}
+| -
+| 5-11 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-julio-2021/ AUF]
+|-
+| Agosto-2021
+| {{bandera|URU}} '''[[Nicolás Dibble]]'''<br>{{AUF|Plaza Colonia}}
+| {{bandera|URU}} '''[[Sebastián Guerrero]]'''<br>{{AUF|Montevideo City Torque}}
+| {{bandera|URU}} '''[[Douglas Matías Arezo Martínez|Matías Arezo]]'''<br>{{AUF|River Plate}}
+| {{bandera|URU}} '''[[Gonzalo Falcón]]'''<br>{{AUF|Boston River}}
+| -
+| 12-15 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-agosto-2021/ AUF]
+|-
+| Septiembre de 2021
+| {{bandera|URU}} '''[[Mauro Méndez]]'''<br>{{AUF|Montevideo Wanderers}}
+| {{bandera|URU}} '''[[Mauro Silveira]]'''<br>{{AUF|Montevideo Wanderers}}
+| {{bandera|URU}} '''[[Maureen Franco]]'''<br>{{AUF|Fénix}}
+| {{bandera|URU}} '''[[Sebastián Lentinelly]]'''<br>{{AUF|Liverpool}}
+| -
+| 1-3 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-setiembre-2021/ AUF]
+|-
+| Octubre de 2021
+| {{bandera|URU}} '''[[Leandro Otormín]]'''<br>{{AUF|Cerro Largo}}
+| {{bandera|URU}} '''[[Salomón Rodríguez]]'''<br>{{AUF|Rentistas}}
+| {{bandera|URU}} '''[[Maureen Franco]]'''<br>{{AUF|Fénix}}
+| {{bandera|URU}} '''[[Gastón Guruceaga]]'''<br>{{AUF|Montevideo City Torque}}
+| -
+| 4-9 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-octubre-2021/ AUF]
+|-
+| Noviembre-diciembre de 2021
+| {{bandera|URU}} '''[[Facundo Torres]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Alan Rodríguez]]'''<br>{{AUF|Boston River}}
+| {{bandera|URU}} '''[[Jesús Trindade]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Rodrigo Formento]]'''<br>{{AUF|Progreso}}
+| -
+| 10-15 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-del-periodo-noviembre-diciembre-2021/ AUF]
+|}
+
+== Notas ==
+{{listaref|group=n.}}
+{{listaref|group=nota}}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2021|Campeonato de Segunda División Profesional de 2021]] ''(segunda categoría)''
+* [[Campeonato Uruguayo de Primera División Amateur 2021|Campeonato de Primera División Amateur de 2021]] ''(tercera categoría)''
+* [[Campeonato Uruguayo de Segunda División Amateur 2021|Campeonato de Segunda División Amateur de 2021]] ''(cuarta categoría)''
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2020|2020]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2021'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2022|2022]]
+}}
+<br>
+
+{{Control de autoridades}}
+
+[[Categoría:Campeonato Uruguayo 2021|*]]
+[[Categoría:Fútbol en Uruguay en 2021]]

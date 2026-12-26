@@ -1,0 +1,1342 @@
+{{Ficha de campeonato
+| nombre = Campeonato Uruguayo<br> 2020
+| imagen = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_tamaño = 200x200px
+| imagen_pie = ''Néstor "Tito"" Gonçalvez''
+| deporte = Fútbol
+| ubicación = {{Bandera2|URU}}
+| fecha = 15 de febrero de 2020<br>7 de abril de 2021
+| edición = CXVII
+| participantes = 16 equipos
+| Primer gol = [[Alex Maximiliano Silva|Alex Silva]]
+| primero = '''{{AUF|Nacional}}'''
+| segundo = {{AUF|Rentistas}}
+| tercero = {{AUF|Liverpool}}
+| cuarto = {{AUF|Peñarol}}
+| est_nombre1 = Máximo Goleador
+| est1 = {{bandera|ARG|tamaño=15px}} [[Gonzalo Bergessio]]<br />({{AUF|Nacional}})<br />(25 goles)
+| goles = 777 goles (2,58 por partido)
+| est_nombre2 = Valla menos vencida
+| est2 = {{AUF|Peñarol}} <br>{{bandera|URU|tamaño=15px}} [[Kevin Dawson]]<br>{{bandera|URU|tamaño=15px}} [[Thiago Cardozo]]<br>{{bandera|URU|tamaño=15px}} Martín Correa<br>(36 goles recibidos)
+| est_nombre3 = Premio Fair Play
+| est3 = {{AUF|Boston River}}
+| est_nombre4 = Mejor jugador
+| est4 = {{bandera|ARG|tamaño=15px}} [[Gonzalo Bergessio]]<br />({{AUF|Nacional}})
+| est_nombre5 = Joven Talento
+| est5 = {{Bandera|URU}} [[Facundo Batista]]<br />({{AUF|Deportivo Maldonado}})
+| est_nombre6 = Jugador del público
+| est6 = {{bandera|URU|tamaño=15px}} [[Facundo Torres]]<br>({{AUF|Peñarol}})
+| est_nombre7 = Máximo asistente
+| est7 = {{bandera|URU|tamaño=15px}} [[Brian  Ocampo]]<br />({{AUF|Nacional}})<br />(11 asistencias)
+| Ascendidos = {{AUF|Montevideo City Torque}}<br>{{AUF|Deportivo Maldonado}}<br>{{AUF|Rentistas}}
+| Descendidos = {{AUF|Racing}}<br>{{AUF|Rampla Juniors}}<br>{{AUF|Juventud}}
+| anterior = [[Campeonato Uruguayo de Primera División 2019|Campeonato Uruguayo<br>2019]]
+| siguiente = [[Campeonato Uruguayo de Primera División 2021|Campeonato Uruguayo<br>2021]]
+}}
+
+El '''[[Primera División de Uruguay|Campeonato Uruguayo]] 2020''' fue el '''117.°''' torneo de primera división del [[Fútbol en Uruguay|fútbol uruguayo]] organizado por la [[Asociación Uruguaya de Fútbol|AUF]], correspondiente al año 2020. El torneo llevó el nombre de [[Néstor Gonçalves|'''Néstor <nowiki>''Tito''</nowiki> Gonçalvez''']], leyenda e ídolo del [[Club Atlético Peñarol]].<ref>{{Cita web|url=https://www.futbol.com.uy/Deportes/Apertura-Clubes-votaron-en-Consejo-de-Liga-comenzar-el-torneo-el-proximo-15-de-febrero-uc741396|título=Apertura: Clubes votaron en Consejo de Liga comenzar el torneo el próximo 15 de febrero|fechaacceso=17 de enero de 2020|sitioweb=futbol.com.uy - Montevideo Portal|idioma=es}}</ref>
+
+El 13 de marzo el torneo se suspendió por emergencia sanitaria debido a la [[Pandemia de COVID-19|pandemia del coronavirus]], retornando a la actividad casi 5 meses después, el 8 de agosto de 2020, culminándose el 7 de abril de 2021.<ref>[https://www.elobservador.com.uy/nota/el-calendario-que-estudia-la-auf-jugar-los-tres-torneos-y-terminar-en-febrero-de-2021-202052820290 El calendario que estudia la AUF: jugar los tres torneos y terminar en febrero de 2021]</ref> [[Club Nacional de Football|Nacional]] se proclamó nuevamente campeón uruguayo luego de vencer a [[Club Atlético Rentistas|Rentistas]] en las finales de torneo.
+
+== Sistema de disputa ==
+El sistema consiste en un Torneo Apertura hasta mitad de año, un Torneo Intermedio y un Torneo Clausura para finalizar. Tanto el Apertura como el Clausura se juegan con 16 equipos en 15 fechas [[Sistema de todos contra todos|todos contra todos]]. Por otro lado, el Intermedio es una competición dividida en dos series, ambas de 8 equipos, determinados por su ubicación en la tabla del Torneo Apertura: si el equipo acabó en una posición impar pertenece a una serie, y si resultó en una par, a la otra. El formato también es todos contra todos en 7 fechas, los ganadores de cada serie juegan un partido para determinar al campeón del Torneo Intermedio. Cada torneo mencionado suma puntos para la tabla anual.
+
+Para determinar el campeón uruguayo de la temporada, se juega una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual.
+
+El equipo que se corone campeón del [[Torneo Intermedio]] se enfrentará al ganador del Campeonato Uruguayo, en la [[Supercopa Uruguaya]]. En caso de que un club gane ambas competiciones, su rival será el finalista del Intermedio. Es un partido único que se jugará una semana antes de que comience la temporada siguiente.<ref name="aprobado">{{cita web|título=Aprobado: A partir de 2017 el Uruguayo irá desde enero a diciembre; crearon Torneo Intermedio y la Supercopa|url=http://www.tenfield.com.uy/aprobado-a-partir-de-2017-el-uruguayo-ira-desde-enero-a-diciembre-crearon-torneo-intermedio-y-la-supercopa/|editorial=Tenfield|fecha=28 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref>
+
+En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+*A) El campeón del Campeonato Uruguayo, clasificará como ''Uruguay 1'' a la Copa Libertadores inmediata siguiente.
+*B) El vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará como ''Uruguay 2'' a la Copa Libertadores inmediata siguiente.
+*C) El mejor ubicado en la Tabla Anual de la Temporada, excluyendo al campeón y vicecampeón, clasificará como ''Uruguay 3'' a la fase previa de la Copa Libertadores inmediata siguiente. De contemplarse otro cupo para la AUF, el cupo de ''Uruguay 4'' que disputará la fase previa de la Copa Libertadores, será el siguiente en la clasificación de la Tabla Anual. (literal G).
+*D) El campeón del Torneo Intermedio clasificará como ''Uruguay 1'' a la Copa Sudamericana inmediata siguiente, salvo que hubiere clasificado a la Copa Libertadores. De verificarse esta última alternativa, el cupo 1 de la Sudamericana será el clasificado según el literal E).
+*E) El campeón del Torneo Apertura o Clausura, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 2'' a la Copa Sudamericana inmediata siguiente, salvo que se verifique la alternativa prevista en el literal D) in fine y se ubique como el cupo 1.
+*F) Los clubes no contemplados en los literales precedentes que obtengan la mejor ubicación en la Tabla Anual, clasificarán a la Copa Sudamericana inmediata siguiente, con los números correspondientes al orden deportivo determinado por la Tabla Anual, completando los 4 cupos definitivos a dicho Torneo.
+*G) En el caso de que la Conmebol amplíe de forma permanente o de manera transitoria el cupo de clubes de AUF a disputar cualquiera de los torneos internacionales que organiza, la clasificación a los mismos emanará de la tabla anual de la temporada respectiva, de acuerdo con los criterios deportivos previamente establecidos supra, para las Copas Libertadores y Sudamericana, aplicando los corrimientos respectivos.<ref>{{cita web|título=AUF: Asamblea aprobó nuevo formato de campeonato y calendario para 2017|url=http://www.futbol.com.uy/auc.aspx?282348|editorial=Fútbol.com.uy|fecha=28 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Un ajuste de fútbol: la AUF tendrá un calendario reforzado|url=http://www.ovaciondigital.com.uy/futbol/auf-calendario-campeonato-uruguayo.html|editorial=Ovación|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Se aprobó nuevo formato de Campeonato Uruguayo|url=http://www.lr21.com.uy/deportes/1251116-nuevo-formato-campeonato-uruguayo-2017|editorial=LaRed 21|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Régimen de disputa de los torneos oficiales - vigente desde el 2018|url=https://www.auf.org.uy/download.php?archivo=Contenidos/15488/R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&nombre=R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&tipo=application/pdf|editorial=AUF|fechaacceso=1 de setiembre de 2019}}</ref>
+
+=== Cambios reglamentarios decididos durante el torneo ===
+El torneo se paralizó el 13 de marzo de 2020, después de 3 fechas disputadas, debido a la [[Pandemia de COVID-19 en Uruguay|pandemia de COVID-19]]. Al regresar la actividad, el 8 de agosto, se modificó el número de sustituciones posibles durante el partido (de 3 a 5 sustituciones) así como también el número de sustitutos disponibles en el banquillo (de 7 a 10 sustitutos).
+
+Además, algunos partidos seleccionados al final del torneo contaron con [[Árbitro asistente de video|VAR]] (asistencia por video al árbitro).<ref>{{Cita web|url=https://www.ovaciondigital.com.uy/futbol/habra-var-todos-partidos-definitorios-campeonato-uruguayo.html|título=Habrá VAR en todos los partidos definitorios del Campeonato Uruguayo|fechaacceso=2021-05-18|apellido=ElPais|sitioweb=Diario EL PAIS Uruguay|idioma=español}}</ref>
+
+==== Clasificación a copas continentales ====
+Debido al atraso en las fechas de disputa provocado por la pandemia, el torneo no pudo ser finalizado a tiempo para otorgar las clasificaciones a las Copas continentales en tiempo y forma. Hubo que proceder a modificar la reglamentación, definiéndose que los clasificados iban a definirse mediante las posiciones en la Tabla Anual en fechas estipuladas de antemano. En cada caso el puesto de clasificación se otorgará al mejor calificado siendo opción de ese equipo aceptar o no ese puesto; en caso de no aceptar, se otorgará al siguiente ubicado en la tabla aplicándose el mismo procedimiento hasta encontrar un club dispuesto a tomar ese lugar.<ref>{{Cita web|url=https://www.auf.org.uy/regimen-de-clasificacion-a-las-copas-internacionales-2021/|título=Régimen de clasificación a las copas internacionales 2021 - AUF|fechaacceso=2021-02-05|sitioweb=www.auf.org.uy}}</ref>
+
+* '''Uruguay 4 ([[Copa Libertadores 2021|Copa Libertadores]]):''' Se define según la Tabla Anual a la fecha del domingo 7 de febrero de 2021 (después de la 5.ª fecha del Clausura). '''[[Liverpool Fútbol Club|Liverpool]]''' (ubicado en quinta posición en ese momento) fue el equipo que aceptó el cupo luego que [[Club Nacional de Football|Nacional]], [[Montevideo City Torque|Montevideo City]], [[Club Atlético Peñarol|Peñarol]] y [[Club Atlético Rentistas|Rentistas]] (en ese orden) rechazaran esa posibilidad.<ref>{{Cita web|url=https://www.auf.org.uy/liverpool-sera-uruguay-4-en-la-conmebol-libertadores-2021/|título=Liverpool será Uruguay 4 en la Conmebol Libertadores 2021 - AUF|fechaacceso=2021-02-08|sitioweb=www.auf.org.uy}}</ref>
+* '''Uruguay 3 (Copa Libertadores):''' Se define según la Tabla Anual a la fecha del lunes 22 de febrero de 2021 (después de la 9.ª fecha del Clausura). '''[[Montevideo Wanderers Fútbol Club|Wanderers]]''' (ubicado en quinta posición en ese momento) fue el equipo que aceptó el cupo luego que [[Club Nacional de Football|Nacional]], [[Montevideo City Torque|Montevideo City]] y [[Club Atlético Peñarol|Peñarol]] (en ese orden) rechazaran el ofrecimiento. Además Liverpool, ubicado en cuarta posición detrás de los ya mencionados, ya no estaba habilitado para usufructuarlo por ser ''Uruguay 4''.<ref>{{Cita web|url=https://www.auf.org.uy/wanderers-sera-uruguay-3-en-la-conmebol-libertadores-2021/|título=Wanderers será Uruguay 3 en la Conmebol Libertadores 2021 - AUF|fechaacceso=2021-02-22|sitioweb=www.auf.org.uy}}</ref>
+*'''4 equipos clasificados a [[Copa Sudamericana 2021|Copa Sudamericana]]:''' Descartando a Nacional y Rentistas como finalistas (y que ocupan el lugar 1 y 2 para la Libertadores), y Liverpool y Wanderers que ya habían tomado un lugar en la Libertadores, los clasificados a la Sudamericana fueron los 4 mejores de la Tabla Anual habilitados a participar: '''[[Club Atlético Peñarol|Peñarol]]''' (3.º puesto), '''[[Montevideo City Torque|Montevideo City]]''' (4.º), '''[[Cerro Largo Fútbol Club|Cerro Largo]]''' (6.º) y '''[[Centro Atlético Fénix|Fénix]]''' (7.º).
+* '''Uruguay 1 y 2 (Copa Libertadores):''' '''[[Club Nacional de Football|Nacional]]''' y '''[[Club Atlético Rentistas|Rentistas]]''' clasificaron como los 2 finalistas del Uruguayo.
+
+== Equipos participantes ==
+{{VT|Anexo:Equipos participantes de la Primera División de Uruguay}}
+
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos de la [[Campeonato Uruguayo de Primera División 2019|Primera División de Uruguay 2019]] y tres ascendidos desde la [[Campeonato Uruguayo de Segunda División 2019|Segunda División de Uruguay 2019]].
+
+{|width=100%
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Ascendidos a Primera División 2020'''
+|- align=center
+! '''Club'''
+! '''Ascendido como'''
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Montevideo City Torque}}
+| align=center | Campeón [[Campeonato Uruguayo de Segunda División 2019|Segunda División 2019]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Deportivo Maldonado}}
+| align=center | Subcampeón [[Campeonato Uruguayo de Segunda División 2019|Segunda División 2019]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Rentistas}} 
+| align=center | Ganador ''Play-Off'' [[Campeonato Uruguayo de Segunda División 2019|Segunda División 2019]]
+|}
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Descendidos a [[Campeonato Uruguayo de Segunda División 2020|Segunda División 2020]]'''
+|- align=center
+! '''Club'''
+! '''Descendido como'''
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Racing}}
+| align=center | 14.º [[Campeonato Uruguayo de Primera División 2019#Tabla del descenso|Tabla del descenso 2019]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Rampla Juniors}}
+| align=center | 15.º [[Campeonato Uruguayo de Primera División 2019#Tabla del descenso|Tabla del descenso 2019]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Juventud}}
+| align=center | 16.º [[Campeonato Uruguayo de Primera División 2019#Tabla del descenso|Tabla del descenso 2019]]
+|}
+|}
+
+=== Información de equipos ===
+Datos hasta antes del inicio del torneo. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]], [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Las fechas, de fundación de los equipos son las declaradas por los propios clubes implicados.
+
+{| class="wikitable" style="font-size:82%" width="100%" border="1"
+!'''Equipo'''
+!'''Ciudad'''
+!'''Estadio'''
+!'''Capacidad'''
+!'''Fundación'''
+!'''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temporadas]]'''
+!'''Temp. Consecutivas'''
+!'''Títulos'''
+!'''Subtítulos'''
+!'''[[Campeonato Uruguayo de Primera División 2019|2019]]'''
+|-
+|'''{{AUF|Boston River}}'''
+|[[Archivo:Coat of arms of Florida Department.png|15x15px]] [[Florida (Uruguay)|Florida]]
+|[[Estadio Centenario|Centenario]]<ref group="n">De propiedad de la Intendencia de Montevideo. En el inicio del campeonato, había fijado al [[Estadio Campeones Olímpicos]] de la Intendencia de Florida como estadio local.</ref>
+| align="center" |60 235<ref>{{cita web|url=http://www.estadiocentenario.com.uy/site/facilities|fechaacceso=19 de febrero de 2016|título=Instalaciones|editor=C.A.F.O.|fechaarchivo=28 de noviembre de 2021|urlarchivo=https://web.archive.org/web/20211128150024/http://www.estadiocentenario.com.uy/site/facilities|deadurl=yes}}</ref>
+|20 de febrero de 1939
+| align="center" |5
+| align="center" |5
+| align="center" |—
+| align="center" |—
+| align="center" |9.º
+|-
+|'''{{AUF|Cerro}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+| align="center" |25 000<ref>{{Cita web|url=http://www.estadios.org/uruguay/7926/estadio-luis-troccoli/|título=Estadio Luis Tróccoli|editor=[http://www.estadios.org/ Estadios.org]|fechaacceso=22 de julio de 2013|urlarchivo=https://web.archive.org/web/20131104111749/http://www.estadios.org/uruguay/7926/estadio-luis-troccoli/|fechaarchivo=4 de noviembre de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.transfermarkt.co.uk/es/ca-cerro/stadion/verein_14806.html|título=CA Cerro|editor=[http://www.transfermarkt.co.uk/ Transfermarkt]|fechaacceso=19 de junio de 2013|urlarchivo=https://web.archive.org/web/20131104055012/http://www.transfermarkt.co.uk/es/ca-cerro/stadion/verein_14806.html|fechaarchivo=4 de noviembre de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://municipioa.montevideo.gub.uy/node/173|título=Estadio Luis Troccoli|editor=[http://municipioa.montevideo.gub.uy municipioa.montevideo.gub.uy]|fechaacceso=22 de julio de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.tvtrip.es/Estadio+15-info/Luis-Tr%C3%B3ccoli+u1KKMK|título=Luis Tróccoli (Uruguay)|editor=[http://www.tvtrip.es/ TVtrip]|fechaacceso=19 de junio de 2013|urlarchivo=https://archive.today/20130620181138/http://www.tvtrip.es/Estadio+15-info/Luis-Tr%C3%B3ccoli+u1KKMK|fechaarchivo=20 de junio de 2013}}</ref>
+|1 de diciembre de 1922
+| align="center" |74
+| align="center" |13
+| align="center" |—
+| align="center" |1
+| align="center" |15.º
+|-
+|'''{{AUF|Cerro Largo}}'''
+|[[Archivo:Coat of arms of Cerro Largo Department.png|14x14px]] [[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Ubilla]]<ref group="n">De propiedad de la Intendencia de Cerro Largo</ref>
+| align="center" |10.000<ref>{{Cita web|url=http://www.agesor.com.uy/noticia.php?id=4247|título=El esplendor del Estadio Ubilla|fechaacceso=2 de enero de 2019|apellido=|editorial=AGESOR}}</ref>
+|19 de noviembre de 2002
+| align="center" |7
+| align="center" |2
+| align="center" |—
+| align="center" |—
+| align="center" |3.º
+|-
+|'''{{AUF|Danubio}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|María Mincheff de Lazaroff]]
+| align="center" |18 000<ref>{{cita web|url=http://es.fifa.com/classicfootball/clubs/club=1882533/index.html|título=FIFA.com|fechaacceso=22 de julio de 2013|editorial=FIFA.com|cita=|fechaarchivo=1 de octubre de 2013|urlarchivo=https://web.archive.org/web/20131001192003/http://es.fifa.com/classicfootball/clubs/club=1882533/index.html|deadurl=yes}}</ref>
+|1 de marzo de 1932
+| align="center" |70
+| align="center" |50
+| align="center" |4
+| align="center" |3
+| align="center" |12.º
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16 000<ref>{{cita web|url=http://www.defensorsporting.com.uy/home/1976_2.php|título=Copia archivada|fechaacceso=6 de diciembre de 2019|urlarchivo=https://web.archive.org/web/20140116123157/http://www.defensorsporting.com.uy/home/1976_2.php|fechaarchivo=16 de enero de 2014}}</ref>
+|15 de marzo de 1913
+| align="center" |93
+| align="center" |55
+| align="center" |4
+| align="center" |8
+| align="center" |11.º
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|[[Archivo:Coat of arms of Maldonado Department.png|15x15px]] [[Maldonado]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]<ref group="n">De propiedad de la Intendencia de Maldonado</ref>
+| align="center" |25 000
+|25 de agosto de 1928
+| align="center" |7
+| align="center" |1
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Fénix}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+| align="center" |5 500
+|7 de julio de 1916
+| align="center" |38
+| align="center" |11
+| align="center" |—
+| align="center" |—
+| align="center" |8.º
+|-
+|'''{{AUF|Liverpool}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Belvedere|Belvedere]]
+| align="center" |8 384<ref>{{Cita web|url=http://www.liverpoolfc.com.uy/institucional-estadio-belvedere.php|título=Estadio Belvedere|editor=[http://www.liverpoolfc.com.uy Liverpool Fútbol Club]|fechaacceso=22 de julio de 2013}}</ref>
+|15 de febrero de 1915
+| align="center" |77
+| align="center" |4
+| align="center" |—
+| align="center" |—
+| align="center" |5.º
+|-
+|'''{{AUF|Montevideo City Torque}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Charrúa|Charrúa]]<ref group="n">De propiedad de la Intendencia de Montevideo. En el inicio del campeonato, había fijado al [[Estadio Centenario]] como estadio local.</ref>
+| align="center" |14 000<ref>{{cita web|título=Estadio Charrúa|url=http://municipioe.montevideo.gub.uy/node/205|editorial=montevideo.gub.uy|fecha=21 de junio de 2011|fechaacceso=29 de noviembre de 2018|urlarchivo=https://web.archive.org/web/20170309223938/http://municipioe.montevideo.gub.uy/node/205|fechaarchivo=9 de marzo de 2017}}</ref>
+|26 de diciembre de 2007
+| align="center" |2
+| align="center" |1
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+| align="center" |15 000<ref>{{Cita web|url=http://www.mwfc.com.uy/data/parque-viera.php|título=Estadio "Parque Alfredo Víctor Viera"|editor=[http://www.mwfc.com.uy Montevideo Wanderers Fútbol Club]|fechaacceso=22 de julio de 2013|fechaarchivo=30 de abril de 2013|urlarchivo=https://web.archive.org/web/20130430065126/http://www.mwfc.com.uy/data/parque-viera.php|deadurl=yes}}</ref>
+|15 de agosto de 1902
+| align="center" |103
+| align="center" |20
+| align="center" |3
+| align="center" |8
+| align="center" |10.º
+|-
+|'''{{AUF|Nacional}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |34 000<ref>{{cita web|url=https://www.elobservador.com.uy/nota/con-brillo-propio-2018930203625|título=El Gran Parque Central, más amplio y con brillo propio|fechaacceso=1 de octubre de 2018|autor=Referi|cita="Con una inversión de entre USS 25 y USS 30 millones, la capacidad del Parque creció a casi 34 mil personas 9 (...) Se podría llegar a 34 mil, pero no era posible porque la capacidad de la Scarone es de 4 mil y se le dieron 3 mil entradas a San Lorenzo, de las que vendieron entre 1.5000 y 1.600, por eso no se llegó a la capacidad máxima"}}</ref>
+|14 de mayo de 1899
+| align="center" |115
+| align="center" |115
+| align="center" |47
+| align="center" |44
+| align="center" |1.º
+|-
+|'''{{AUF|Peñarol}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40 000<ref>{{Cita web |url=http://www.estadiocap.com.uy/uc_estadio_2623_1.html |título=Estadiocap.com.uy |fechaacceso=6 de diciembre de 2019 |urlarchivo=https://web.archive.org/web/20160204034142/http://www.estadiocap.com.uy/uc_estadio_2623_1.html |fechaarchivo=4 de febrero de 2016 }}</ref>
+|28 de septiembre de 1891
+| align="center" |101<ref group="n" name="No Incluido la CURCC">No incluye los datos del [[Central Uruguay Railway Cricket Club|CURCC]].</ref>
+| align="center" |78<ref group="n" name="No Incluido la CURCC(2)">No incluye los datos del [[Central Uruguay Railway Cricket Club|CURCC]] ya que no son el mismo club.</ref>
+| align="center" |45<ref group="n" name="No Incluido la CURCC(2)"/>
+| align="center" |35<ref group="n" name="No Incluido la CURCC(2)"/>
+| align="center" |2.º
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|[[Archivo:Coat of arms of Colonia Department.svg|13x13px]] [[Colonia del Sacramento]]
+|[[Estadio Juan Gaspar Prandi|Juan Gaspar Prandi]]
+| align="center" |6 000<ref>{{Cita web|url=https://listas.20minutos.es/deportes/mejores-estadios-de-uruguay-411415/|título=Mejores Estadios de Uruguay|fechaacceso=2 de enero de 2019|fecha=}}</ref>
+|22 de abril de 1917
+| align="center" |10
+| align="center" |2
+| align="center" |—
+| align="center" |—
+| align="center" |6.º
+|-
+|'''{{AUF|Progreso}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Abraham Paladino|Abraham Paladino]]
+| align="center" |5 400
+|30 de abril de 1917
+| align="center" |23
+| align="center" |3
+| align="center" |1
+| align="center" |—
+| align="center" |4.º
+|-
+|'''{{AUF|Rentistas}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Complejo Rentistas|Complejo Rentistas]]
+| align="center" |10 600
+|26 de marzo de 1933
+| align="center" |27
+| align="center" |1
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|River Plate}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+| align="center" |5 165
+|11 de mayo de 1932
+| align="center" |71
+| align="center" |16
+| align="center" |—
+| align="center" |1
+| align="center" |7.º
+|}
+
+==== Entrenadores ====
+
+{| class="wikitable" style="font-size:82%" border="1"
+!'''Equipo'''
+!'''Entrenador inicial'''
+!'''Entrenadores sustitutos'''
+|-
+|'''{{AUF|Boston River}}'''
+|{{bandera|URU}} [[Sebastián Abreu]] (18 partidos / hasta 3.ª T.Intermedio)
+|{{bandera|URU}} [[Juan Ramón Tejera|Juan Tejera]] (19 partidos)
+|-
+|'''{{AUF|Cerro}}'''
+|{{bandera|URU}} [[Nathaniel Revetria]] (10 partidos / hasta 10.ª T.Apertura)
+|{{bandera|URU}} [[Juan Jacinto Rodríguez]] (12 partidos / hasta fin T.Intermedio) - {{bandera|ARG}} [[Rolando Carlen]] (15 partidos)
+|-
+|'''{{AUF|Cerro Largo}}'''
+|colspan=2|{{bandera|URU}} [[Danielo Núñez]] (37 partidos)
+|-
+|'''{{AUF|Danubio}}'''
+|{{bandera|URU}} [[Martín Adrián García|Martín García]] (7 partidos / hasta 7.ª T.Apertura)
+|{{bandera|URU}} [[Leonardo Ramos]] (30 partidos) 
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|{{bandera|URU}} [[Alejandro Orfila Colmenares|Alejandro Orfila]] (19 partidos / hasta 4.ª T.Intermedio)
+|{{bandera|URU}} [[Gregorio Pérez]]  (15 partidos / hasta 12da T.Clausura) - {{bandera|URU}} [[Eduardo Mario Acevedo|Eduardo Acevedo]] (3 partidos)
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|colspan=2|{{bandera|URU}} [[Francisco Palladino]] (37 partidos)
+|-
+|'''{{AUF|Fénix}}'''
+|colspan=2|{{bandera|URU}} [[Juan Ramón Carrasco]] (37 partidos)
+|-
+|'''{{AUF|Liverpool}}'''
+|{{bandera|URU}} [[Román Cuello]] (15 partidos - hasta fin T.Apertura)
+|{{bandera|URU}} [[Marcelo Méndez Russo|Marcelo Méndez]] (22 partidos)
+|-
+|'''{{AUF|Montevideo City Torque}}'''
+|colspan=2|{{bandera|ARG}} [[Pablo Marini]] (37 partidos)
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|{{bandera|URU}} [[Mauricio Larriera]] (15 partidos / hasta fin Apertura)
+|{{bandera|URU}} [[Daniel Carreño]] (23 partidos)
+|-
+|'''{{AUF|Nacional}}'''
+|{{bandera|URU}} [[Gustavo Munúa]] (16 partidos / hasta final Apertura)
+|{{bandera|URU}} [[Jorge Giordano]] (21 partidos / hasta 13.ª Clausura) - {{bandera|URU}} [[Martín Ligüera]] (4 partidos)
+|-
+|'''{{AUF|Peñarol}}'''
+|{{bandera|URU}} [[Diego Forlán]] (9 partidos / hasta 9.ª T.Apertura)
+|{{bandera|URU}} [[Mario Saralegui]] (13 partidos / hasta fin T.Intermedio) - {{bandera|URU}} [[Mauricio Larriera]] (15 partidos)
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|{{bandera|URU}} [[Matías Rosa]] (25 partidos / hasta 3.ª T.Clausura)
+|{{bandera|URU}} [[Eduardo Espinel]] (12 partidos)
+|-
+|'''{{AUF|Progreso}}'''
+|{{bandera|URU}} [[Leonel Rocco]] (17 partidos / hasta 2.ª T.Intermedio)
+|{{bandera|URU}} [[Gastón Añón]] (10 partidos / hasta 5.ª T.Clausura) - {{bandera|URU}} ''[[Marcelo Russomando]] (interino, 3 partidos)'' - {{bandera|URU}} [[Maximiliano Viera]] (7 partidos)
+|-
+|'''{{AUF|Rentistas}}'''
+|colspan=2|{{bandera|URU}} [[Alejandro Cappuccio]] (41 partidos)
+|-
+|'''{{AUF|River Plate}}'''
+|colspan=2|{{bandera|URU}} [[Jorge Fossati]] (37 partidos)
+|}
+
+== Clasificación ==
+=== Torneo Apertura 'Sr. Mateo Giri' ===
+{{Extracto|Torneo Apertura 2020 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Desempate ====
+Se jugó un partido de desempate para decidir el ganador del Torneo Apertura, dado que los dos primeros equipos ubicados en la tabla del torneo igualaron en cantidad de puntos obtenidos; finalmente, la victoria fue para Rentistas, dirigido por [[Alejandro Cappuccio]].<ref>{{cita web |url=https://www.lanacion.com.ar/deportes/futbol/rentistas-campeon-uruguay-nid2480490 |título=Rentistas, un cuento uruguayo: cómo salir campeón contra los gigantes con un técnico que por las tardes es escribano |sitioweb=[[La Nación (Buenos Aires)|La Nación]] |fecha=16 de octubre de 2020 |apellido=Cantore |nombre=Alberto }}</ref>
+
+{{Partidos
+| local = [[Club Nacional de Football|Nacional]]
+| resultado = 0:1 {{sin negrita|(0:0, 0:0)}}
+| visita = '''[[Club Atlético Rentistas|Rentistas]] ({{abreviación|C|Campeón del Torneo Apertura}})'''
+| fecha = {{Fecha|14|10|2020}}
+| hora = 20:00 (UTC-3)
+| estadio = [[Estadio Centenario]]
+| ciudad = [[Montevideo]]
+| prórroga = sí
+| asistencia = 0
+| refe = Daniel Rodríguez
+| golesvisita = [[Gonzalo Vega Martínez|Vega]] {{gol|90+2}}
+| suceso = Definición del Torneo Apertura<br>Primer título de Primera División de Rentistas. 
+| reporte = https://www.auf.org.uy/nacional-rentistas-final-torneo-apertura-2020/ 
+| estado = plegada
+}}
+
+<br />
+{| width="100%" cellspacing="0"
+| align="center" |'''Campeón del Torneo Apertura 2020'''<br />[[Archivo:Escudo_Club_Atlético_Rentistas.gif|50px]]<br /> '''[[Club Atlético Rentistas|Rentistas]]'''<br />{{ord|1.|er}} título.
+|}
+
+=== Torneo Intermedio ===
+==== Grupo A ====
+{{Extracto|Torneo Intermedio 2020|fragmento=posicionesA}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Grupo B ====
+{{Extracto|Torneo Intermedio 2020|fragmento=posicionesB}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Final ====
+{{Partido
+|competición = Final 
+|fecha = {{fecha|14|1|2021}}
+|hora = 20:00 (UTC-3)
+|local = [[Club Nacional de Football|Nacional]] 
+|resultado = 0:0
+|prórroga = sí
+|resultado penalti = 4:1
+|goleslocal =
+|golesvisita =
+|penaltis1 = [[Gonzalo Bergessio|Bergessio]] {{pengol}}<br>[[Guzmán Corujo|Corujo]] {{pengol}}<br>[[Brian Ocampo|Ocampo]] {{pengol}}<br>[[Emiliano Martínez Toranza|Martínez]] {{pengol}}
+|penaltis2 = {{penmiss}} [[Ignacio María González (futbolista)|González]]<br>{{pengol}} [[Darwin Torres|Torres]]<br>{{penmiss}} [[Gastón Bueno|Bueno]]
+|reporte = https://es.soccerway.com/matches/2020/12/21/uruguay/primera-division/club-nacional-de-football/montevideo-wanderers-futbol-club/3432244/
+|visita = [[Montevideo Wanderers Fútbol Club|Wanderers]]
+|estadio = [[Estadio Centenario]]
+|ciudad = [[Montevideo]]
+|asistencia = 0
+|refe = [[Yimmy Álvarez]]
+|estado = plegada
+}}
+<br />
+{| width="100%" cellspacing="0"
+| align="center" |'''Campeón del Torneo Intermedio 2020'''<br />[[Archivo:Club_Nacional_de_Football_logo_(2012–2018).svg|50px]]<br /> '''[[Club Nacional de Football|Nacional]]'''<br />{{ord|3.|er}} título.
+|}
+
+=== Torneo Clausura 'Sr. Julio César Road' ===
+{{Extracto|Torneo Clausura 2020 (Uruguay)|fragmento=posiciones}}
+
+<br />
+{| width="100%" cellspacing="0"
+| align="center" |'''Campeón del Torneo Clausura 2020'''<br />[[Archivo:Escudo-Liverpool.png|50px]]<br /> '''[[Liverpool Fútbol Club|Liverpool]]'''<br />{{ord|1.|er}} título.
+|}
+
+== Tabla anual ==
+Como el campeonato se retrasó en el calendario producto de la pandemia, y la [[Conmebol]] no postergó o atrasó los encuentros involucrados con equipos uruguayos, el consejo de liga de la AUF determinó que se le consultara a los clubes quienes querían ser ''"Uruguay 4"'' (primer equipo que debía participar a nivel internacional) y posteriormente ''"Uruguay 3"'', en ambos casos para disputar la [[Copa Libertadores]]. Los dos cupos restantes de la Copa Libertadores, y los cuatro equipos clasificados a la [[Copa Sudamericana]], se tomarán según las posiciones finales de la clasificación.<ref>{{cita web|autor1=Ovación|título=Así será el proceso en la AUF para elegir a Uruguay 4 en la Copa Libertadores|url=https://www.ovaciondigital.com.uy/futbol/asi-sera-proceso-auf-elegir-uruguay-copa-libertadores.html|obra=ovaciondigital.com.uy|fecha=5 de febrero de 2021|fechaacceso=6 de febrero de 2021}}</ref>
+
+Ante la primera consulta, los cuatro primeros equipos en zona de clasificación a Copa Libertadores (Nacional, Montevideo City Torque, Peñarol y Rentistas) desestimaron ser ''"Uruguay 4"'', por lo que el lugar fue tomado por el quinto equipo de la clasificación: Liverpool.<ref>[https://www.ovaciondigital.com.uy/futbol/liverpool-ira-copa-libertadores-uruguay-jugara-universidad-catolica-ecuador.html Liverpool irá a la Copa Libertadores como Uruguay 4 y jugará ante Universidad Católica]</ref> Mientras tanto, los siguientes partidos disputados continuarán contabilizando para la Tabla Anual, para definir los lugares restantes a las copas internacionales. En la segunda y última consulta, los tres primeros equipos en zona de clasificación (Nacional, Montevideo City Torque y Peñarol) no aceptaron ser ''"Uruguay 3"'', por lo que dicho lugar fue tomado por el Montevideo Wanderers.<ref>[https://www.ovaciondigital.com.uy/futbol/montevideo-city-torque-sera-uruguay-ese-lugar-wanderers.html Wanderers aceptó el cupo de Uruguay 3 y jugará la Copa Libertadores 2021]</ref>
+
+En caso de que Rentistas no clasifique a la Copa Libertadores, accederá a uno de los cupos de la Copa Sudamericana, por haber ganado uno de los torneos cortos del año (el Torneo Apertura).
+
+<section begin="posiciones" />
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=3
+|- align=center bgcolor=#205098
+! width="20" |
+! width=30|<span style="color:#ffffff">{{abreviatura|Pos.|Posición}}</span>
+! width=150|<span style="color:#ffffff">Equipos</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PG|Partidos Ganados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PE|Partidos Empatados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PP|Partidos Perdidos}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|GF|Goles a Favor}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|GC|Goles en Contra}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|DG|Diferencia de Goles}}</span>
+! width=40|<span style="color:#ffffff">Puntos</span>
+|- style="background:#FECC00;" align="center"
+|
+|'''1.º'''
+| align="left" |[[Club Nacional de Football|Nacional]]
+|37
+|19
+|12
+|6
+|57
+|38
+| +19
+|'''69'''
+|- style="background:#FFEA99;" align="center"
+|
+|'''2.º'''
+| align="left" |[[Liverpool Fútbol Club|Liverpool]]
+|37
+|18
+|11
+|8
+|70
+|50
+| +20
+|'''65'''
+|- style="background:#D0E7FF;" align="center"
+|
+|'''3.º'''
+| align="left" |[[Club Atlético Peñarol|Peñarol]]
+|37
+|18
+|11
+|8
+|54
+|36
+| +18
+|'''65'''
+|- style="background:#D0E7FF;" align="center"
+|
+|'''4.º'''
+| align="left" |[[Montevideo City Torque]]
+|37
+|17
+|10
+|10
+|64
+|40
+| +24
+|'''61'''
+|- style="background:#ffe377;" align="center"
+|
+|'''5.º'''
+| align="left" |[[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|37
+|13
+|13
+|11
+|53
+|57
+| −4
+|'''52'''
+|- style="background:#D0E7FF;" align="center
+|
+|'''6.º'''
+| align="left" |[[Cerro Largo Fútbol Club|Cerro Largo]]
+|37
+|12
+|14
+|11
+|42
+|39
+| +3
+|'''50'''
+|- style="background:#D0E7FF;" align="center"
+|
+|'''7.º'''
+| align="left" |[[Centro Atlético Fénix|Fénix]]
+|37
+|11
+|16
+|10
+|51
+|47
+| +4
+|'''49'''
+|- style="background:#f5f5f5;" align="center"
+|
+|'''8.º'''
+| align="left" |[[Club Atlético River Plate (Uruguay)|River Plate]]
+|37
+|13
+|10
+|14
+|50
+|49
+| +1
+|'''49'''
+|- style="background:#ffd83f;" align="center"
+|
+|'''9.º'''
+| align="left" |[[Club Atlético Rentistas|Rentistas]]
+|37
+|11
+|14
+|12
+|45
+|48
+| −3
+|'''47'''
+|- style="background:#f5f5f5;" align="center
+|
+|'''10.º'''
+| align="left" |[[Club Plaza Colonia de Deportes|Plaza Colonia]]
+|37
+|11
+|13
+|13
+|50
+|45
+| +5
+|'''46'''
+|- style="background:#f5f5f5;" align="center
+|
+|'''11.º'''
+| align="left" |[[Club Deportivo Maldonado|Deportivo Maldonado]]
+|37
+|11
+|13
+|13
+|47
+|62
+|−15
+|'''46'''
+|- style="background:#f5f5f5;" align="center
+|
+|'''12.º'''
+| align="left" |[[Defensor Sporting Club|Defensor Sporting]]
+|37
+|8
+|17
+|12
+|36
+|51
+|−15
+|'''41'''
+|- style="background:#f5f5f5;" align="center"
+|
+|'''13.º'''
+| align="left" |[[Club Atlético Boston River|Boston River]]
+|37
+|10
+|10
+|17
+|43
+|57
+| −14
+|'''40'''
+|- style="background:#f5f5f5;" align="center""
+|
+|'''14.º'''
+| align="left" |[[Club Atlético Progreso|Progreso]]
+|37
+|9
+|11
+|17
+|42
+|49
+| −7
+|'''38'''
+|- style="background:#f5f5f5;" align="center"
+|
+|'''15.º'''
+| align="left" |[[Danubio Fútbol Club|Danubio]]
+|37
+|9
+|11
+|17
+|34
+|49
+| −15
+|'''38'''
+|- style="background:#f5f5f5;" align="center"
+|
+|'''16.º'''
+| align="left" |[[Club Atlético Cerro|Cerro]]
+|37
+|7
+|12
+|18
+|34
+|55
+| −21
+|'''33'''
+|- align="center" bgcolor="#205098"
+| colspan="11" style="color:White;" |Actualizado al último partido disputado el 29 de marzo de 2021.
+|}
+
+{| bgcolor="#F7F8FF" align="center" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #FECC00;" width="20" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Final''' del Campeonato Uruguayo 2020 y a la '''Fase de grupos''' de la [[Copa Libertadores 2021]].
+|-
+| style="background: #ffd83f;" width="20" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Final''' del Campeonato Uruguayo 2020 y a la '''Fase de grupos''' de la [[Copa Libertadores 2021]].
+|-
+| style="background: #ffe377;" width="20" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Fase 2''' de la [[Copa Libertadores 2021]].
+|-
+| style="background: #ffea99;" width="20" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Fase 1''' de la [[Copa Libertadores 2021]].
+|-
+| style="background: #D0E7FF;" width="20" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Primera fase''' de la [[Copa Sudamericana 2021]].
+|}
+
+== Definición del campeonato ==
+{| class="wikitable" style="font-size:95%"
+!Equipo!!Método de clasificación
+|- 
+| [[Club Atlético Rentistas|Rentistas]]
+| Ganador del [[Torneo Apertura 2020 (Uruguay)|Torneo Apertura]]
+|-
+| [[Liverpool Fútbol Club|Liverpool]]
+| Ganador del [[Torneo Clausura 2020 (Uruguay)|Torneo Clausura]]
+|-
+| [[Club Nacional de Football|Nacional]]
+| Ganador de la Tabla anual
+|}
+<br>
+{| style="font-size: 90%; margin:1em 2em 1em 1em;" cellspacing="0" cellpadding="0" border="0"
+|&nbsp;
+| colspan="2" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Semifinal
+| colspan="2" |
+| colspan="3" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Final
+|-
+|&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''[[Club Atlético Rentistas|Rentistas]]''' <small>([[Tiros desde el punto penal|p.]])</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | '''1&nbsp;<small>(3)</small>'''
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" | 
+|
+|
+|
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;[[Liverpool Fútbol Club|Liverpool]]
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | 1 <small>(2)</small>
+| rowspan="2" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+|
+|
+|
+|
+|-
+| height=7|
+| colspan="4"|
+| colspan="2"|
+|
+|-
+| height="6" |
+| colspan="3" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" align="center" |
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;[[Club Atlético Rentistas|Rentistas]]
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | 0
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | 0
+
+|-
+| height="3" |
+| colspan="3" |
+| |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''[[Club Nacional de Football|Nacional]]'''
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | '''3'''
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | '''1'''
+
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+
+=== Semifinal ===
+{{Partidos
+| competición = Semifinal 
+| local = [[Liverpool Fútbol Club|Liverpool]]
+| resultado = 1:1 {{sin negrita|(1:1, 0:0)}}
+| visita = '''[[Club Atlético Rentistas|Rentistas]]'''
+| fecha = {{Fecha|31|3|2021}}
+| hora = 20:00 (UTC-3) 
+| estadio = [[Estadio Centenario]]
+| ciudad = [[Montevideo]]
+| asistencia = Sin
+| refe = Andrés Matonte
+| goleslocal = [[Ramiro Cristóbal|Cristóbal]] {{gol|79|a.g.}}
+| golesvisita = [[Franco Pérez Portillo|Pérez]] {{gol|85}}
+| reporte = https://www.ovaciondigital.com.uy/futbol/rentistas-liverpool-semifinal-campeonato-uruguayo.html
+| prórroga = sí
+| penaltis1 = [[Franco Gastón Romero|Romero]] {{pengol}}<br>[[Juan Ignacio Ramírez|Ramírez]] {{pengol}}<br> [[Agustín Ocampo|Ocampo]] {{penfallo|fallado}}<br>[[Camilo Cándido|Cándido]] {{penfallo|fallado}}<br>[[Christian Almeida|Almeida]] {{penfallo}}
+| penaltis2 = {{pengol}} [[Nicolás Colazo|Colazo]]<br>{{penfallo|fallado}} [[Carlos Villalba|Villalba]]<br>{{pengol}} [[Salomón Rodríguez|Rodríguez]]<br>{{penfallo|fallado}} [[Agustín Acosta Bentancourt|Acosta]]<br>{{pengol}} [[Gonzalo Vega Martínez|Vega]]
+| resultado penalti = 2:3
+| estado = plegable
+}}
+
+=== Final ===
+{{Partidos
+| competición = Ida
+| local = '''[[Club Nacional de Football|Nacional]]'''
+| resultado = 3:0''' (2:0)
+| visita = [[Club Atlético Rentistas|Rentistas]]
+| fecha = 4 de abril de 2021
+| hora = 20:00 (UTC-3)
+| estadio = [[Estadio Gran Parque Central]]
+| ciudad = [[Montevideo]]
+| asistencia = Sin
+| refe = [[Esteban Ostojich]]
+| var = [[Leodán González]]
+| goleslocal = [[Gonzalo Bergessio|Bergessio]] {{gol|7||29}}<br />[[Mathías Laborda|Laborda]] {{gol|66}}
+| reporte = https://www.ovaciondigital.com.uy/futbol/nacional-rentistas-primer-duelo-consagracion-uruguayo.html
+}}
+{{Partidos
+| competición = Vuelta
+| local = [[Club Atlético Rentistas|Rentistas]]
+| resultado = 0:1''' (0:1)
+| visita = '''[[Club Nacional de Football|Nacional]]'''
+| fecha = 7 de abril de 2021
+| hora = 15:00 (UTC-3)
+| estadio = [[Estadio Complejo Rentistas]]
+| ciudad = [[Montevideo]]
+| asistencia = Sin
+| refe = [[Christian Ferreyra]]
+| var = [[Andrés Cunha]]
+| golesvisita = [[Gonzalo Bergessio|Bergessio]] {{gol|41}}
+| reporte = https://www.ovaciondigital.com.uy/futbol/rentistas-nacional-tricolor-bicampeonato-tiro.html
+}}
+
+==== Ida ====
+{| width=100%
+|width=17%|{{Camisetas|pattern_la=_nacional20h|pattern_la1=_nacional20h|pattern_b=_nacional20h|pattern_ra=_nacional20h|pattern_sh=_nacional20h|pattern_so=_nacional20h|leftarm=FFFFFF|body=FFFFFF|rightarm=FFFFFF|shorts=203A97|socks=203A97|título=Nacional}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50% colspan=1|[[Archivo:Club_Nacional_de_Football_logo_(2012–2018).svg|50px]]<br /><big>{{tc|Club Nacional de Football|Nacional}}<br />3
+!width=50% colspan=2|[[Archivo:Escudo_Club_Atlético_Rentistas.gif|50px]]<br /><big>{{tc|Club Atlético Rentistas|Rentistas}}<br />0
+|- bgcolor=#006699 style="color:white;"
+|colspan=3|4 de abril de 2021, 20:00 (UTC-3)<br />{{tc|Estadio Gran Parque Central}}, {{tc|Montevideo}} — Sin espectadores
+|-style="border-bottom:1px solid #aaa;"
+|width=50% colspan=1|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;1||width=10%|{{por}}||width=65%|{{Bandera|URU}} [[Sergio Rochet]] ||width=15%|
+|-
+|&nbsp;&nbsp;2||{{def}}||{{Bandera|URU}} [[Mathías Laborda]]||
+|-
+|21||{{def}}||{{Bandera|URU}} [[Guzmán Corujo]] ||
+|-
+|18||{{def}}||{{Bandera|URU}} Nicolás Marichal ||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;4||{{def}}||{{Bandera|URU}} [[Agustín Oliveros]] ||
+|-
+|&nbsp;&nbsp;8||{{mdc}}||{{Bandera|URU}} [[Gabriel Neves]] ||
+|- 
+|14||{{mdc}}||{{Bandera|URU}} Joaquín Trasante ||
+|- 
+|20||{{mdc}}||{{Bandera|URU}} [[Felipe Carballo (futbolista)|Felipe Carballo]] || {{suboff|86}}
+|- style="border-bottom:1px solid #006699;"
+|19||{{mdc}}||{{Bandera|URU}} [[Alfonso Trezza]] || {{suboff|83}}
+|- 
+|&nbsp;&nbsp;7||{{del}}||{{Bandera|URU}} [[Brian Ocampo]] || {{suboff|77}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;9||{{del}}||{{Bandera|ARG}} [[Gonzalo Bergessio]] {{cap}}|| {{suboff|86}}
+|-
+!colspan=2|Entrenador
+|{{Bandera|URU}} [[Martín Ligüera]]
+|}
+|width=50% colspan=2|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-style="border-bottom:1px solid #006699;"
+|width=10%|12||width=10%|{{por}}||width=65%|{{Bandera|URU}} [[Yonatan Irrazabal]] ||width=15%| 
+|-
+|&nbsp;&nbsp;3||{{def}}||{{Bandera|URU}} [[Mathías Abero]] || {{suboff|73}}
+|-
+|22||{{def}}||{{Bandera|URU}} [[Maximiliano Amondarain]] ||
+|-
+|17||{{def}}||{{Bandera|URU}} [[Damián Malrechauffe]] ||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;8||{{def}}||{{Bandera|URU}} [[Andrés Rodales]] {{cap}}||
+|-
+|11||{{mdc}}||{{Bandera|ARG}} [[Nicolás Colazo]] ||
+|- 
+|&nbsp;&nbsp;5||{{mdc}}||{{Bandera|ARG}} Carlos Villalba ||
+|- 
+|25||{{mdc}}||{{Bandera|URU}} Ramiro Cristóbal ||
+|- style="border-bottom:1px solid #006699;"
+|14||{{mdc}}||{{Bandera|URU}} Agustín Acosta ||
+|- 
+|&nbsp;&nbsp;9||{{del}}||{{Bandera|URU}} Salomón Rodríguez ||
+|- style="border-bottom:1px solid #006699;"
+|10||{{del}}||{{Bandera|URU}} Nahuel Acosta || {{suboff|46}}
+|-
+!colspan=2|Entrenador
+|{{Bandera|URU}} [[Alejandro Cappuccio]]
+|}
+|-
+!colspan=3|Sustituciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|10||width=%|{{del}}||width=65%|{{Bandera|URU}} [[Pablo Javier García|Pablo García]] ||width=15%|{{subon|77}}
+|-
+|width=10%|26||width=%|{{def}}||width=65%|{{Bandera|URU}} Armando Méndez ||width=15%|{{subon|83}}
+|-
+|width=10%|29||width=%|{{del}}||width=65%|{{Bandera|URU}} [[Thiago Vecino]] ||width=15%|{{subon|86}}
+|-
+|width=10%|32||width=%|{{mdc}}||width=65%|{{Bandera|URU}} [[Emiliano Martínez Toranza|Emiliano Martínez]] ||width=15%|{{subon|86}}
+|}
+|width=50% colspan=2|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;7||width=%|{{mdc}}||width=65%|{{Bandera|URU}} [[Gonzalo Vega Martínez|Gonzalo Vega]]|| width="15%" |{{subon|46}}
+|-
+|width=10%|21||width=%|{{del}}||width=65%|{{Bandera|URU}} Franco Pérez ||width=15%|{{subon|73}}
+|}
+|-
+!colspan=3|Goles
+|-style="border-bottom:1px solid #aaa;" valign=top j
+|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|7'||Gonzalo Bergessio||width=10%|1–0
+|-
+|width=10% align=center|{{gol}}||width=10%|29'||Gonzalo Bergessio||width=10%|2–0
+|-
+|width=10% align=center|{{gol}}||width=10%|66'||Mathías Laborda||width=10%|3–0
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|-
+!colspan=3|Amonestaciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}} ||width=10%|40'||Gonzalo Bergessio
+|-
+|width=10% align=center|{{ama}} ||width=10%|52'||Gabriel Neves
+|-
+|width=10% align=center|{{ama}} ||width=10%|80'||Alfonso Trezza
+|-
+|width=10% align=center|{{ama}} ||width=10%|86'||Joaquín Trasante
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}} ||width=10%|29'||Nahuel Acosta
+|-
+|width=10% align=center|{{ama}} ||width=10%|39'||Nicolás Colazo
+|-
+|width=10% align=center|{{ama}} ||width=10%|71'||Mathías Abero
+|-
+|width=10% align=center|{{ama}} ||width=10%|78'||Franco Pérez
+|-
+|width=10% align=center|{{ama}} ||width=10%|86'||Maximiliano Amondarain
+|-
+|width=10% align=center|{{ama}} ||width=10%|86'||Gonzalo Vega
+|}
+|-
+|colspan=3 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left| {{Bandera|URU}} [[Esteban Ostojich]]
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left| {{Bandera|URU}} [[Richard Trinidad]]
+|-
+|align=left| {{Bandera|URU}} [[Santiago Fernández Gandini|Santiago Fernández]]
+|-
+!Cuarto árbitro
+|align=left| {{Bandera|URU}} [[Gustavo Tejera]]
+|-
+|-valign=top
+!rowspan=2|Adicionales VAR
+|align=left|{{Bandera|URU}} [[Leodán González]]
+|-
+|align=left|{{Bandera|URU}} [[Andrés Cunha]]
+|}
+[https://www.ovaciondigital.com.uy/futbol/nacional-rentistas-primer-duelo-consagracion-uruguayo.html Reporte]
+|}
+|width=100%|{{Camisetas|pattern_la=_rentistas20h|pattern_b=_rentistas20h|pattern_ra=_rentistas20h|pattern_sh=_rentistas20h|pattern_so=_socks|leftarm=FF0000|body=FFFFFF|rightarm=FF0000|shorts=FF0000|socks=FFFFFF|título=Rentistas}}
+|}
+
+==== Vuelta ====
+{| width=100%
+|width=17%|{{Camisetas|pattern_la=_rentistas20h|pattern_b=_rentistas20h|pattern_ra=_rentistas20h|pattern_sh=_rentistas20h|pattern_so=_socks|leftarm=FF0000|body=FFFFFF|rightarm=FF0000|shorts=FF0000|socks=FFFFFF|título=Rentistas}}
+|width=66% rowspan=2|
+{| align=center cellpadding="3" cellspacing="0" style="background: #D0E7FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 95%;" width=100%
+|- bgcolor=#006699 style="color:white;"
+!width=50% colspan=1|[[Archivo:Escudo_Club_Atlético_Rentistas.gif|50px]]<br /><big>{{tc|Club Atlético Rentistas|Rentistas}}<br />0
+!width=50% colspan=2|[[Archivo:Club_Nacional_de_Football_logo_(2012–2018).svg|50px]]<br /><big>{{tc|Club Nacional de Football|Nacional}}<br />1
+|- bgcolor=#006699 style="color:white;"
+|colspan=3|7 de abril de 2021, 15:00 (UTC-3)<br />{{tc|Estadio Complejo Rentistas}}, {{tc|Montevideo}} — Sin espectadores
+|-style="border-bottom:1px solid #aaa;"
+|width=50% colspan=1|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|- style="border-bottom:1px solid #006699;"
+|width=10%|12||width=10%|{{por}}||width=65%|{{Bandera|URU}} [[Yonatan Irrazabal]] ||width=15%| 
+|-
+|&nbsp;&nbsp;3||{{def}}||{{Bandera|URU}} [[Mathías Abero]] || 
+|-
+|&nbsp;&nbsp;4||{{def}}||{{Bandera|URU}} [[Guillermo Fratta]] ||
+|-
+|17||{{def}}||{{Bandera|URU}} [[Damián Malrechauffe]] ||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;8||{{def}}||{{Bandera|URU}} [[Andrés Rodales]] {{cap}}||
+|-
+|11||{{mdc}}||{{Bandera|ARG}} [[Nicolás Colazo]] ||
+|- 
+|&nbsp;&nbsp;5||{{mdc}}||{{Bandera|ARG}} Carlos Villalba ||
+|- 
+|25||{{mdc}}||{{Bandera|URU}} Ramiro Cristóbal ||
+|- style="border-bottom:1px solid #006699;"
+|21||{{mdc}}||{{Bandera|URU}} Franco Pérez ||{{suboff|73}}
+|- 
+|&nbsp;&nbsp;9||{{del}}||{{Bandera|URU}} Salomón Rodríguez ||
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;7||{{del}}||{{Bandera|URU}} [[Gonzalo Vega Martínez|Gonzalo Vega]]||
+|-
+!colspan=2|Entrenador
+|{{Bandera|URU}} [[Alejandro Cappuccio]]
+|}
+|width=50% colspan=2|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-style="border-bottom:1px solid #006699;"
+|width=10%|&nbsp;&nbsp;1||width=10%|{{por}}||width=65%|{{Bandera|URU}} [[Sergio Rochet]] ||width=15%|
+|-
+|&nbsp;&nbsp;2||{{def}}||{{Bandera|URU}} Mathías Laborda ||
+|-
+|21||{{def}}||{{Bandera|URU}} [[Guzmán Corujo]] ||
+|-
+|18||{{def}}||{{Bandera|URU}} Nicolás Marichal ||{{suboff|87}}
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;4||{{def}}||{{Bandera|URU}} [[Agustín Oliveros]] ||{{suboff|31}}
+|-
+|32||{{mdc}}||{{Bandera|URU}} [[Emiliano Martínez Toranza|Emiliano Martínez]] ||
+|- 
+|14||{{mdc}}||{{Bandera|URU}} Joaquín Trasante ||{{suboff|79}}
+|- 
+|20||{{mdc}}||{{Bandera|URU}} [[Felipe Carballo (futbolista)|Felipe Carballo]] || 
+|- style="border-bottom:1px solid #006699;"
+|19||{{mdc}}||{{Bandera|URU}} [[Alfonso Trezza]] || {{suboff|87}}
+|- 
+|&nbsp;&nbsp;7||{{del}}||{{Bandera|URU}} [[Brian Ocampo]] || 
+|- style="border-bottom:1px solid #006699;"
+|&nbsp;&nbsp;9||{{del}}||{{Bandera|ARG}} [[Gonzalo Bergessio]] {{cap}}||{{suboff|87}}
+|-
+!colspan=2|Entrenador
+|{{Bandera|URU}} [[Martín Ligüera]]
+|}
+|-
+!colspan=3|Sustituciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|10||width=%|{{del}}||width=65%|{{Bandera|URU}} Nahuel Acosta||width=15%|{{subon|73}}
+|}
+|width=50% colspan=2|
+{|cellpadding="2" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10%|&nbsp;&nbsp;6||width=%|{{def}}||width=65%|{{Bandera|URU}} Joaquín Sosa||width=15%|{{subon|31}}
+|-
+|width=10%|16||width=%|{{mdc}}||width=65%|{{Bandera|URU}} Santiago Cartagena||width=15%|{{subon|79}}
+|-
+|width=10%|17||width=%|{{def}}||width=65%|{{Bandera|URU}} Ignacio Velásquez||width=15%|{{subon|87}}
+|-
+|width=10%|10||width=%|{{del}}||width=65%|{{Bandera|URU}} [[Pablo Javier García|Pablo García]]||width=15%|{{subon|87}}
+|-
+|width=10%|29||width=%|{{del}}||width=65%|{{Bandera|URU}} [[Thiago Vecino]]||width=15%|{{subon|87}}
+|}
+|-
+!colspan=3|Goles
+|-style="border-bottom:1px solid #aaa;" valign=top j
+|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{gol}}||width=10%|41'||Gonzalo Bergessio||width=10%|0–1
+|}
+|-
+!colspan=3|Amonestaciones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}}||width=10%|17'||Gonzalo Vega
+|-
+|width=10% align=center|{{ama}}||width=10%|33'||Mathías Abero
+|-
+|width=10% align=center|{{ama}}||width=10%|35'||Alejandro Cappuccio
+|-
+|width=10% align=center|{{ama}}||width=10%|52'||Franco Pérez
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{ama}}||width=10%|42'||Gonzalo Bergessio
+|-
+|width=10% align=center|{{ama}}||width=10%|55'||Nicolás Marichal
+|-
+|width=10% align=center|{{ama}}||width=10%|66'||Alfonso Trezza
+|}
+|-
+!colspan=3|Expulsiones
+|-style="border-bottom:1px solid #aaa;" valign=top
+|width=50% colspan=1|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|width=10% align=center|{{expulsado}}||width=10%|42'||Alejandro Cappuccio
+|-
+|width=10% align=center|{{expulsado}}||width=10%|78'||Damián Malrechauffe
+|}
+|width=50% colspan=2|
+{|cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=100%
+|-
+|}
+|-
+|colspan=3 align=center|
+{| cellpadding="0" cellspacing="0" style="background: #D0E7FF; border-collapse: collapse; font-size: 90%;" width=60%
+|-
+!Árbitro
+|align=left| {{Bandera|URU}} [[Christian Ferreyra]]
+|- valign=top
+!rowspan=2|Árbitros asistentes
+|align=left| {{Bandera|URU}} [[Nicolás Tarán]]
+|-
+|align=left| {{Bandera|URU}} [[Martín Soppi]]
+|-
+!Cuarto árbitro
+|align=left| {{Bandera|URU}} [[José Burgos (árbitro)|José Burgos]]
+|-
+|-valign=top
+!rowspan=2|Adicionales VAR
+|align=left|{{Bandera|URU}} [[Andrés Cunha]]
+|-
+|align=left|{{Bandera|URU}} [[Leodán González]]
+|}
+[https://www.ovaciondigital.com.uy/futbol/rentistas-nacional-tricolor-bicampeonato-tiro.html Reporte]
+|}
+|width=100%|{{Camisetas|pattern_la=_CNacional20h|pattern_la1=_CNacional20h|pattern_b=_CNacional20h|pattern_ra=_CNacional20h|pattern_sh=_CNacional20h|pattern_so=_CNacional20h|leftarm=FFFFFF|body=FFFFFF|rightarm=FFFFFF|shorts=203A97|socks=203A97|título=Nacional}}
+|}
+<br />
+{{clear}}
+{| cellspacing=0 width=100%
+|-
+|align=center|[[Archivo:Silueta trofeo Campeonato Uruguayo.png|80px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=50px}}
+|-
+|align=center|'''Campeón Uruguayo 2020'''<br />[[Archivo:Club_Nacional_de_Football_logo_(2012–2018).svg|50px]]<br />'''[[Club Nacional de Football|Nacional]]'''<br />{{ord|48.|°}} título
+|}
+
+== Tabla del descenso ==
+Habrá tres descensos directos al torneo de [[Campeonato Uruguayo de Segunda División 2021|Segunda División de 2021]]. El criterio de descenso es el tradicional en el Campeonato Uruguayo: una tabla de promedios sumando los puntos obtenidos de las últimas dos temporadas: [[Campeonato Uruguayo de Primera División 2019|Campeonato Uruguayo 2019]] y Campeonato Uruguayo 2020, en el que los tres peores clasificados al final de la temporada, descienden.
+
+Para obtener el cociente se suma la cantidad de puntos obtenidos y se divide entre los partidos jugados.
+
+{| align="center" style="font-size: 90%; border-collapse:collapse" border="0" cellspacing="0" cellpadding="3"
+|- align="center" bgcolor="#205098"
+! width="30" |<span style="color:#ffffff">{{abreviatura|POS|Posición}}</span>
+! width="180" |<span style="color:#ffffff">EQUIPOS</span>
+! width="59" |<span style="color:#ffffff">{{abreviatura|PJ 2019|Partidos Jugados}}</span>
+! width="75" |<span style="color:#ffffff">{{abreviatura|PTS 2019|Puntos Tabla Anual 2019}}</span>
+! width="59" |<span style="color:#ffffff">{{abreviatura|PJ 2020|Partidos Jugados}}</span>
+! width="75" |<span style="color:#ffffff">{{abreviatura|PTS 2020|Puntos Tabla Anual 2020}}</span>
+! width="50" |<span style="color:#ffffff">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width="65" |<span style="color:#ffffff">{{abreviatura|PTS|Puntos Totales}}</span>
+! width="45" |<span style="color:#ffffff">{{abreviatura|DG|Diferencia de goles}}</span>
+! width="70" | <span style="color:white;">{{abreviatura|PROM|Promedio}}</span>
+|- align="center" bgcolor="#f5f5f5"
+|'''1.º'''|| align="left" | {{AUF|Nacional}} ||37||75||37||69||74||'''144'''||+58||'''{{#expr:144/74 round 3}}'''
+|- align="center" bgcolor="#f5f5f5"
+|'''2.º'''|| align="left" | {{AUF|Peñarol}} ||37||74||37||65||74||'''139'''||+47||'''{{#expr:139/74 round 3}}'''
+|- align="center" bgcolor="#f5f5f5"
+|'''3.º'''|| align="left" | {{AUF|Liverpool}} ||37||59||37||65||74||'''124'''||+34||'''{{#expr:124/74 round 3}}'''
+|- align="center" bgcolor="#f5f5f5"
+|'''4.º'''|| align="left" | {{AUF|Montevideo City Torque}} ||–||–||37||61||37||'''61'''||+24||'''{{#expr:61/37 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''5.º'''|| align="left" | {{AUF|Cerro Largo}} ||37||69||37||50||74||'''119'''||+25||'''{{#expr:119/74 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''6.º'''|| align="left" | {{AUF|Progreso}} ||37||65||37||38||74||'''103'''||+4||'''{{#expr:103/74 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''7.º'''|| align="left" | {{AUF|Plaza Colonia}} ||37||56||37||46||74||'''102'''||+8||'''{{#expr:102/74 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''8.º'''|| align="left" | {{AUF|River Plate}} ||37||51||37||49||74||'''98'''||-9||'''{{#expr:100/74 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''9.º'''|| align="left" | {{AUF|Montevideo Wanderers}} ||37||46||37||52||74||'''98'''||-10||'''{{#expr:98/74 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''10.º'''|| align="left" | {{AUF|Fénix}} ||37||48||37||49||74||'''98'''||+1||'''{{#expr:97/74 round 3}}'''
+|- align="center" bgcolor="#f5f5f5"
+|'''11.º'''|| align="left" | {{AUF|Rentistas}}||–||–||37||47||37||'''47'''||-3||'''{{#expr:47/37 round 3}}0'''
+|- bgcolor="#f5f5f5" align="center"
+|'''12.º'''|| align="left" | {{AUF|Deportivo Maldonado}} ||–||–||37||46||37||'''46'''||-15||'''{{#expr:46/37 round 3}}'''
+|- bgcolor="#f5f5f5" align="center"
+|'''13.º'''|| align="left" | {{AUF|Boston River}}||37||48||37||40||74||'''88'''||-23||'''{{#expr:88/74 round 3}}'''
+|- align="center" bgcolor="#FFCCCC"
+|'''14.º'''|| align="left" | '''{{AUF|Defensor Sporting}}''' ||37||45||37||41||74||'''86'''||-18||'''{{#expr:86/74 round 3}}'''
+|- bgcolor="#FFCCCC" align="center"
+|'''15.º'''|| align="left" | '''{{AUF|Danubio}}''' ||37||41||37||38||74||'''79'''||-26||'''{{#expr:79/74 round 3}}'''
+|- bgcolor="#FFCCCC" align="center"
+|'''16.º'''|| align="left" | '''{{AUF|Cerro}}''' ||37||33||37||33||74||'''66'''||-42||'''{{#expr:66/74 round 3}}'''
+|-align="center" bgcolor="#205098"
+| colspan="11" style="color:White;"|Última actualización: 29 de marzo de 2021
+|}
+
+{| align="center"
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #FFCCCC" width="20" |
+| bgcolor="#ffffff" align="left" |Descendido al [[Campeonato Uruguayo de Segunda División 2021]]
+|}
+|}
+
+== Premios AUF ==
+La [[Asociación Uruguaya de Fútbol|AUF]], con el apoyo de la [[Mutual Uruguaya de Futbolistas Profesionales]], premia a los mejores jugadores, técnicos y árbitros del torneo. El Equipo Técnico de análisis para designar las premiaciones estuvo integrado por [[Rodolfo Rodríguez]], [[Raúl Möller]], [[Rubén Paz]], [[Fabián Carini]], [[Pablo Forlán]], Ernesto Filippi, Pablo Fandiño, Eduardo Rivas, [[Rodrigo Romano]], Luciano Cafú Barbosa, Alejandro Martínez, Gustavo Bañales, [[Gregorio Pérez]], [[Martín Lasarte]], entre otros.
+
+=== Premios mensuales ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! width="16%" | Mes
+! width="18%" | Jugador del Mes
+! width="19%" | Joven Talento sub-21
+! width="17%" | Mejor Gol del Mes
+! width="18%" | Mejor atajada
+! width="21%" | Fechas
+! width="9%" | Referencia
+|-
+| Agosto-2020
+| {{bandera|ARG}} '''[[Gonzalo Bergessio]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Cristian Gonzalo Olivera Ibarra|Cristian Olivera]]'''<br>{{AUF|Rentistas}}
+| {{bandera|CHI}} '''[[Gonzalo Jara González|Gonzalo Jara]]'''<br>{{AUF|Progreso}}
+| {{bandera|URU}} '''[[Guillermo de Amores]]'''<br>{{AUF|Fénix}}
+| 4-9 Apertura
+|<ref>{{Cita web|url=https://www.auf.org.uy/agosto-mejor-jugador-joven-talento-mejor-gol-y-mejor-atajada/|título=Premios AUF Agosto: mejor jugador, joven talento, mejor gol y mejor atajada - AUF|fechaacceso=2020-12-09|sitioweb=www.auf.org.uy}}</ref>
+|-
+| Septiembre-2020
+| {{bandera|URU}} '''[[David Terans]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Santiago Rodríguez Molina|Santiago Rodríguez]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Douglas Matías Arezo Martínez|Matías Arezo]]'''<br>{{AUF|River Plate}}
+| {{bandera|URU}} '''[[Guillermo de Amores]]'''<br>{{AUF|Fénix}}
+| 10-13 Apertura
+|<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-auf-de-setiembre-2020/|título=Se definieron los premios AUF de setiembre 2020 - AUF|fechaacceso=2020-12-09|sitioweb=www.auf.org.uy}}</ref>
+|-
+| Octubre de 2020
+| {{bandera|URU}} '''[[Gonzalo Vega Martínez|Gonzalo Vega]]'''<br>{{AUF|Rentistas}}
+| {{bandera|URU}} '''[[Manuel Ugarte (futbolista)|Manuel Ugarte]]'''<br>{{AUF|Fénix}}
+| {{bandera|URU}} '''[[Santiago Rodríguez Molina|Santiago Rodríguez]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Guillermo de Amores]]'''<br>{{AUF|Fénix}}
+| 14-15 Apertura<br>1-2 Intermedio
+|<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-auf-de-octubre-2020/|título=Se definieron los premios AUF de octubre 2020 - AUF|fechaacceso=2020-12-09|sitioweb=www.auf.org.uy}}</ref>
+|-
+| Noviembre-2020
+| {{bandera|URU}} '''[[Sergio Rochet]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Mauro Méndez]]'''<br>{{AUF|Montevideo Wanderers}}
+| {{bandera|URU}} '''[[Joaquín Trasante]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Francisco Casanova (futbolista)|Francisco Casanova]]'''<br>{{AUF|Fénix}}
+| 3-6 Intermedio
+|<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-auf-de-noviembre-2020/|título=Se definieron los premios AUF de noviembre 2020 - AUF|fechaacceso=2020-12-09|sitioweb=www.auf.org.uy}}</ref>
+|-
+|Diciembre de 2020<br>Enero de 2021
+|{{bandera|URU}} '''[[Hernán Figueredo]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Facundo Batista]]'''<br>{{AUF|Deportivo Maldonado}}
+|{{bandera|URU}} '''[[Maureen Franco]]'''<br>{{AUF|Fénix}}
+|{{bandera|URU}} '''[[Sergio Rochet]]'''<br>{{AUF|Nacional}}
+|7-Final Intermedio<br>1-3 Clausura
+|<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-auf-del-periodo-diciembre-enero/|título=Se definieron los premios AUF del período diciembre-enero - AUF|fechaacceso=2021-02-13|sitioweb=www.auf.org.uy}}</ref>
+|-
+|Febrero-2021
+|{{bandera|URU}} '''[[Juan Ignacio Ramírez]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Emiliano Martínez Toranza|Emiliano Martínez]]'''<br>{{AUF|Nacional}}
+|{{bandera|URU}} '''[[Agustín Ocampo]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Sebastián Lentinelly]]'''<br>{{AUF|Liverpool}}
+|4-10 Clausura
+|<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-auf-de-febrero/|título=Se definieron los premios AUF de febrero - AUF|fechaacceso=2021-03-10|sitioweb=www.auf.org.uy}}</ref>
+|-
+|Marzo de 2021
+|colspan=4| No fueron entregados premios para este mes.
+|11-15 Clausura<br>Finales Uruguayo
+|
+|-
+|}
+
+=== Premios anuales ===
+{| border="1" width="60%" cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! width="16%" | Premio<ref>{{Cita web|url=https://www.auf.org.uy/se-definieron-los-premios-anuales-2020/|título=Se definieron los Premios AUF anuales 2020 - AUF|fechaacceso=2021-07-13|sitioweb=www.auf.org.uy}}</ref>
+! width="18%" | Ganador
+! width="19%" | Equipo
+|-
+| Mejor jugador de la temporada
+| {{bandera|ARG}} '''[[Gonzalo Bergessio]]'''
+| {{AUF|Nacional}}
+|-
+| Talento joven de la temporada (sub-21)
+| {{bandera|URU}} '''[[Facundo Batista]]'''
+| {{AUF|Deportivo Maldonado}}
+|-
+| Mejor gol de la temporada
+| {{bandera|URU}} '''[[Agustín Ocampo]]'''
+| {{AUF|Liverpool}}
+|-
+| Mejor atajada de la temporada
+| {{bandera|URU}} '''[[Sebastián Lentinelly]]'''
+| {{AUF|Liverpool}}
+|-
+|Mejor Director Técnico
+|{{bandera|ARG}} '''[[Pablo Marini]]'''
+|{{AUF|Montevideo City Torque}}
+|-
+|Mejor Futbolista Debutante
+|{{bandera|URU}} '''[[Facundo Torres]]'''
+|{{AUF|Peñarol}}
+|-
+|Goleador del campeonato
+|{{bandera|ARG}} '''[[Gonzalo Bergessio]]''' (25 goles)
+| {{AUF|Nacional}}
+|-
+|Valla menos vencida
+|{{bandera|URU}} '''[[Kevin Dawson]]''' (34 PJ), {{bandera|URU}} '''[[Thiago Cardozo]]''' (4 PJ) y {{bandera|URU}} '''[[Martín Correa (futbolista)|Martín Correa]]''' (1 PJ)
+|{{AUF|Peñarol}}
+|-
+|Premio Fair Play
+|colspan="2" |{{AUF|Boston River}}
+|-
+|Mejor árbitro
+|colspan="2" |'''[[Christian Ferreyra]]'''
+|-
+|}
+
+== Notas ==
+{{listaref|group="n"}}
+{{listaref|group=nota}}
+
+== Véase también ==
+*[[Campeonato Uruguayo de Segunda División 2020|Campeonato de Segunda División Profesional de 2020]] ''(segunda categoría)''
+*[[Campeonato Uruguayo de Primera División Amateur 2020|Campeonato de Primera División Amateur de 2020]] ''(tercera categoría)''
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2019|2019]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2020'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2021|2021]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Fútbol en Uruguay en 2020]]
+[[Categoría:Campeonato Uruguayo 2020|*]]
+[[Categoría:Competiciones deportivas suspendidas o aplazadas por la pandemia de COVID-19]]
+[[Categoría:Fútbol en Uruguay en 2021]]

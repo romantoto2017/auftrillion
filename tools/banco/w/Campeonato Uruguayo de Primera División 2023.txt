@@ -1,0 +1,2810 @@
+{{Referencias adicionales|t=20240312062050}}
+{{Ficha de campeonato
+|nombre=Campeonato Uruguayo 2023
+|imagen=Logo Campeonato Uruguayo Primera División Profesional.png
+|imagen_pie="100 años del [[Club Atlético Cerro]]"
+|imagen_tamaño=200x200px
+|edición=120.ª
+|fecha de inicio=4 de febrero de 2023
+|fecha de cierre=16 de diciembre de 2023
+|goles=687 {{small|({{#expr: 687/300 round 2}} por partido)}}
+|partidos=300
+|categoría=[[Primera División de Uruguay|1.ª]]
+|participantes=16 equipos
+|ubicación={{Bandera2|URU}}
+|deporte=Fútbol
+|asociación=[[AUF]]
+|primero='''{{AUF|Liverpool}}'''
+|segundo={{AUF|Peñarol}}
+|tercero={{AUF|Nacional}}
+|cuarto={{AUF|Defensor Sporting}}
+|est_nombre1=Máximo goleador
+|est1={{Bandera|URU}} [[Juan Ignacio Ramírez]]<br />{{AUF|Nacional}}<br />(19 goles)
+| est_nombre2   = Valla menos vencida
+| est2 = {{AUF|Defensor Sporting}} <br>{{bandera|URU|tamaño=15px}} [[Matías Dufour]]<br>{{bandera|URU|tamaño=15px}} Nicolás Rossi<br>(32 goles recibidos)
+| est_nombre3   = Premio Fair Play
+| est3          = {{AUF|Deportivo Maldonado}}
+| est_nombre4   = Mejor jugador 
+| est4          = [[Federico Pereira]]<br>{{AUF|Liverpool}}
+| est_nombre5   = Joven Talento 
+| est5          = {{Bandera|URU}} [[Luciano Rodríguez]]<br />{{AUF|Liverpool}}
+| est_nombre6   = Jugador del público 
+| est6  = {{bandera|URU|tamaño=15px}} [[Matías Arezo]]<br>{{AUF|Peñarol}}
+| est_nombre7   = Mejor entrenador 
+| est7  = {{bandera|URU|tamaño=15px}} [[Jorge Bava]]<br>{{AUF|Liverpool}}
+|Descendidos={{AUF|Albion}} <br> {{AUF|Rentistas}} <br> {{AUF|Cerrito}}
+|Ascendidos={{AUF|Racing}} <br> {{AUF|La Luz}} <br> {{AUF|Cerro}}
+|televisión=[[Archivo:Logo_VTV_Plus_nuevo.png|69x30px]] [[Archivo:Star+_logo.svg|44x13px]]
+|anterior=[[Campeonato Uruguayo de Primera División 2022|Campeonato Uruguayo<br>2022]]
+|siguiente=[[Campeonato Uruguayo de Primera División 2024|Campeonato Uruguayo<br>2024]]
+}}
+
+El '''Campeonato Uruguayo de [[Primera División de Uruguay|Primera División]] 2023''' fue el 120.º torneo de [[Primera División de Uruguay|primera categoría]] organizado por la [[AUF]], correspondiente al año 2023.
+
+Esta edición tuvo la particularidad del debut absoluto de [[La Luz Fútbol Club]] en la divisional, que ascendió a [[Primera División de Uruguay|Primera División]] por primera vez en sus 93 años de vida.<ref>{{Cita web|url=https://www.elobservador.com.uy/nota/despues-de-93-anos-la-luz-consiguio-ascender-a-la-primera-division-202294111215|título=Después de 93 años, La Luz consiguió ascender a la Primera división|fechaacceso=2022-09-19|apellido=Observador|nombre=El|sitioweb=El Observador}}</ref>
+
+El campeón del torneo fue [[Liverpool Fútbol Club|Liverpool]], quien venció a [[Club Atlético Peñarol|Peñarol]] en la final por marcador global de 3–0, consiguiendo así su {{ord|1|er}} título de campeón uruguayo.
+
+== Sistema de disputa ==
+Meses antes del final de la [[Campeonato Uruguayo de Primera División 2022|temporada 2022]] se había llevado a cabo una propuesta para que el [[Torneo Intermedio]] se realizara en los primeros meses del año, previamente al Torneo Apertura y pasando a llamarse "Torneo Inicial", manteniendo el sistema de dos series de 8 equipos cada una, donde los ganadores de las respectivas series disputarán la final, a partido único y en cancha neutral. Finalmente, el día 19 de octubre de 2022 se confirmó por parte de los clubes que se mantendrá vigente el formato de las últimas temporadas, por lo cual la propuesta de adelantar el [[Torneo Intermedio]] quedó descartada. El campeón del mismo se asegurará, como mínimo, un cupo a la [[Copa Sudamericana 2024]].
+
+En cuanto al resto de la temporada, también se mantendrá el formato instalado en el fútbol uruguayo desde hace varias temporadas: [[Torneo de Apertura y Clausura|el sistema de torneos Apertura y Clausura]], en el que se cruzan todos contra todos a una rueda por torneo, y en el que ambos campeones también asegurarán participación internacional en la próxima temporada.
+
+Para determinar al campeón uruguayo de la temporada, se juega una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual. En el caso de que el ganador de la tabla anual coincida con el ganador del Apertura o del Clausura, el mismo se podrá consagrar campeón uruguayo ganando solamente un partido: la semifinal. En cambio, si el campeón del Apertura también se consagra en el Clausura (y por ende en la tabla anual), automáticamente se convierte en campeón uruguayo.
+En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+
+* A) El campeón del Campeonato Uruguayo, clasificará como ''Uruguay 1'' a la siguiente Copa Libertadores.
+* B) El vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará como ''Uruguay 2'' a la siguiente Copa Libertadores.
+* C) Los mejores ubicados en la tabla anual de la temporada, excluyendo al campeón y vicecampeón, clasificarán como ''Uruguay 3'' y ''Uruguay 4'' respectivamente a las fases previas de la siguiente Copa Libertadores.
+* D) El campeón del torneo Apertura o Clausura, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 1'' a la siguiente Copa Sudamericana.
+* E) El campeón del torneo Intermedio, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 2'' a la siguiente Copa Sudamericana.
+* F) Los clubes que obtengan la mejor ubicación en la Tabla Anual clasificarán a la siguiente Copa Sudamericana, completando los 4 cupos definitivos a dicho Torneo.
+
+Los descensos a la [[Segunda División Profesional de Uruguay|Segunda División Profesional]] se determinarán sobre la base de una tabla de promedios arrastrando los puntajes de la temporada anterior, exceptuando a los equipos que provienen del ascenso, que promediarán su puntaje únicamente por su desempeño en la presente temporada.
+
+== Equipos participantes ==
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos de la [[Campeonato Uruguayo de Primera División 2022|Primera División de Uruguay 2022]] y 3 ascendidos desde la [[Campeonato Uruguayo de Segunda División 2022|Segunda División de Uruguay 2022]].
+{| width="100%"
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+'''Ascendidos a Primera División 2023'''
+!'''Club'''
+!'''Ascendido como'''
+|- align="left"
+|{{entró}} {{AUF|Racing}}
+| align="center" |Campeón de la [[Campeonato Uruguayo de Segunda División 2022|Segunda División 2022]]
+|- align="left"
+|{{entró}} {{AUF|La Luz}}
+| align="center" |Subcampeón de la [[Campeonato Uruguayo de Segunda División 2022|Segunda División 2022]]
+|- align="left"
+|{{entró}} {{AUF|Cerro}}
+| align="center" |Ganador del ''Play-Off'' de la [[Campeonato Uruguayo de Segunda División 2022|Segunda División 2022]]
+|}
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+'''Descendidos a [[Campeonato Uruguayo de Segunda División 2023|Segunda División 2023]]'''
+!'''Club'''
+!'''Descendido como'''
+|- align="left"
+|{{salió}} {{AUF|Albion}}
+| align="center" |14.° de la [[Campeonato Uruguayo de Primera División 2022#Tabla del descenso|tabla del descenso 2022]]
+|- align="left"
+|{{salió}} {{AUF|Rentistas}}
+| align="center" |15.° de la [[Campeonato Uruguayo de Primera División 2022#Tabla del descenso|tabla del descenso 2022]]
+|- align="left"
+|{{salió}} {{AUF|Cerrito}}
+| align="center" |16.° de la [[Campeonato Uruguayo de Primera División 2022#Tabla del descenso|tabla del descenso 2022]]
+|}
+|}
+
+=== Información general ===
+Las fechas de fundación de los equipos y el palmarés de títulos y subtítulos son elementos declarados por los propios clubes implicados. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]] y [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas.
+{| class="wikitable" width="100%" border="1" style="font-size:82%"
+!'''Equipo'''
+!'''Ciudad'''
+!'''Estadio de localía'''
+!'''Capacidad'''
+!'''Fundación'''
+!'''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temporadas]]'''
+!'''Temp. Consecutivas'''
+!'''Títulos'''
+!'''Subtítulos'''
+!Indumentaria
+!'''[[Campeonato Uruguayo de Primera División 2022|2022]]'''
+|-
+|'''{{AUF|Boston River}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Juventud Parque Artigas|Juventud Parque Artigas]]''<ref>El [[Club Atlético Boston River]] no posee estadio propio ni tiene la exclusividad en ningún escenario de [[Montevideo]]. Oficia de local en el [[estadio Juventud Parque Artigas]] de la ciudad de [[Las Piedras (Uruguay)|Las Piedras]].</ref>''
+| align="center" | 6148
+|20 de febrero de 1939
+| align="center" |8
+| align="center" |8
+| align="center" |−
+| align="center" |−
+| align="center" |{{Bandera|España}} [[Kelme]]
+| align="center" |4°
+|-
+|'''{{AUF|Cerro}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Tróccoli|Monumental Luis Tróccoli]]
+| align="center" |25.000
+|1 de diciembre de 1922
+| align="center" |76
+| align="center" |1
+| align="center" |−
+| align="center" |1
+| align="center" |[[Archivo:CACerro logo.png|15x15px]] Identidad Cerro
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Cerro Largo}}'''
+|[[Archivo:Coat_of_arms_of_Cerro_Largo_Department.png|14x14px]] [[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Arq. Antonio Eleuterio Ubilla]]
+| align="center" |7000
+|19 de noviembre de 2002
+| align="center" |10
+| align="center" |5
+| align="center" |−
+| align="center" |−
+| align="center" |{{bandera|Uruguay}} Concreto
+| align="center" |11°
+|-
+|'''{{AUF|Danubio}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|Jardines del Hipódromo]]
+| align="center" |18.000
+|1 de marzo de 1932
+| align="center" |73
+| align="center" |2
+| align="center" |4
+| align="center" |4
+| align="center" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |8°
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16.000
+|15 de marzo de 1913
+| align="center" |96
+| align="center" |2
+| align="center" |4
+| align="center" |10
+| align="center" |{{bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |7°
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|[[Archivo:Coat_of_arms_of_Maldonado_Department.png|15x15px]] [[Maldonado]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+| align="center" |20.172
+|25 de agosto de 1928
+| align="center" |10
+| align="center" |4
+| align="center" |−
+| align="center" |−
+| align="center" |{{Bandera|España}} [[Joma]]
+| align="center" |3°
+|-
+|'''{{AUF|Fénix}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+| align="center" | 5097
+|7 de julio de 1916
+| align="center" |42
+| align="center" |15
+| align="center" |−
+| align="center" |−
+| align="center" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |10°
+|-
+|'''{{AUF|La Luz}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Palermo|Parque Palermo]]'''<ref>[[La Luz Fútbol Club]] no posee estadio propio ni tiene la exclusividad en ningún escenario de [[Montevideo]]. Alterna su localía entre el [[estadio Municipal Parque Liebig's]] de la ciudad de [[Fray Bentos]], y el [[estadio Parque Palermo]] de [[Central Español Fútbol Club|Central Español]].</ref>'''
+| align="center" | 4072
+|19 de abril de 1929
+| align="center" |1
+| align="center" |1
+| align="center" |−
+| align="center" |−
+| align="center" |{{bandera|Uruguay}} Starbade
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Liverpool}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Belvedere|Belvedere]]
+| align="center" |7780
+|15 de febrero de 1915
+| align="center" |82
+| align="center" |9
+| align="center" |−
+| align="center" |1
+| align="center" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |2°
+|-
+|'''{{AUF|Montevideo City Torque}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Charrúa]]<ref>[[Montevideo City Torque]] no posee estadio propio. Oficia de local en el [[Estadio Charrúa]].</ref>
+| align="center" | 11.226
+|26 de diciembre de 2007
+| align="center" |5
+| align="center" |4
+| align="center" |−
+| align="center" |−
+| align="center" |{{bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |12°
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+| align="center" |9000
+|15 de agosto de 1902
+| align="center" |107
+| align="center" |24
+| align="center" |3
+| align="center" |8
+| align="center" |{{bandera|Reino Unido}} [[Umbro (marca)|Umbro]]
+| align="center" |9°
+|-
+|'''{{AUF|Nacional}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |34.000
+|14 de mayo de 1899
+| align="center" |119
+| align="center" |119
+| align="center" |49
+| align="center" |45
+| align="center" |{{bandera|Reino Unido}} [[Umbro (marca)|Umbro]]
+| align="center" |1°
+|-
+|'''{{AUF|Peñarol}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40.700
+|28 de septiembre de 1891
+| align="center" |118
+| align="center" |96
+| align="center" |51
+| align="center" |40
+| align="center" |{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |6°
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|[[Archivo:Coat_of_arms_of_Colonia_Department.svg|13x13px]] [[Colonia del Sacramento]]
+|[[Parque Cincuentenario Juan G. Prandi|Parque Juan Gaspar Prandi]]
+| align="center" |3000
+|22 de abril de 1917
+| align="center" |13
+| align="center" |5
+| align="center" |−
+| align="center" |−
+| align="center" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |13°
+|-
+|'''{{AUF|Racing}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]<ref>Debido a que las obras de mantenimiento en el [[estadio Parque Osvaldo Roberto]] (escenario propio del [[Racing Club de Montevideo]]) no habían sido finalizadas al comienzo de la temporada, el club disputó sus primeros 6 partidos como local en el [[estadio Parque Palermo]] de [[Central Español Fútbol Club|Central Español]].</ref>
+| align="center" |5400
+|6 de abril de 1919
+| align="center" |54
+| align="center" |1
+| align="center" |−
+| align="center" |−
+| align="center" |{{Bandera|Italia}} [[Macron (marca)|Macron]]
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|River Plate}}'''
+|[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+| align="center" |5165
+|11 de mayo de 1932
+| align="center" |75
+| align="center" |20
+| align="center" |−
+| align="center" |1
+| align="center" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |5°
+|}
+
+=== Distribución geográfica de los equipos ===
+{| class="wikitable"
+!Localidad
+!Cantidad
+!Equipos
+|-
+|'''[[Archivo:Montevideo_Department_Coat_of_Arms.svg|15x15px]] [[Montevideo]]'''
+| align="center" |13
+| align="center" |[[Club Atlético Boston River|Boston River]], [[Club Atlético Cerro|Cerro]], [[Danubio Fútbol Club|Danubio]], [[Defensor Sporting Club|Defensor Sporting]], [[Centro Atlético Fénix|Fénix]], [[La Luz Fútbol Club|La Luz]], [[Liverpool Fútbol Club|Liverpool]], [[Montevideo City Torque|Montevideo City]], [[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]], [[Club Nacional de Football|Nacional]], [[Club Atlético Peñarol|Peñarol]], [[Racing Club de Montevideo|Racing]], [[Club Atlético River Plate (Uruguay)|River Plate]]
+|-
+|'''[[Archivo:Coat_of_arms_of_Colonia_Department.svg|13x13px]] [[Colonia del Sacramento]]'''
+| rowspan="3" align="center" |1
+| align="center" |[[Club Plaza Colonia de Deportes|Plaza Colonia]]
+|-
+|'''[[Archivo:Coat_of_arms_of_Maldonado_Department.png|15x15px]] [[Maldonado]]'''
+| align="center" |[[Club Deportivo Maldonado|Deportivo Maldonado]]
+|-
+|'''[[Archivo:Coat_of_arms_of_Cerro_Largo_Department.png|14x14px]] [[Melo]]'''
+| align="center" |[[Cerro Largo Fútbol Club|Cerro Largo]]
+|}
+
+== Entrenadores ==
+{| class="wikitable" border="1" style="font-size:90%"
+!'''Equipo'''
+!'''Entrenador inicial'''
+!'''Entrenadores sustitutos'''
+|-
+|'''{{AUF|Boston River}}'''
+|{{bandera|VEN}} [[Daniel Farías]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Alejandro Apud]]
+|-
+| rowspan="3" |'''{{AUF|Cerro}}'''
+| rowspan="3" |{{bandera|URU}} [[Danielo Núñez]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Héctor Burguez]] <sup>'''Interino'''</sup>
+|-
+|{{bandera|URU}} [[Gustavo Ferreyra Briozzo|Gustavo Ferreyra]]
+|-
+|{{bandera|URU}} [[Sergio Damián Santín|Damián Santín]]
+|-
+| rowspan="2" |'''{{AUF|Cerro Largo}}'''
+| rowspan="2" |{{bandera|URU}} [[Eduardo Espinel]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Ignacio Ordóñez]]
+|-
+|{{bandera|URU}} [[Juan Jacinto Rodríguez]]
+|-
+|'''{{AUF|Danubio}}'''
+|{{bandera|URU}} [[Esteban Conde]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Mario Saralegui]]
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|{{bandera|URU}} [[Marcelo Méndez Russo|Marcelo Méndez]] <sup>'''Continúa'''</sup>
+|
+|-
+|'''{{AUF|Deportivo Maldonado}}'''
+|{{bandera|URU}} [[Fabián Coito]] <sup>'''Nuevo'''</sup>
+|
+|-
+|'''{{AUF|Fénix}}'''
+|{{bandera|URU}} [[Sergio Damián Santín|Damián Santín]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Leonel Rocco]]
+|-
+| rowspan="3" |'''{{AUF|La Luz}}'''
+| rowspan="3" |{{bandera|URU}} [[Julio César Fuentes|Julio Fuentes]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Federico Porto]] <sup>'''Interino'''</sup>
+|-
+|{{bandera|URU}} [[Ignacio Pallas]]
+|-
+|{{bandera|URU}} [[Marcelo Russo]]
+|-
+|'''{{AUF|Liverpool}}'''
+|{{bandera|URU}} [[Jorge Bava]] <sup>'''Continúa'''</sup>
+|
+|-
+| rowspan="2" |'''{{AUF|Montevideo City Torque}}'''
+| rowspan="2" |{{bandera|URU}} [[Ignacio Ithurralde]] <sup>'''Nuevo'''</sup>
+|{{bandera|ARG}} [[Lucas Nardi]]
+|-
+|{{bandera|URU}} [[Leonardo Ramos]]
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|{{bandera|URU}} [[Sergio Rubén Blanco|Sergio Blanco]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Alejandro Cappuccio|Alejandro Capuccio]]
+|-
+| rowspan="2" |'''{{AUF|Nacional}}'''
+| rowspan="2" |{{bandera|ARG}} [[Ricardo Zielinski]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]]
+|-
+|{{bandera|URU}} [[Álvaro Recoba]]
+|-
+| rowspan="4" |'''{{AUF|Peñarol}}'''
+| rowspan="4" |{{bandera|URU}} [[Alfredo Arias (entrenador)|Alfredo Arias]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Juan Manuel Olivera]] <sup>'''Interino'''</sup>
+|-
+|{{bandera|URU}} [[Darío Rodríguez]]
+|-
+|{{bandera|URU}} [[Juan Manuel Olivera]] <sup>'''Interino'''</sup>
+|-
+|{{bandera|URU}} [[Diego Aguirre]]
+|-
+| rowspan="2" |'''{{AUF|Plaza Colonia}}'''
+| rowspan="2" |{{bandera|URU}} [[Nicolás Vigneri]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Adrián Fernández Leal|Adrián Fernández]]
+|-
+|{{bandera|URU}} [[Sebastián Díaz]] <sup>'''Interino'''</sup>
+|-
+|'''{{AUF|Racing}}'''
+|{{bandera|ARG}} [[Gustavo Fermani]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Eduardo Espinel]] 
+|-
+|'''{{AUF|River Plate}}'''
+|{{bandera|URU}} [[Gustavo Díaz]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Ignacio Ithurralde]]
+|}
+
+=== Cambios de entrenadores ===
+{| class="sortable" cellspacing="0" cellpadding="2" width="100%" border="1" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 85%; text-align:center;"
+!Equipo
+!Entrenador saliente
+!Partidos dirigidos
+!Fecha de salida
+!Tipo de salida
+!Posición en la tabla 
+!Entrenador entrante
+!Fecha de nombramiento
+|-
+| align="left" |{{AUF|La Luz}}
+| align="left" |{{bandera|URU}} [[Julio César Fuentes|Julio Fuentes]] (1-2)
+|2
+|17 de febrero de 2023
+|Común acuerdo
+|15°
+| align="left" |{{bandera|URU}} [[Federico Porto]]
+|18 de febrero de 2023
+|-
+| align="left" |{{AUF|La Luz}}
+| align="left" |{{bandera|URU}} [[Federico Porto]] (3)
+|1
+|20 de febrero de 2023
+|Fin del interinato
+|16°
+| align="left" |{{bandera|URU}} [[Ignacio Pallas]]
+|20 de febrero de 2023
+|-
+| align="left" |{{AUF|Nacional}}
+| align="left" |{{bandera|ARG}} [[Ricardo Zielinski]] (1-7)
+|7
+|19 de marzo de 2023
+|Común acuerdo
+|3°
+| align="left" |{{bandera|URU}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]]
+|20 de marzo de 2023
+|-
+| align="left" |{{AUF|Fénix}}
+| align="left" |{{bandera|URU}} [[Sergio Damián Santín|Damián Santín]] (1-9)
+|9
+|2 de abril de 2023
+|Común acuerdo
+|16°
+| align="left" |{{bandera|URU}} [[Leonel Rocco]]
+|4 de abril de 2023
+|-
+| align="left" |{{AUF|Boston River}}
+| align="left" |{{bandera|VEN}} [[Daniel Farías]] (1-9)
+|9
+|3 de abril de 2023
+|Destitución
+|14°
+| align="left" |{{bandera|URU}} [[Alejandro Apud]]
+|4 de abril de 2023
+|-
+| align="left" |{{AUF|Cerro}}
+| align="left" |{{bandera|URU}} [[Danielo Núñez]] (1-9)
+|9
+|4 de abril de 2023
+|Común acuerdo
+|13°
+| align="left" |{{bandera|URU}} [[Héctor Burguez]]
+|5 de abril de 2023
+|-
+| align="left" |{{AUF|Cerro}}
+| align="left" |{{bandera|URU}} [[Héctor Burguez]] (10)
+|1
+|10 de abril de 2023
+|Fin del interinato
+|12°
+| align="left" |{{bandera|URU}} [[Gustavo Ferreyra Briozzo|Gustavo Ferreyra]]
+|5 de abril de 2023
+|-
+| align="left" |{{AUF|Montevideo City Torque}}
+| align="left" |{{bandera|URU}} [[Ignacio Ithurralde]] (1-10)
+|10
+|10 de abril de 2023
+|Común acuerdo
+|11°
+| align="left" |{{bandera|ARG}} [[Lucas Nardi]]
+|11 de abril de 2023
+|-
+| align="left" |{{AUF|Plaza Colonia}}
+| align="left" |{{bandera|URU}} [[Nicolás Vigneri]] (1-15)
+|15
+|17 de mayo de 2023
+|Común acuerdo
+|12°
+| align="left" |{{bandera|URU}} [[Adrián Fernández Leal|Adrián Fernández]]
+|22 de mayo de 2023
+|-
+| align="left" |{{AUF|Peñarol}}
+| align="left" |{{bandera|URU}} [[Alfredo Arias (entrenador)|Alfredo Arias]] (1-17)
+| 17
+|18 de junio de 2023
+|Destitución
+|1°
+| align="left" |{{bandera|URU}} [[Juan Manuel Olivera]]
+|20 de junio de 2023
+|-
+| align="left" |{{AUF|Peñarol}}
+| align="left" |{{bandera|URU}} [[Juan Manuel Olivera]] (18)
+|1
+|26 de junio de 2023
+|Fin del interinato
+|1°
+| align="left" |{{bandera|URU}} [[Darío Rodríguez]]
+|26 de junio de 2023
+|-
+| align="left" |{{AUF|Cerro Largo}}
+| align="left" |{{bandera|URU}} [[Eduardo Espinel]] (1-19)
+|19
+|2 de julio de 2023
+|Renuncia
+|6°
+| align="left" |{{bandera|URU}} [[Ignacio Ordóñez]]
+|3 de julio de 2023
+|-
+| align="left" |{{AUF|La Luz}}
+| align="left" |{{bandera|URU}} [[Ignacio Pallas]] (4-22)
+|19
+|23 de julio de 2023
+|Destitución
+|14°
+| align="left" |{{bandera|URU}} [[Marcelo Russo]]
+|24 de julio de 2023
+|-
+| align="left" |{{AUF|River Plate}}
+| align="left" |{{bandera|URU}} [[Gustavo Díaz]] (1-22)
+|22
+|24 de julio de 2023
+|Renuncia
+|7°
+| align="left" |{{bandera|URU}} [[Ignacio Ithurralde]]
+|30 de julio de 2023
+|-
+| align="left" |{{AUF|Danubio}}
+| align="left" |{{bandera|URU}} [[Esteban Conde]] (1-24)
+|24
+|26 de agosto de 2023
+|Destitución
+|12°
+| align="left" |{{bandera|URU}} [[Mario Saralegui]]
+|28 de agosto de 2023
+|-
+| align="left" |{{AUF|Plaza Colonia}}
+| align="left" |{{bandera|URU}} [[Adrián Fernández Leal|Adrián Fernández]] (16-24)
+|9
+|28 de agosto de 2023
+|Común acuerdo
+|16°
+| align="left" |{{bandera|URU}} [[Sebastián Díaz]]
+|28 de agosto de 2023
+|-
+| align="left" |{{AUF|Montevideo City Torque}}
+| align="left" |{{bandera|ARG}} [[Lucas Nardi]] (11-25)
+|15
+|9 de septiembre de 2023
+|Renuncia
+|11°
+| align="left" |{{bandera|URU}} [[Leonardo Ramos]]
+|13 de septiembre de 2023
+|-
+| align="left" |{{AUF|Racing}}
+| align="left" |{{bandera|ARG}} [[Gustavo Fermani]] (1-25)
+|25
+|13 de septiembre de 2023
+|Renuncia
+|12°
+| align="left" |{{bandera|URU}} [[Eduardo Espinel]]
+|15 de septiembre de 2023
+|-
+| align="left" |{{AUF|Cerro}}
+| align="left" |{{bandera|URU}} [[Gustavo Ferreyra Briozzo|Gustavo Ferreyra]] (11-25)
+|15
+|2 de octubre de 2023
+|Común acuerdo
+|10°
+| align="left" |{{bandera|URU}} [[Sergio Damián Santín|Damián Santín]]
+|2 de octubre de 2023
+|-
+| align="left" |{{AUF|Nacional}}
+| align="left" |{{bandera|URU}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]] (8-28)
+|21
+|20 de octubre de 2023
+|Común acuerdo
+|3°
+| align="left" |{{bandera|URU}} [[Álvaro Recoba]]
+|20 de octubre de 2023
+|-
+| align="left" |{{AUF|Peñarol}}
+| align="left" |{{bandera|URU}} [[Darío Rodríguez]] (19-32)
+|14
+|15 de noviembre de 2023
+|Destitución
+|1°
+| align="left" |{{bandera|URU}} [[Juan Manuel Olivera]]
+|15 de noviembre de 2023
+|-
+| align="left" |{{AUF|Montevideo Wanderers}}
+| align="left" |{{bandera|URU}} [[Sergio Rubén Blanco|Sergio Blanco]] (1-32)
+|32
+|15 de noviembre de 2023
+|Renuncia
+|5°
+| align="left" |{{bandera|URU}} [[Alejandro Cappuccio|Alejandro Capuccio]]
+|17 de noviembre de 2023
+|-
+| align="left" |{{AUF|Cerro Largo}}
+| align="left" |{{bandera|URU}} [[Ignacio Ordóñez]] (20-32)
+|13
+|16 de noviembre de 2023
+|Destitución
+|8°
+| align="left" |{{bandera|URU}} [[Juan Jacinto Rodríguez]]
+|17 de noviembre de 2023
+|-
+| align="left" |{{AUF|Peñarol}}
+| align="left" |{{bandera|URU}} [[Juan Manuel Olivera]]
+|1
+|21 de noviembre de 2023
+|Fin del interinato
+|2°
+| align="left" |{{bandera|URU}} [[Diego Aguirre]]
+|21 de noviembre de 2023
+|}
+
+== Desarrollo ==
+=== Torneo Apertura "[[Julio César Morales|Sr. Julio César Morales]]" ===
+{{Extracto|Torneo Apertura 2023 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+<br>
+{{Campeón
+|imagen=Escudo-club-atletico-penarol.png
+|equipo=[[Club Atlético Peñarol|Peñarol]]
+|orden=6
+}}
+
+=== Torneo Intermedio "[[Omar Borrás|Sr. Omar Borrás]]" ===
+==== Grupo A ====
+{{Extracto|Torneo Intermedio 2023|fragmento=posicionesA}}
+<!--Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada.-->
+
+==== Grupo B ====
+{{Extracto|Torneo Intermedio 2023|fragmento=posicionesB}}
+<!--Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada.-->
+
+==== Final ====
+{{Partido
+|competición = [[Torneo Intermedio]]
+|fecha = {{fecha|30|7|2023}}
+|hora = 16:00 ([[UTC-03:00|UTC-3]])
+|local = [[Defensor Sporting Club|Defensor Sporting]]
+|resultado = 0:1''' (0:0)
+|visita = [[Liverpool Fútbol Club|Liverpool]]
+|golesvisita = [[Rodrigo Izquierdo|R. Izquierdo]] {{gol|84}}
+|reporte = https://www.sofascore.com/liverpool-uy-defensor-sporting/EobsEMc#11472372
+|estadio = [[Estadio Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+|ciudad = [[Montevideo]]
+|estado = plegada
+|asistencia = 5472
+|árbitro = Javier Feres
+}}
+<br>
+{{Campeón
+|imagen=Escudo-Liverpool.png
+|equipo=[[Liverpool Fútbol Club|Liverpool]]
+|orden=2
+}}
+{{clear}}
+
+=== Torneo Clausura "Sr. Emilio Fernández" ===
+{{Extracto|Torneo Clausura 2023 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+<br>
+{{Campeón|imagen=Escudo-Liverpool.png|equipo=[[Liverpool Fútbol Club|Liverpool]]|orden=2}}
+
+== Tabla anual ==
+<section begin="posiciones" />
+{{#invoke:Football table|main|estilo=WDL
+|actualizado={{fecha|8|12|2023}}
+|fuente=AUF
+
+<!--Definiciones de los equipos (wikilinks en tabla)-->
+|nombre_BRI={{AUF|Boston River}}
+|nombre_CRR={{AUF|Cerro}}
+|nombre_CRL={{AUF|Cerro Largo}}
+|nombre_DAN={{AUF|Danubio}}
+|nombre_DFS={{AUF|Defensor Sporting}}
+|nombre_DPM={{AUF|Deportivo Maldonado}}
+|nombre_FNX={{AUF|Fénix}}
+|nombre_LLU={{AUF|La Luz}}
+|nombre_LIV={{AUF|Liverpool}}
+|nombre_MCI={{AUF|Montevideo City Torque}}
+|nombre_WAN={{AUF|Montevideo Wanderers}}
+|nombre_NAC={{AUF|Nacional}}
+|nombre_PEÑ={{AUF|Peñarol}}
+|nombre_PZA={{AUF|Plaza Colonia}}
+|nombre_RAC={{AUF|Racing}}
+|nombre_RIV={{AUF|River Plate}}
+  
+<!--Actualizar los resultados de los equipos aquí, (no hace falta modificar las posiciones en está sección, el modelo lo hace automaticamente). No olvides actualizar la fecha a través del parámetro actualizado-->
+|ganados_BRI=11|empates_BRI=8|perdidos_BRI=18|gf_BRI=40|gc_BRI=46 <!-- Boston River -->
+|ganados_CRR=9|empates_CRR=16|perdidos_CRR=12|gf_CRR=31|gc_CRR=35 <!-- Cerro -->
+|ganados_CRL=12|empates_CRL=14|perdidos_CRL=11|gf_CRL=35|gc_CRL=36 <!-- Cerro Largo -->
+|ganados_DAN=12|empates_DAN=12|perdidos_DAN=13|gf_DAN=41|gc_DAN=37 <!-- Danubio -->
+|ganados_DFS=16|empates_DFS=12|perdidos_DFS=9|gf_DFS=57|gc_DFS=32 <!-- Defensor Sporting -->
+|ganados_DPM=11|empates_DPM=10|perdidos_DPM=16|gf_DPM=39|gc_DPM=55 <!-- Deportivo Maldonado -->
+|ganados_FNX=8|empates_FNX=13|perdidos_FNX=16|gf_FNX=29|gc_FNX=43 <!-- Fénix -->
+|ganados_LLU=9|empates_LLU=9|perdidos_LLU=19|gf_LLU=42|gc_LLU=63 <!-- La Luz -->
+|ganados_LIV=22|empates_LIV=8|perdidos_LIV=7|gf_LIV=62|gc_LIV=35 <!-- Liverpool -->
+|ganados_MCI=11|empates_MCI=10|perdidos_MCI=16|gf_MCI=44|gc_MCI=52 <!-- Montevideo City-->
+|ganados_WAN=13|empates_WAN=11|perdidos_WAN=13|gf_WAN=39|gc_WAN=39 <!-- Montevideo Wanderers -->
+|ganados_NAC=17|empates_NAC=13|perdidos_NAC=7|gf_NAC=60|gc_NAC=36 <!-- Nacional -->
+|ganados_PEÑ=19|empates_PEÑ=12|perdidos_PEÑ=6|gf_PEÑ=53|gc_PEÑ=33 <!-- Peñarol -->
+|ganados_PZA=8|empates_PZA=15|perdidos_PZA=14|gf_PZA=37|gc_PZA=57 <!-- Plaza Colonia -->
+|ganados_RAC=13|empates_RAC=11|perdidos_RAC=13|gf_RAC=41|gc_RAC=42 <!-- Racing -->
+|ganados_RIV=12|empates_RIV=12|perdidos_RIV=13|gf_RIV=31|gc_RIV=40 <!-- River Plate -->
+
+<!--Actualizar las posiciones de los equipos aquí-->
+|orden_equipo=LIV, PEÑ, NAC, DFS, WAN, RAC, CRL, DAN, RIV, MCI, CRR, DPM, BRI, PZA, FNX, LLU
+
+|ajustar_puntos_LLU=-1
+|hth_LLU=A La Luz se le quitó el punto obtenido en el empate frente a Montevideo City por la 4.ª fecha del Torneo Apertura, debido a que el jugador Álvaro González disputó el partido con su contrato laboral vencido.
+|ajustar_puntos_MCI=+2
+|hth_MCI=La AUF le adjudicó 2 puntos a Montevideo City luego de su encuentro ante La Luz por la 4.ª fecha del Torneo Apertura.
+
+<!--|encabezado_notas=Clasificación-->
+|color_CP=#FECC00
+|color_FG=#FFD83F
+|color_SF=#FFE377
+|color_PF=#FFEA99
+|color_CS=#D0E7FF
+
+<!--Acceso de las diferentes posiciones a otras competiciones (definidas debajo)-->
+|resultado1=CP |resultado2=FG |resultado3=SF |resultado4=PF |resultado5=CS |resultado6=CS |resultado7=CS |resultado8=CS
+}}
+
+{| border="1" cellspacing="0" cellpadding="3" align="center" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FECC00;" |
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Final''' del Campeonato Uruguayo 2023 y a la '''Fase de grupos''' de la [[Copa Libertadores 2024]].
+|-
+| width="20" style="background: #ffd83f;" |
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase de grupos''' de la [[Copa Libertadores 2024]].
+|-
+| width="20" style="background: #ffe377;" |
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase 2''' de la [[Copa Libertadores 2024]].
+|-
+| width="20" style="background: #ffea99;" |
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase 1''' de la [[Copa Libertadores 2024]].
+|-
+| width="20" style="background: #D0E7FF;" |
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la [[Copa Sudamericana 2024]].
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+| {{AUF|Liverpool}}
+|10
+|12
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |8
+|10
+|10
+|9
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+|- style="font-size: 86%;"
+|{{AUF|Peñarol}}
+| style="background: #ffea99" |4
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FECC00" |'''1'''
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+|- style="font-size: 86%;"
+|{{AUF|Nacional}}
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+|9
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #D0E7FF" |5
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFE377" |3
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+|- style="font-size: 86%;"
+|{{AUF|Defensor Sporting}}
+|13
+|13
+|10
+|10
+| style="background: #FFEA99" |4
+| style="background: #D0E7FF" |6
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+|- style="font-size: 86%;"
+|{{AUF|Montevideo Wanderers}}
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #FFD83F" |2
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |6
+| style="background: #FFEA99" |4
+| style="background: #D0E7FF" |5
+| style="background: #FFEA99" |4
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+|- style="font-size: 86%;"
+|{{AUF|Racing}}
+|16
+|14
+|15
+|15
+|16
+|12
+|12
+|9
+|11
+|10
+|10
+|11
+|9
+|10
+|14
+|15
+|12
+|10
+|12
+|12
+|12
+|10
+|12
+|13
+|12
+|13
+|10
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+|10
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+|- style="font-size: 86%;"
+|{{AUF|Cerro Largo}}
+| style="background: #D0E7FF" |5
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFD83F" |2
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #FFE377" |3
+| style="background: #D0E7FF" |5
+| style="background: #FFE377" |3
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #FFEA99" |4
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+|- style="font-size: 86%;"
+|{{AUF|Danubio}}
+| style="background: #D0E7FF" |8
+|11
+|14
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |7
+|9
+|9
+|10
+|11
+|13
+|13
+|14
+|11
+| style="background: #D0E7FF" |8
+|9
+| style="background: #D0E7FF" |8
+|9
+|9
+|10
+|12
+|9
+|12
+|13
+|14
+|13
+|10
+|11
+|9
+|9
+|10
+|10
+|9
+| style="background: #D0E7FF" |8
+|- style="font-size: 86%;"
+|{{AUF|River Plate}}
+|11
+|9
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |6
+| style="background: #FFEA99" |4
+| style="background: #D0E7FF" |5
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+|9
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |6
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+|9
+|- style="font-size: 86%;"
+|{{AUF|Montevideo City Torque}}
+|9
+| style="background: #FFE377" |3
+| style="background: #D0E7FF" |8
+|9
+|12
+|11
+|13
+|13
+|10
+|11
+|11
+|9
+|10
+|9
+|11
+|12
+|14
+|13
+|14
+|14
+|15
+|13
+|9
+|9
+|11
+|9
+|9
+|11
+|14
+|12
+|12
+|13
+|13
+|13
+|12
+|10
+|10
+|- style="font-size: 86%;"
+|{{AUF|Cerro}}
+|15
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |6
+|11
+|11
+|13
+|11
+|12
+|13
+|12
+|14
+|14
+|13
+|15
+|10
+|11
+|13
+|14
+|11
+|10
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+|10
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+|10
+|10
+|11
+|9
+|11
+|12
+|12
+|13
+|13
+|11
+|- style="font-size: 86%;"
+|{{AUF|Deportivo Maldonado}}
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |5
+| style="background: #FFEA99" |4
+| style="background: #FFE377" |3
+| style="background: #D0E7FF" |7
+|9
+|10
+|11
+|9
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |7
+| style="background: #D0E7FF" |8
+| style="background: #D0E7FF" |8
+|10
+|9
+|10
+|9
+|10
+|11
+|11
+|11
+| style="background: #D0E7FF" |8
+|11
+|12
+|12
+|11
+|13
+|13
+|12
+|10
+|9
+|9
+|11
+|12
+|- style="font-size: 86%;"
+|{{AUF|Boston River}}
+| style="background: #ffe377" |3
+|10
+|12
+|13
+|15
+|15
+|14
+|14
+|14
+|15
+|15
+|15
+|15
+|14
+|15
+|10
+| style="background: #D0E7FF" |8
+|11
+| style="background: #D0E7FF" |7
+|11
+|11
+|12
+|14
+|10
+|13
+|10
+|11
+|9
+|9
+|9
+| style="background: #D0E7FF" |8
+|10
+|11
+|11
+|11
+|12
+|13
+|- style="font-size: 86%;"
+|{{AUF|Plaza Colonia}}
+|12
+|16
+|13
+|14
+|9
+| style="background: #D0E7FF" |8
+|9
+|10
+|12
+|13
+|12
+|12
+|12
+|12
+|12
+|13
+|15
+|15
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|14
+|13
+|12
+|15
+|14
+|15
+|15
+|15
+|15
+|14
+|14
+|- style="font-size: 86%;"
+|{{AUF|Fénix}}
+| style="background: #FECC00" |'''1'''
+| style="background: #D0E7FF" |7
+|11
+|12
+|14
+|14
+|16
+|15
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|15
+|15
+|14
+|15
+|15
+|15
+|15
+|15
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|15
+|- style="font-size: 86%;"
+|{{AUF|La Luz}}
+|14
+|15
+|16
+|16
+|13
+|16
+|15
+|16
+|15
+|14
+|13
+|13
+|14
+|11
+|9
+| style="background: #D0E7FF" |7
+|9
+|12
+|13
+|13
+|13
+|14
+|13
+|14
+|14
+|14
+|15
+|15
+|15
+|14
+|15
+|14
+|14
+|14
+|14
+|15
+|16
+|}
+
+== Tabla del descenso ==
+{| align="center" border="0" cellspacing="0" cellpadding="3" style="font-size: 90%; border-collapse:collapse"
+! width="30" |<span style="color:#000000">{{abreviatura|Pos.|Posición}}</span>
+! width="180" |<span style="color:#000000">Equipo</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2022|Partidos Jugados 2022}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2022|Puntos Tabla Anual 2022}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2023|Partidos Jugados 2023}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2023|Puntos Tabla Anual 2023}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PTS|Puntos Totales}}</span>
+! width="45" |<span style="color:#000000">{{abreviatura|DG|Diferencia de goles}}</span>
+! width="70" |<span style="color:#000000">{{abreviatura|Prom.|Promedio}}</span>
+|- bgcolor="#f5f5f5" align="center"
+|'''1.°'''
+| align="left" |{{AUF|Liverpool}}
+|37
+|74
+| 37
+| 74
+|74
+|'''148'''
+| +56
+|'''2,000'''
+|- align="center" bgcolor="#f5f5f5"
+|'''2.°'''
+| align="left" |{{AUF|Nacional}}
+|37
+|81
+| 37
+| 64
+|74
+|'''145'''
+| +73
+|'''1,959'''
+|- bgcolor="#f5f5f5" align="center"
+|'''3.°'''
+| align="left" |{{AUF|Peñarol}}
+|37
+|59
+| 37
+| 69
+|74
+|'''128'''
+| +32
+|'''1,729'''
+|- bgcolor="#f5f5f5" align="center"
+|'''4.°'''
+| align="left" |{{AUF|Defensor Sporting}}
+|37
+|58
+| 37
+| 60
+|74
+|'''118'''
+| +31
+|'''1,595'''
+|- align="center" bgcolor="#f5f5f5"
+|'''5.°'''
+| align="left" |{{AUF|River Plate}}
+|37
+|60
+| 37
+| 48
+|74
+|'''108'''
+| +14
+|'''1,459'''
+|- align="center" bgcolor="#f5f5f5"
+|'''6.°'''
+| align="left" |{{AUF|Deportivo Maldonado}}
+|37
+|63
+| 37
+| 43
+|74
+|'''106'''
+| −6
+|'''1,432'''
+|- align="center" bgcolor="#f5f5f5"
+|'''7.°'''
+| align="left" |{{AUF|Danubio}}
+|37
+|56
+| 37
+| 48
+|74
+|'''104'''
+| +14
+|'''1,405'''
+|- bgcolor="#f5f5f5" align="center"
+|'''8.°'''
+| align="left" |{{AUF|Boston River}}
+|37
+|62
+| 37
+| 41
+|74
+|'''103'''
+| +7
+|'''1,392'''
+|- align="center" bgcolor="#f5f5f5"
+|'''9.°'''
+| align="left" |{{AUF|Montevideo Wanderers}}
+|37
+|51
+| 37
+| 50
+|74
+|'''101'''
+| +2
+|'''1,365'''
+|- bgcolor="#f5f5f5" align="center"
+|'''10.°'''
+| align="left" |{{AUF|Racing}}
+| -
+| -
+| 37
+| 50
+| 37
+|'''50'''
+| −1
+|'''1,351'''
+|- align="center" bgcolor="#f5f5f5"
+|'''11.°'''
+| align="left" |{{AUF|Cerro Largo}}
+| 37
+| 40
+| 37
+| 50
+| 74
+|'''90'''
+| −24
+|'''1,216'''
+|- bgcolor="#f5f5f5" align="center"
+|'''12.°'''
+| align="left" |{{AUF|Cerro}}
+| -
+| -
+| 37
+| 43
+| 37
+|'''43'''
+|−4
+|'''1,162'''
+|- bgcolor="#f5f5f5" align="center"
+|'''13.°'''
+| align="left" |{{AUF|Fénix}}
+|37
+|49
+| 37
+| 37
+|74
+|'''86'''
+| −18
+|'''1,162'''
+|- bgcolor="#FFCCCC" align="center"
+|'''14.°'''
+| align="left" |'''{{AUF|Montevideo City Torque}} (D)'''
+| 37
+| 36
+| 37
+| 45
+| 74
+|'''81'''
+| −22
+|'''1,095'''
+|- align="center" bgcolor="#FFCCCC"
+|'''15.°'''
+| align="left" |'''{{AUF|Plaza Colonia}} (D)'''
+| 37
+| 35
+| 37
+| 39
+| 74
+|'''74'''
+| −33
+|'''1,000'''
+|- bgcolor="#FFCCCC" align="center"
+|'''16.°'''
+| align="left" |'''{{AUF|La Luz}} (D)'''
+| -
+| -
+| 37
+| 35
+| 37
+|'''35'''
+| −21
+|'''0,946'''
+|- align="center"
+| colspan="10" style="color:#000000;" |Última actualización: 8 de diciembre de 2023
+|}
+{| align="center"
+|
+{| border="1" cellspacing="0" cellpadding="3" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FFCCCC" |
+| align="left" bgcolor="#ffffff" |Descendieron al [[Campeonato Uruguayo de Segunda División 2024]]
+|}
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+|{{AUF|Liverpool}}
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|- style="font-size: 86%;"
+|{{AUF|Nacional}}
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|- style="font-size: 86%;"
+|{{AUF|Peñarol}}
+|5
+|4
+|3
+|4
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|- style="font-size: 86%;"
+|{{AUF|Defensor Sporting}}
+|7
+|7
+|7
+|7
+|7
+|6
+|6
+|4
+|4
+|5
+|5
+|5
+|5
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|- style="font-size: 86%;"
+|{{AUF|River Plate}}
+|6
+|6
+|6
+|5
+|5
+|4
+|5
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|7
+|6
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|6
+|5
+|6
+|6
+|5
+|5
+|5
+|- style="font-size: 86%;"
+|{{AUF|Deportivo Maldonado}}
+|3
+|3
+|4
+|3
+|4
+|5
+|4
+|5
+|5
+|4
+|4
+|4
+|4
+|5
+|5
+|5
+|5
+|5
+|6
+|5
+|6
+|6
+|6
+|6
+|6
+|6
+|6
+|7
+|6
+|7
+|7
+|7
+|5
+|5
+|6
+|6
+|6
+|- style="font-size: 86%;"
+|{{AUF|Danubio}}
+|8
+|9
+|8
+|8
+|8
+|8
+|8
+|7
+|7
+|7
+|8
+|8
+|9
+|9
+|9
+|9
+|8
+|8
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|8
+|8
+|8
+|10
+|9
+|7
+|- style="font-size: 86%;"
+|{{AUF|Boston River}}
+|4
+|5
+|5
+|6
+|6
+|7
+|7
+|8
+|8
+|8
+|7
+|7
+|8
+|7
+|7
+|7
+|7
+|7
+|5
+|7
+|7
+|8
+|8
+|7
+|7
+|7
+|7
+|6
+|7
+|6
+|5
+|6
+|7
+|7
+|7
+|7
+|8
+|- style="font-size: 86%;"
+|{{AUF|Montevideo Wanderers}}
+|9
+|10
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|9
+|7
+|8
+|8
+|8
+|9
+|9
+|8
+|8
+|8
+|7
+|7
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|8
+|9
+|9
+|10
+|9
+|10
+|9
+|- style="font-size: 86%;"
+|{{AUF|Racing}}
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+|13
+| bgcolor="#FFCCCC" |14
+|10
+|12
+|10
+|10
+|12
+|12
+|12
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |16
+|13
+|11
+|13
+|13
+|13
+|13
+|13
+|13
+|13
+| bgcolor="#FFCCCC" |14
+|13
+|11
+|10
+|10
+|11
+|10
+|10
+|9
+|8
+|8
+|10
+|- style="font-size: 86%;"
+|{{AUF|Cerro Largo}}
+|11
+|12
+|12
+|11
+|11
+|11
+|11
+|11
+|10
+|11
+|11
+|10
+|10
+|10
+|10
+|11
+|11
+|10
+|11
+|10
+|11
+|11
+|11
+|10
+|11
+|10
+|10
+|10
+|11
+|11
+|13
+|13
+|11
+|11
+|11
+|11
+|11
+|- style="font-size: 86%;"
+|{{AUF|Cerro}}
+| bgcolor="#FFCCCC" |15
+|8
+|10
+|12
+|12
+| bgcolor="#FFCCCC" |15
+|12
+|13
+| bgcolor="#FFCCCC" |14
+|13
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+|13
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+|12
+|11
+|10
+|10
+|10
+|11
+|12
+|11
+|11
+|12
+|12
+|13
+|10
+|11
+|13
+|13
+|13
+|13
+|12
+|- style="font-size: 86%;"
+|{{AUF|Fénix}}
+|10
+|11
+|11
+|10
+|10
+|10
+|10
+|12
+|11
+|12
+|12
+|11
+|11
+|11
+|12
+|12
+|12
+|13
+|10
+|12
+|12
+|12
+|12
+|12
+|10
+|12
+|12
+|13
+|13
+|12
+|12
+|12
+|12
+|12
+|12
+|12
+|13
+|- style="font-size: 86%;"
+|{{AUF|Montevideo City Torque}}
+|12
+|13
+|13
+|13
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+|13
+| bgcolor="#FFCCCC" |14
+|13
+|13
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+|- style="font-size: 86%;"
+|{{AUF|Plaza Colonia}}
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+|12
+|13
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+|- style="font-size: 86%;"
+|{{AUF|La Luz}}
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |16
+|13
+|11
+|10
+|10
+|12
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |14
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |15
+| bgcolor="#FFCCCC" |16
+| bgcolor="#FFCCCC" |16
+|}
+
+== Definición del campeonato ==
+{| class="wikitable" style="font-size:95%"
+!Equipo
+!Método de clasificación
+|-
+|{{AUF|Peñarol}}
+|Campeón del [[Torneo Apertura 2023 (Uruguay)|Torneo Apertura]]
+|-
+| rowspan="2" |[[Archivo:Escudo-Liverpool.png|11px]] [[Liverpool Fútbol Club|Liverpool]]
+|Campeón del [[Torneo Clausura 2023 (Uruguay)|Torneo Clausura]]
+|-
+|Ganador de la Tabla Anual
+|}
+{| border="0" cellpadding="0" cellspacing="0" style="font-size: 90%; margin:1em 2em 1em 1em;"
+|&nbsp;
+| colspan="2" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Semifinal
+| colspan="2" |
+| colspan="3" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Final
+|-
+|&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |[[Archivo:Escudo-Liverpool.png|11px]] [[Liverpool Fútbol Club|Liverpool]]
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |0
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''{{AUF|Peñarol}}'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''1'''
+| rowspan="2" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="7" |
+| colspan="4" |
+| colspan="2" |
+|
+|-
+| height="6" |
+| colspan="3" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''[[Archivo:Escudo-Liverpool.png|11px]] [[Liverpool Fútbol Club|Liverpool]]'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''2'''
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |'''1'''
+|-
+| height="3" |
+| colspan="3" |
+|
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Peñarol}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |0
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |0
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+
+=== Semifinal ===
+{{Partido
+|competición=Semifinal
+|fecha=9 de diciembre 
+|hora=19:30 ([[UTC-03:00|UTC-3]])
+|resultado=0:1 {{sin negrita|(0:0, 0:0)}}
+|prórroga =sí
+|local=[[Liverpool Fútbol Club|Liverpool]] [[Archivo:Escudo-Liverpool.png|11px]]
+|golesvisita=[[Abel Hernández (futbolista)|Hernández]] {{gol|120}}
+|visita='''{{AUF|Peñarol}}
+|estadio=[[Estadio Centenario]]
+|ciudad=[[Montevideo]]
+|árbitro=Mathías de Armas
+|var=[[Leodán González]]
+|reporte=https://int.soccerway.com/matches/2023/12/09/uruguay/primera-division/liverpool-futbol-club/club-atletico-penarol/4277051/
+}}
+
+=== Finales ===
+{{Partido
+|competición=Final - ida
+|fecha=13 de diciembre
+|hora=17:00 ([[UTC-03:00|UTC-3]])
+|local='''[[Liverpool Fútbol Club|Liverpool]] [[Archivo:Escudo-Liverpool.png|11px]]
+|resultado=2:0''' (0:0)
+|goleslocal=[[Thiago Vecino|Vecino]] {{gol|70}}<br />[[Rubén Bentancourt|Bentancourt]] {{gol|81}}
+|visita={{AUF|Peñarol}}
+|estadio=[[Estadio Belvedere]]
+|ciudad=[[Montevideo]]
+|árbitro=[[Esteban Ostojich]]
+|var=Antonio García
+|reporte=https://el.soccerway.com/matches/2023/12/13/uruguay/primera-division/liverpool-futbol-club/club-atletico-penarol/4277968/
+}}
+{{Partido
+|competición=Final - vuelta
+|fecha=16 de diciembre
+|hora=19:00 ([[UTC-03:00|UTC-3]])
+|local=[[Club Atlético Peñarol|Peñarol]] [[Archivo:Escudo-club-atletico-penarol.png|11px]]
+|resultado=0:1''' (0:1)
+|golesvisita=[[Rubén Bentancourt|Bentancourt]] {{gol|25}} 
+|visita='''[[Archivo:Escudo-Liverpool.png|11px]] [[Liverpool Fútbol Club|Liverpool]]
+|estadio=[[Estadio Campeón del Siglo]]
+|ciudad=[[Montevideo]]
+|árbitro=[[Andrés Matonte]]
+|var=[[Leodán González]]
+|reporte=https://el.soccerway.com/matches/2023/12/16/uruguay/primera-division/club-atletico-penarol/liverpool-futbol-club/4277969/
+}}
+<br />
+{{clear}}
+{| cellspacing=0 width=100%
+|-
+|align="center" |[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=50px}}
+|-
+| align="center" |'''Campeón Uruguayo 2023'''<br>'''[[Archivo:Escudo-Liverpool.png|60px]]<br />[[Liverpool Fútbol Club|Liverpool]]<br />{{ord|1.|°}} título'''
+|}
+
+== Goleadores ==
+{| class="wikitable sortable" border="1" style="font-size:95%;" width="45%"
+!Jugador
+!Club
+![[Archivo:Soccerball_shade.svg|15x15px|Goles]]
+!PJ
+!{{Abreviatura|GPP|Goles por partido}}
+|- style="background: #d0e7ff;
+|{{bandera|Uruguay}} '''[[Juan Ignacio Ramírez]]'''
+|'''{{AUF|Nacional}}'''
+|<center>'''19
+|<center>'''34
+|<center>'''{{#expr: 19/34 round 2}}
+|-
+|{{bandera|Uruguay}} [[Matías Arezo]]
+|{{AUF|Peñarol}}
+|<center>18
+|<center>33
+|<center>{{#expr: 18/33 round 2}}
+|-
+|{{bandera|Nigeria}} [[Osinachi Ebere]]
+|{{AUF|Plaza Colonia}}
+|<center>17
+|<center>35
+|<center>{{#expr: 17/35 round 2}}
+|-
+|{{bandera|Uruguay}} [[Rubén Bentancourt]]
+|{{AUF|Liverpool}}
+|<center>13
+|<center>24
+|<center>0.54
+|-
+|{{bandera|Uruguay}} [[Matías Arezo]]
+|{{AUF|Peñarol}}
+|<center>12
+|<center>18
+|<center>0.67
+|}
+
+== Premios AUF ==
+La [[Asociación Uruguaya de Fútbol|AUF]], con el apoyo de la [[Mutual Uruguaya de Futbolistas Profesionales]], premia a los mejores jugadores, técnicos y árbitros del torneo. El Equipo Técnico de análisis para designar las premiaciones estuvo integrado por Eduardo Arismendi, Gustavo Bañales, Luciano Cafú Barbosa, Pablo Fandiño, Ernesto Filippi, [[Jorge Giordano]], [[Richard Pellejero]], [[Gregorio Pérez]], [[Ignacio Risso]], [[Rodrigo Romano]] y [[Jorge Seré]].
+
+=== Premios mensuales ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Mes
+! Jugador del Mes
+! Joven Talento sub-21
+! Mejor Gol del Mes
+! Mejor atajada
+! Fechas
+! Referencia
+|-
+| Febrero de 2023
+| {{bandera|URU}} '''[[Matías Arezo]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Santiago Homenchenko]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''Matías Alfonso'''<br>{{AUF|River Plate}}
+| {{bandera|URU}} '''[[Emiliano Denis|Darío Denis]]'''<br>{{AUF|Cerro}}
+| 1-4 Apertura
+|[https://auf.org.uy/se-definieron-los-premios-auf-de-febrero-y-marzo-2023/ AUF]
+|-
+|Marzo de 2023
+|{{bandera|URU}} '''[[Guillermo May]]'''<br>{{AUF|Danubio}}
+|{{bandera|URU}} '''[[Andrés Ferrari]]'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|NGA}} '''[[Osinachi Ebere]]'''<br>{{AUF|Plaza Colonia}}
+|{{bandera|URU}} '''Fabrizio Correa'''<br>{{AUF|River Plate}}
+|5-8 Apertura
+|[https://auf.org.uy/se-definieron-los-premios-auf-de-febrero-y-marzo-2023/ AUF]
+|-
+|Abril de 2023
+|{{bandera|URU}} '''[[Abel Hernández (futbolista)|Abel Hernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Cristian Olivera Ibarra|Cristian Olivera]]'''<br>{{AUF|Boston River}}
+|{{bandera|URU}} '''[[Abel Hernández (futbolista)|Abel Hernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''Juan González'''<br>{{AUF|Boston River}}
+|9-13 Apertura
+|[https://auf.org.uy/se-definieron-los-premios-auf-de-abril-2023/ AUF]
+|-
+|Mayo / Junio de 2023
+|{{bandera|URU}} '''[[Rubén Bentancourt]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Faustino Barone]]'''<br>{{AUF|River Plate}}
+|{{bandera|URU}} '''[[Rubén Bentancourt]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Mauro Silveira]]'''<br>{{AUF|Wanderers}}
+|13-15 Apertura, 1-3 Intermedio
+|[https://www.instagram.com/p/Cu47Gk4gkBy/ AUF]
+|-
+|Julio de 2023
+|{{bandera|URU}} '''[[Abel Hernández (futbolista)|Abel Hernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Anderson Duarte]]'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|URU}} '''[[Yonathan Rodríguez|Yonatan Rodríguez]]<br>'''{{AUF|Nacional}}
+|{{bandera|URU}} '''[[Rodrigo Formento]]'''<br>{{AUF|River Plate}}
+|4-7 Intermedio
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-julio-2023/ AUF]
+|-
+|Agosto / Septiembre de 2023
+|{{bandera|URU}} '''[[Matías Arezo]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''Maximiliano Juambeltz'''<br>{{AUF|Fénix}}
+|{{bandera|URU}} '''Tomás Fernández'''<br>{{AUF|Deportivo Maldonado}}
+|{{bandera|URU}} '''[[Andrés Mehring]]'''<br>{{AUF|Fénix}}
+|1-3 Clausura
+|[https://www.instagram.com/p/Czy_GuNA-NE/ AUF]
+|-
+|Octubre de 2023
+|{{bandera|URU}} '''[[Sebastián Javier Rodríguez|Sebastián Rodríguez]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Nicolás Siri]]'''<br>{{AUF|Montevideo City Torque}}
+|{{bandera|PER}} '''[[Alfonso Barco]]'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|URU}} '''[[Gastón Guruceaga]]'''<br>{{AUF|Montevideo City Torque}}
+|4-7 Clausura
+|[https://www.instagram.com/p/CzzDDxMpa9k/ AUF]
+|-
+|Noviembre / Diciembre de 2023
+|{{bandera|URU}} '''[[Thiago Vecino]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Luciano Rodríguez]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Luciano Rodríguez]]'''<br>{{AUF|Liverpool}}
+|{{bandera|URU}} '''[[Sebastián Britos]]'''<br>{{AUF|Liverpool}}
+|8-15 Clausura, Finales
+|[https://auf.org.uy/se-definieron-los-premios-auf-de-noviembre-diciembre-2023/ AUF]
+|}
+
+=== Premios Anuales ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Premio
+! Ganador
+|-
+|Mejor Jugador
+| {{bandera|URU}} '''[[Federico Pereira]]'''<br>{{AUF|Liverpool}}
+|-
+|Joven Talento
+| {{bandera|URU}} '''[[Luciano Rodríguez]]'''<br>{{AUF|Liverpool}}
+|-
+|Mejor Director Técnico
+| {{bandera|URU}} '''[[Jorge Bava]]'''<br>{{AUF|Liverpool}}
+|-
+|Mejor Debutante
+|{{bandera|URU}} '''[[Mateo Antoni]]'''<br>{{AUF|Liverpool}}
+|-
+|Jugador del Público
+|{{bandera|URU}} '''[[Matías Arezo]]'''<br>{{AUF|Peñarol}}
+|-
+|Atajada del Año
+|{{bandera|URU}} '''[[Sebastián Britos]]'''<br>{{AUF|Liverpool}}
+|-
+|Gol del Año
+|{{bandera|URU}} '''[[Abel Hernández (futbolista)|Abel Hernández]]'''<br>{{AUF|Peñarol}}
+|-
+|Fair Play
+|<br>{{AUF|Deportivo Maldonado}}
+|-
+|Jugador con más minutos
+|{{bandera|URU}} '''[[Mauro Silveira]]'''<br>{{AUF|Montevideo Wanderers}} 
+|-
+|Valla Menos Vencida
+|{{bandera|URU}} '''[[Matías Dufour]]'''
+{{bandera|URU}} '''Nicolás Rossi'''<br>{{AUF|Defensor Sporting}} 
+|-
+|Goleador
+|{{bandera|URU}} '''[[Juan Ignacio Ramírez]]'''<br>{{AUF|Nacional}} 
+|}
+
+=== 11 ideal ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Posición
+! Jugadores
+|-
+|[[Golero]]
+| {{bandera|URU}} '''[[Sebastián Britos]]'''<br>{{AUF|Liverpool}}
+|- 
+|[[Defensa (futbol)|Defensa]]
+| {{bandera|PAR}} '''[[Miguel Samudio]]'''<br>{{AUF|Liverpool}}<br />{{bandera|URU}} '''[[Juan Izquierdo Viana|Juan Izquierdo]]'''<br>{{AUF|Liverpool}}<br />{{bandera|URU}} '''[[Federico Pereira]]'''<br>{{AUF|Liverpool}}<br />{{bandera|URU}} '''[[Juan Pintado]]'''<br>{{AUF|Defensor Sporting}}
+|- 
+|[[Mediocampista]]
+| {{bandera|URU}} '''[[Sebastián Javier Rodríguez|Sebastián Rodríguez]]'''<br>{{AUF|Peñarol}}<br />{{bandera|URU}} '''[[Alan Medina Silva|Alan Medina]]'''<br>{{AUF|Liverpool}}<br />{{bandera|ARG}} '''[[Marcelo Meli]]'''<br>{{AUF|Liverpool}} 
+|-
+|[[Delantero]]
+| {{bandera|URU}} '''[[Matías Arezo]]'''<br>{{AUF|Peñarol}}<br />{{bandera|URU}} '''[[Juan Ignacio Ramírez]]'''<br>{{AUF|Nacional}}<br />{{bandera|URU}} '''[[Luciano Rodríguez]]'''<br>{{AUF|Liverpool}} 
+|-
+|Suplentes
+| {{bandera|URU}} '''[[Mauro Goicoechea]]'''<br>{{AUF|Danubio}}<br />{{bandera|URU}} '''[[Mateo Antoni]]'''<br />{{AUF|Liverpool}}<br />{{bandera|URU}} '''[[Mauro Brasil]]'''<br>{{AUF|Cerro Largo}}<br />{{bandera|URU}} '''[[Nicolás Fonseca]]'''<br>{{AUF|Montevideo Wanderers}}<br />{{bandera|URU}} '''[[Tiago Palacios]]'''<br />{{AUF|Montevideo City Torque}}<br />{{bandera|URU}} '''[[Rubén Bentancourt]]'''<br>{{AUF|Liverpool}}<br />{{bandera|URU}} '''[[Thiago Vecino]]'''<br>{{AUF|Liverpool}}
+|}
+
+== Récords ==
+* '''Primer gol de la temporada''': [[Emiliano Gómez]] de {{AUF|Boston River}} vs. {{AUF|Racing}} <small>({{fecha|4|2|2023}})</small>
+* '''Último gol de la temporada''': [[Rubén Bentancourt]] de {{AUF|Liverpool}} vs. {{AUF|Peñarol}} <small>(16 de diciembre de {{fecha|||2023}})</small>
+* '''Mayor número de goles marcados en un partido''': '''7 goles''':
+
+{{AUF|La Luz}} '''3 – 4''' {{AUF|Peñarol}} <small>({{fecha|13|2|2023}})</small>
+
+*'''Mayor victoria local''':
+
+{{AUF|Danubio}} '''5 – 0''' {{AUF|Plaza Colonia}} <small>({{fecha|26|2|2023}})</small>
+
+* '''Mayor victoria visitante''':
+
+{{AUF|River Plate}} '''0 – 4''' {{AUF|Defensor Sporting}} <small>({{fecha|30|4|2023}})</small>
+
+{{AUF|Montevideo City Torque}} '''0 – 4''' {{AUF|Nacional}} <small>({{fecha|14|5|2023}})</small>
+* '''Mayor racha de victorias consecutivas''': {{AUF|Liverpool}} '''(6 partidos)'''
+* '''Mayor racha de partidos sin perder''': {{AUF|Defensor Sporting}} '''(10 partidos)'''
+* '''Mayor racha de partidos sin ganar''': {{AUF|Plaza Colonia}} '''(14 partidos)'''
+* '''Mayor racha de derrotas consecutivas''': {{AUF|La Luz}} '''(5 partidos)'''
+
+== Resumen de la temporada 2023 ==
+{| class="wikitable"
+!Competición
+!Campeón
+!Subcampeón
+|-
+|[[Supercopa Uruguaya 2023|Supercopa Uruguaya]]
+|'''{{AUF|Liverpool}}''' (2)
+|{{AUF|Nacional}}
+|-
+|[[Torneo Apertura 2023 (Uruguay)|Torneo Apertura]]
+|'''{{AUF|Peñarol}}''' (6)
+|{{AUF|Nacional}}
+|-
+|[[Torneo Intermedio 2023|Torneo Intermedio]]
+|'''{{AUF|Liverpool}}''' (2)
+|{{AUF|Defensor Sporting}}
+|-
+|[[Torneo Clausura 2023 (Uruguay)|Torneo Clausura]]
+|'''{{AUF|Liverpool}}''' (2)
+|{{AUF|Peñarol}}
+|-
+|[[Primera División de Uruguay|Campeonato Uruguayo]]
+|'''{{AUF|Liverpool}}''' '''(1)'''
+|{{AUF|Peñarol}}
+|-
+|[[Copa AUF Uruguay 2023|Copa Uruguay]]
+|'''{{AUF|Defensor Sporting}}''' (2)
+|{{AUF|Montevideo City}}
+|}
+
+=== Clasificados a la [[Copa Libertadores 2024]] ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Escudo-Liverpool.png|60x60px]]
+| width="10%" |[[Archivo:Escudo del Club Atlético Peñarol.svg|60x60px]]
+| width="10%" | [[Archivo:Club Nacional de Football logo (2012–2018).svg|60x60px]]
+| width="10%" |[[Archivo:Logo Defensor Sporting Club.png|68x68px]]
+|- align="center"
+![[Liverpool Fútbol Club|Liverpool]]
+![[Club Atlético Peñarol|Peñarol]]
+![[Club Nacional de Football|Nacional]]
+![[Defensor Sporting Club|Defensor Sporting]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+=== Clasificados a la [[Copa Sudamericana 2024]] ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Escudo_del_Montevideo_Wanderers_Futbol_Club.png|60x60px]]
+| width="10%" |[[Archivo:Racing_Club_Escudo.png|60x60px]]
+| width="10%" |[[Archivo:Cerro Largo 2020.png|65x65px]]
+| width="10%" |[[Archivo:Danubio Futbol Club.png|63x63px]]
+|- align="center"
+![[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+![[Racing Club de Montevideo|Racing]]
+![[Cerro Largo Fútbol Club|Cerro Largo]]
+![[Danubio Fútbol Club|Danubio]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2023]] ''(segunda categoría)''
+* [[Campeonato Uruguayo de Primera División Amateur 2023]] (''tercera categoría)''
+* [[Campeonato Uruguayo de Divisional D 2023]] ''(cuarta categoría)''
+* [[Copa AUF Uruguay 2023|Copa Uruguay 2023]]
+
+== Referencias ==
+{{listaref}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2022|2022]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2023'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2024|2024]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Campeonato Uruguayo 2023]]

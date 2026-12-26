@@ -1,0 +1,931 @@
+{{Ficha de campeonato
+| nombre        = Campeonato Uruguayo<br> 2019
+| imagen        = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_tamaño = 200x200px
+| imagen_pie    = ''100 años de Racing Club de Montevideo''
+| deporte       = Fútbol
+| ubicación     = {{Bandera2|URU}}
+| fecha         = 16 de febrero de 2019 <br> 15 de diciembre de 2019
+| edición       = CXVI
+| participantes = 16 equipos
+| primero       = '''{{AUF|Nacional}}'''
+| segundo       = {{AUF|Peñarol}} 
+| tercero       = {{AUF|Cerro Largo}}
+| cuarto        = {{AUF|Progreso}}
+| est_nombre1   = Máximo Goleador
+| est1          = {{bandera|URU|tamaño=15px}} [[Juan Ignacio Ramírez]]<br /> {{AUF|Liverpool}}<br />(24 goles)
+| est_nombre2   = Valla menos vencida
+| est2          = {{bandera|URU|tamaño=15px}} [[Kevin Dawson]]<br />{{bandera|URU|tamaño=15px}} [[Thiago Cardozo]]<br />{{AUF|Peñarol}}<br />(28 goles recibidos)
+| est_nombre3   = Premio Fair Play
+| est3          = {{AUF|Racing}}<br /> {{AUF|Peñarol}}<br />{{AUF|Defensor Sporting}}
+| est_nombre4   = Mejor jugador 
+| est4          = {{bandera|URU|tamaño=15px}} [[Matías Viña]]<br />({{AUF|Nacional}})
+| est_nombre5   = Joven Talento 
+| est5          = {{Bandera|URU}} [[Nicolás Acevedo]]<br />({{AUF|Liverpool}})
+| est_nombre6   = Jugador del público 
+| est6  = {{bandera|URU|tamaño=15px}} [[Facundo Pellistri]]<br>({{AUF|Peñarol}})
+| est_nombre7   = Máximo asistente
+| est7          = {{bandera|URU|tamaño=15px}} [[Santiago Rodríguez Molina|Santiago Rodríguez]]<br />({{AUF|Nacional}})<br />(10 asistencias)| goles         = 804 goles (2,69 por partido)
+| ascendidos    = {{AUF|Cerro Largo}}<br>{{AUF|Juventud}}<br>{{AUF|Plaza Colonia}}
+| descendidos   = {{AUF|Torque}}<br>{{AUF|Atenas}}<br>{{AUF|El Tanque Sisley}}
+| anterior      = [[Campeonato Uruguayo de Primera División 2018|Campeonato Uruguayo<br>2018]]
+| siguiente     = [[Campeonato Uruguayo de Primera División 2020|Campeonato Uruguayo<br>2020]]
+}}
+
+El '''[[Primera División de Uruguay|Campeonato Uruguayo]] 2019''' fue el '''116.°''' torneo de primera división del [[Fútbol en Uruguay|fútbol uruguayo]] organizado por la [[Asociación Uruguaya de Fútbol|AUF]], correspondiente al año 2019. El torneo fue nombrado '''100 Años de Racing Club de Montevideo'''. [[Club Nacional de Football|Nacional]] se proclamó campeón uruguayo luego de vencer a [[Club Atlético Peñarol|Peñarol]] en la semifinal, sin necesidad de disputarse una final dado que también ganó la Tabla Anual.
+
+== Sistema de disputa ==
+El sistema consiste en un Torneo Apertura hasta mitad de año, un Torneo Intermedio y un Torneo Clausura para finalizar. Tanto el Apertura como el Clausura se juegan con 16 equipos en 15 fechas [[Sistema de todos contra todos|todos contra todos]]. Por otro lado, el Intermedio es una competición dividida en dos series, ambas de 8 equipos, determinados por su ubicación en la tabla del Torneo Apertura: si el equipo acabó en una posición impar pertenece a una serie, y si resultó en una par, a la otra. El formato también es todos contra todos en 7 fechas, los ganadores de cada serie juegan un partido para determinar al campeón del Torneo Intermedio. Cada torneo mencionado suma puntos para la tabla anual.
+
+Para determinar el campeón uruguayo de la temporada, se juega una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual.
+
+El equipo que se corone campeón del [[Torneo Intermedio]] se enfrentará al ganador del Campeonato Uruguayo, en la [[Supercopa Uruguaya]]. En caso de que un club gane ambas competiciones, su rival será el finalista del Intermedio. Es un partido único que se jugará una semana antes de que comience la temporada siguiente.<ref name="aprobado">{{cita web|título=Aprobado: A partir de 2017 el Uruguayo irá desde enero a diciembre; crearon Torneo Intermedio y la Supercopa|url=http://www.tenfield.com.uy/aprobado-a-partir-de-2017-el-uruguayo-ira-desde-enero-a-diciembre-crearon-torneo-intermedio-y-la-supercopa/|editorial=Tenfield|fecha=28 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref>
+
+En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+*A) El campeón del Campeonato Uruguayo, clasificará con el N.º 1 a la Copa Libertadores inmediata siguiente.
+
+*B) El Vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará con el N.º 2 a la Copa Libertadores inmediata siguiente.
+
+*C) El mejor ubicado en la Tabla Anual de la Temporada, excluyendo al Campeón y al Vicecampeón, clasificará con el N.º 3 a la fase previa de la Copa Libertadores inmediata siguiente. De contemplarse otro cupo para la AUF, el club N.º 4 a disputar la fase previa de la Copa Libertadores, será el siguiente en la clasificación de la Tabla Anual. (literal G).
+
+*D) El campeón del Torneo Intermedio clasificará con el N.º 1 a la Copa Sudamericana inmediata siguiente, salvo que hubiere clasificado a la Copa Libertadores. De verificarse esta última alternativa, el N.º 1 de la Sudamericana será el clasificado según el literal E).
+
+*E) El campeón del Torneo Apertura o Clausura, que no hubiere resultado Campeón o Vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará con el N.º 2 a la Copa Sudamericana inmediata siguiente, salvo que se verifique la alternativa prevista en el literal D) in fine y se ubique como cupo N.º 1).
+
+*F) Los clubes no contemplados en los literales precedentes que obtengan la mejor ubicación en la Tabla Anual, clasificarán a la Copa Sudamericana inmediata siguiente, con los números correspondientes al orden deportivo determinado por la Tabla Anual, completando los 4 cupos definitivos a dicho Torneo.
+
+*G) En el caso de que la Conmebol amplíe de forma permanente o de manera transitoria el cupo de clubes de AUF a disputar cualquiera de los Torneos internacionales que organiza, la clasificación a los mismos emanará de la tabla anual de la temporada respectiva, de acuerdo a los criterios deportivos previamente establecidos supra, para las Copas Libertadores y Sudamericana, aplicando los corrimientos respectivos.<ref>{{cita web|título=AUF: Asamblea aprobó nuevo formato de campeonato y calendario para 2017|url=http://www.futbol.com.uy/auc.aspx?282348|editorial=Fútbol.com.uy|fecha=28 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Un ajuste de fútbol: la AUF tendrá un calendario reforzado|url=http://www.ovaciondigital.com.uy/futbol/auf-calendario-campeonato-uruguayo.html|editorial=Ovación|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Se aprobó nuevo formato de Campeonato Uruguayo|url=http://www.lr21.com.uy/deportes/1251116-nuevo-formato-campeonato-uruguayo-2017|editorial=LaRed 21|fecha=29 de agosto de 2015|fechaacceso=2 de enero de 2019}}</ref><ref>{{cita web|título=Régimen de disputa de los torneos oficiales - vigente desde el 2018|url=https://www.auf.org.uy/download.php?archivo=Contenidos/15488/R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&nombre=R%E9gimen%20de%20disputa%20Torneos%20Oficiales%20vigente.pdf&tipo=application/pdf|editorial=AUF|fechaacceso=1 de setiembre de 2019}}</ref>
+
+== Equipos participantes ==
+{{VT|Anexo:Equipos participantes de la Primera División de Uruguay}}
+
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos de la [[Campeonato Uruguayo de Primera División 2018|Primera División de Uruguay 2018]] y tres ascendidos desde la [[Campeonato Uruguayo de Segunda División 2018|Segunda División de Uruguay 2018]].
+
+{|width=100%
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Ascendidos a Primera División 2019'''
+|- align=center
+! '''Club'''
+! '''Ascendido como'''
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Cerro Largo}}
+| align=center | Campeón [[Campeonato Uruguayo de Segunda División 2018|Segunda División 2018]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Juventud}}
+| align=center | Subcampeón [[Campeonato Uruguayo de Segunda División 2018|Segunda División 2018]]
+|- align=left
+|[[Archivo:Green_Arrow_Up.svg|12x12px]]     {{AUF|Plaza Colonia}}
+| align=center | 3° [[Campeonato Uruguayo de Segunda División 2018|Segunda División 2018]]
+|}
+|valign=top width=50%|
+{| class="wikitable" align=center cellpadding="2" cellspacing="0" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;" width=90%
+|+ '''Descendidos a [[Campeonato Uruguayo de Segunda División 2019|Segunda División 2019]]'''
+|- align=center
+! '''Club'''
+! '''Descendido como'''
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Torque}}
+| align=center | 14° [[Campeonato Uruguayo de Primera División 2018#Tabla del descenso|Tabla del descenso 2018]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|Atenas}}
+| align=center | 15° [[Campeonato Uruguayo de Primera División 2018#Tabla del descenso|Tabla del descenso 2018]]
+|- align=left
+|[[Archivo:Red_Arrow_Down.svg|12x12px]]     {{AUF|El Tanque Sisley}}
+| align=center | 16° [[Campeonato Uruguayo de Primera División 2018#Tabla del descenso|Tabla del descenso 2018]]
+|}
+|}
+
+=== Información de equipos ===
+Datos hasta antes del inicio del torneo. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]], [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas. Las fechas de fundación de los equipos son las declaradas por los propios clubes implicados.
+
+{| class="wikitable" style="font-size:82%" width="100%" border="1"
+!'''Equipo'''
+!'''Ciudad'''
+!'''Estadio'''
+!'''Capacidad'''
+!'''Fundación'''
+!'''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temporadas]]'''
+!'''Temp. Consecutivas'''
+!'''Títulos'''
+!'''Subtítulos'''
+!'''[[Campeonato Uruguayo de Primera División 2018|2018]]'''
+|-
+|'''{{AUF|Peñarol}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40 005<ref>{{Cita web |url=http://www.estadiocap.com.uy/uc_estadio_2623_1.html |título=Estadiocap.com.uy |fechaacceso=2 de enero de 2019 |fechaarchivo=4 de febrero de 2016 |urlarchivo=https://web.archive.org/web/20160204034142/http://www.estadiocap.com.uy/uc_estadio_2623_1.html |deadurl=yes }}</ref>
+|28 de septiembre de 1891{{refn|group=nota|name=curcc|La fecha de fundación es cuestionada desde 1941, cuando Peñarol festejó su cincuentenario, a partir de editoriales publicadas en el diario El País sosteniendo que CURCC y Peñarol fueron instituciones distintas, y que por lo tanto la fecha de fundación sería el 13 de diciembre de 1913. Esto ha dado origen a la [[Decanato en el fútbol uruguayo|discusión del decanato]].<ref name="futbol_1">{{Cita web |url=http://www.futbol.com.uy/notdeportes_93150_1.html |título=Una discusión que florece en cada primavera |editor=[http://www.futbol.com.uy/homedeporte_94_1.html futbol.com.uy] |fecha=29 de septiembre de 2009 |fechaacceso=20 de mayo de 2013}}</ref>}}
+| align="center" |113<ref group="n" name="Peñarol+CURCC">Incluye datos del [[Central Uruguay Railway Cricket Club|CURCC]]. Véase [[Decanato en el fútbol uruguayo]].</ref>
+| align="center" |90
+| align="center" |50<ref group="n" name="Peñarol+CURCC" />
+| align="center" |40<ref group="n" name="Peñarol+CURCC" />
+| align="center" |1°
+|-
+|'''{{AUF|Nacional}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |34 000<ref>{{cita web|url=https://www.elobservador.com.uy/nota/con-brillo-propio-2018930203625|título=El Gran Parque Central, más amplio y con brillo propio|fechaacceso=1 de octubre de 2018|autor=Referi|cita="Con una inversión de entre USS 25 y USS 30 millones, la capacidad del Parque creció a casi 34 mil personas 9 (...) Se podría llegar a 34 mil, pero no era posible porque la capacidad de la Scarone es de 4 mil y se le dieron 3 mil entradas a San Lorenzo, de las que vendieron entre 1.5000 y 1.600, por eso no se llegó a la capacidad máxima"}}</ref>
+|14 de mayo de 1899
+| align="center" |114
+| align="center" |114
+| align="center" |46
+| align="center" |44
+| align="center" |2°
+|-
+|'''{{AUF|Danubio}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|María Mincheff de Lazaroff]]
+| align="center" |18 000<ref>{{cita web|url=http://es.fifa.com/classicfootball/clubs/club=1882533/index.html|título=Danubio FC, auténtica cantera charrúa|fechaacceso=22 de julio de 2013|editorial=FIFA.com|cita=|fechaarchivo=1 de octubre de 2013|urlarchivo=https://web.archive.org/web/20131001192003/http://es.fifa.com/classicfootball/clubs/club=1882533/index.html|deadurl=yes}}</ref>
+|1 de marzo de 1932
+| align="center" |69
+| align="center" |49
+| align="center" |4
+| align="center" |3
+| align="center" |3°
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16 000<ref>{{cita web|url=http://www.defensorsporting.com.uy/home/1976_2.php|título=Copia archivada|fechaacceso=2 de enero de 2019|fechaarchivo=16 de enero de 2014|urlarchivo=https://web.archive.org/web/20140116123157/http://www.defensorsporting.com.uy/home/1976_2.php|deadurl=yes}}</ref>
+|15 de marzo de 1913
+| align="center" |92
+| align="center" |54
+| align="center" |4
+| align="center" |8
+| align="center" |4°
+|-
+|'''{{AUF|Cerro}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+| align="center" |25 000<ref>{{Cita web|url=http://www.estadios.org/uruguay/7926/estadio-luis-troccoli/|título=Estadio Luis Tróccoli|editor=[http://www.estadios.org/ Estadios.org]|fechaacceso=22 de julio de 2013|urlarchivo=https://web.archive.org/web/20131104111749/http://www.estadios.org/uruguay/7926/estadio-luis-troccoli/|fechaarchivo=4 de noviembre de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.transfermarkt.co.uk/es/ca-cerro/stadion/verein_14806.html|título=CA Cerro|editor=[http://www.transfermarkt.co.uk/ Transfermarkt]|fechaacceso=19 de junio de 2013|urlarchivo=https://web.archive.org/web/20131104055012/http://www.transfermarkt.co.uk/es/ca-cerro/stadion/verein_14806.html|fechaarchivo=4 de noviembre de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://municipioa.montevideo.gub.uy/node/173|título=Estadio Luis Troccoli|editor=[http://municipioa.montevideo.gub.uy municipioa.montevideo.gub.uy]|fechaacceso=22 de julio de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.tvtrip.es/Estadio+15-info/Luis-Tr%C3%B3ccoli+u1KKMK|título=Luis Tróccoli (Uruguay)|editor=[http://www.tvtrip.es/ TVtrip]|fechaacceso=19 de junio de 2013}}</ref>
+|1 de diciembre de 1922
+| align="center" |73
+| align="center" |12
+| align="center" |—
+| align="center" |1
+| align="center" |5°
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Alfredo Víctor Viera|Parque Alfredo Víctor Viera]]
+| align="center" |15 000<ref>{{Cita web|url=http://www.mwfc.com.uy/data/parque-viera.php|título=Estadio "Parque Alfredo Víctor Viera"|editor=[http://www.mwfc.com.uy Montevideo Wanderers Fútbol Club]|fechaacceso=22 de julio de 2013|fechaarchivo=30 de abril de 2013|urlarchivo=https://web.archive.org/web/20130430065126/http://www.mwfc.com.uy/data/parque-viera.php|deadurl=yes}}</ref>
+|15 de agosto de 1902
+| align="center" |102
+| align="center" |19
+| align="center" |3
+| align="center" |8
+| align="center" |6°
+|-
+|'''{{AUF|River Plate}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Omar Saroldi]]
+| align="center" |5.165
+|11 de mayo de 1932
+| align="center" |70
+| align="center" |15
+| align="center" |—
+| align="center" |1
+| align="center" |7°
+|-
+|'''{{AUF|Liverpool}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Belvedere|Belvedere]]
+| align="center" |8 384<ref>{{Cita web|url=http://www.liverpoolfc.com.uy/institucional-estadio-belvedere.php|título=Estadio Belvedere|editor=[http://www.liverpoolfc.com.uy Liverpool Fútbol Club]|fechaacceso=22 de julio de 2013}}</ref>
+|15 de febrero de 1915
+| align="center" |77
+| align="center" |4
+| align="center" |—
+| align="center" |—
+| align="center" |8°
+|-
+|'''{{AUF|Progreso}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Abraham Paladino|Abraham Paladino]]
+| align="center" |5 400
+|30 de abril de 1917
+| align="center" |22
+| align="center" |2
+| align="center" |1
+| align="center" |—
+| align="center" |9°
+|-
+|'''{{AUF|Racing}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+| align="center" |8 500
+|6 de abril de 1919
+| align="center" |53
+| align="center" |11
+| align="center" |—
+| align="center" |—
+| align="center" |10°
+|-
+|'''{{AUF|Fénix}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+| align="center" |5 500
+|7 de julio de 1916
+| align="center" |37
+| align="center" |10
+| align="center" |—
+| align="center" |—
+| align="center" |11°
+|-
+|'''{{AUF|Boston River}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]<ref group="n">De propiedad de la Intendencia de Florida</ref>
+| align="center" |7 000
+|20 de febrero de 1939
+| align="center" |3
+| align="center" |3
+| align="center" |—
+| align="center" |—
+| align="center" |12°
+|-
+|'''{{AUF|Rampla Juniors}}'''
+|[[Archivo:Montevideo Department Coat of Arms.svg|15x15px]] [[Montevideo]]
+|[[Estadio Olímpico de Montevideo|Olímpico]]
+| align="center" |6 000<ref>{{Cita web |url=http://www.ramplajuniors.com/estadio-ol%C3%ADmpico |título=Rampla Juniors Oficial - Estadio Olímpico |fechaacceso=17 de mayo de 2019 |fechaarchivo=23 de enero de 2010 |urlarchivo=https://web.archive.org/web/20100123201601/http://www.ramplajuniors.com/estadio-ol%C3%ADmpico |deadurl=yes }}</ref>
+|7 de enero de 1914
+| align="center" |70
+| align="center" |3
+| align="center" |1
+| align="center" |5
+| align="center" |13°
+|-
+|'''{{AUF|Juventud}}'''
+|[[Archivo:Coat of arms of Canelones Department.png|11x11px]] [[Las Piedras (Uruguay)|Las Piedras]]
+|[[Estadio Parque Artigas (Las Piedras)|Parque Artigas]]<ref group="n">De propiedad de la Intendencia de Canelones</ref>
+| align="center" |12 000<ref>{{Cita web|url=http://www.worldstadiums.com/south_america/countries/uruguay.shtml|título=World Stadiums - Stadiums in Uruguay|fechaacceso=2 de enero de 2019}}</ref>
+|24 de diciembre de 1935
+| align="center" |12
+| align="center" |1
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Cerro Largo}}'''
+|[[Archivo:Coat of arms of Cerro Largo Department.png|14x14px]] [[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Ubilla]]<ref group="n">De propiedad de la Intendencia de Cerro Largo</ref>
+| align="center" |10 000<ref>{{Cita web|url=http://www.agesor.com.uy/noticia.php?id=4247|título=El esplendor del Estadio Ubilla|fechaacceso=2 de enero de 2019|apellido=|editorial=AGESOR}}</ref>
+|19 de noviembre de 2002
+| align="center" |5
+| align="center" |1
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''{{AUF|Plaza Colonia}}'''
+|[[Archivo:Coat of arms of Colonia Department.svg|13x13px]] [[Colonia del Sacramento]]
+|[[Parque Cincuentenario|Juan Gaspar Prandi]]<ref group="n">De propiedad de la Intendencia de Colonia</ref>
+| align="center" |6 000<ref>{{Cita web|url=https://listas.20minutos.es/deportes/mejores-estadios-de-uruguay-411415/|título=Mejores Estadios de Uruguay|fechaacceso=2 de enero de 2019|fecha=}}</ref>
+|22 de abril de 1917
+| align="center" |9
+| align="center" |''1''
+| align="center" |—
+| align="center" |—
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|}
+
+=== Entrenadores actuales ===
+{| class="sortable" border=1 width=50% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 85%; text-align: center;"
+|- style="background:#DDDDDD; color:black"
+!Equipo
+!Entrenador
+|-
+| [[Club Atlético Boston River|Boston River]] || {{bandera|tamaño=15px|Uruguay}} [[Martín Adrián García|Martín "Tato" García]]
+|-
+| [[Club Atlético Cerro|Cerro]] || {{bandera|Uruguay|tamaño=15px}} [[ Julio César Antúnez]] 
+|-
+| [[Cerro Largo Fútbol Club|Cerro Largo]] || {{bandera|tamaño=15px|Uruguay}} [[Danielo Núñez]]
+|-
+| [[Danubio Fútbol Club|Danubio]] || {{bandera|Uruguay|tamaño=15px}} [[Mauricio Larriera]] 
+|-
+| [[Defensor Sporting Club|Defensor Sporting]] || {{bandera|tamaño=15px|Uruguay}} [[Ignacio Risso]]
+|-
+| [[Centro Atlético Fénix|Fénix]] ||{{bandera|tamaño=15px|Uruguay}} [[Juan Ramón Carrasco]]
+|-
+| [[Club Atlético Juventud de Las Piedras|Juventud]] || {{bandera|tamaño=15px|Uruguay}} [[Pablo Tiscornia]]
+|-
+| [[Liverpool Fútbol Club|Liverpool]] || {{bandera|tamaño=15px|Uruguay}} [[Paulo Pezzolano]]
+|-
+| [[Club Nacional de Football|Nacional]] || {{bandera|tamaño=15px|Uruguay}} [[Gustavo Munúa]]
+|-
+| [[Club Atlético Peñarol|Peñarol]] || {{bandera|tamaño=15px|Uruguay}} [[Diego Forlán]]
+|-
+| [[Club Plaza Colonia de Deportes|Plaza Colonia]] ||{{bandera|Uruguay|tamaño=15px}} [[Matías Rosa]]
+|-
+| [[Club Atlético Progreso|Progreso]] || {{bandera|tamaño=15px|Uruguay}} [[Leonel Rocco]]
+|-
+| [[Racing Club de Montevideo|Racing]] || {{bandera|tamaño=15px|Uruguay}} [[Eduardo Favaro]]
+|-
+| [[Rampla Juniors Fútbol Club|Rampla Juniors]] || {{bandera|tamaño=15px|Uruguay}} [[Eduardo Espinel]]
+|-
+| [[Club Atlético River Plate (Uruguay)|River Plate]] || {{bandera|tamaño=15px|Uruguay}} [[Jorge Fossati]]
+|-
+| [[Montevideo Wanderers Fútbol Club|Wanderers]] || {{bandera|tamaño=15px|Uruguay}} [[Alfredo Arias (entrenador)|Alfredo Arias]]
+|}
+
+==== Cambios de entrenadores ====
+{| class="sortable" border="1" width="50%" cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 85%; text-align: center;"
+|- style="background:#DDDDDD; color:black"
+!Equipo
+!Entrenador entrante
+!Entrenador saliente
+|-
+! colspan="3" |Entre el fin del Campeonato 2018 y el comienzo de este
+|-
+|[[Club Atlético Boston River|Boston River]]||{{bandera|tamaño=15px|Uruguay}} Gastón Machado ||{{bandera|tamaño=15px|Uruguay}} [[Alejandro Apud]]
+|-
+|[[Club Atlético Cerro|Cerro]]||{{bandera|Uruguay}} Jorge González ||{{bandera|tamaño=15px|Uruguay}} [[Fernando Correa]]
+|-
+|[[Danubio Fútbol Club|Danubio]]||{{bandera|Uruguay|tamaño=15px}} [[Marcelo Méndez Russo|Marcelo Méndez]]||{{bandera|tamaño=15px|Uruguay}} [[Pablo Peirano]]
+|-
+|[[Defensor Sporting Club|Defensor Sporting]]||{{bandera|tamaño=15px|Uruguay}} [[Jorge da Silva]]||{{bandera|tamaño=15px|Uruguay}} [[Eduardo Mario Acevedo|Eduardo Acevedo]]
+|-
+|[[Club Nacional de Football|Nacional]]||{{bandera|tamaño=15px|Argentina}} [[Eduardo Domínguez (entrenador)|Eduardo Domínguez]]||{{bandera|tamaño=15px|Uruguay}} [[Alexander Medina]]
+|-
+|[[Club Atlético Progreso|Progreso]]||{{bandera|tamaño=15px|Uruguay}} Leonel Rocco ||{{bandera|Uruguay|tamaño=15px}} [[Marcelo Méndez Russo|Marcelo Méndez]]
+|-
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]||{{bandera|tamaño=15px|Argentina}} [[Julio César Toresani|Julio C. Toresani]] ('''†''')||{{bandera|tamaño=15px|Uruguay}} [[Julio César Antúnez]]
+|-
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]||{{bandera|tamaño=15px|Uruguay}} [[Román Cuello]]||{{bandera|tamaño=15px|Uruguay}} [[Eduardo Espinel]]
+|-
+! colspan="3" |Luego de la fecha 2 del Apertura 2019
+|-
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|{{bandera|tamaño=15px|Uruguay}} Gastón de los Santos (''interino'')
+|{{bandera|tamaño=15px|Argentina}} [[Julio César Toresani]]
+|-
+! colspan="3" |Luego de la fecha 3 del Apertura 2019
+|-
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|{{bandera|tamaño=15px|Uruguay}} [[Rosario Martínez]]
+|{{bandera|tamaño=15px|Uruguay}} Gastón de los Santos (''interino'')
+|-
+! colspan="3" |Luego de la fecha 5 del Apertura 2019
+|-
+|[[Club Nacional de Football|Nacional]]
+|{{bandera|tamaño=15px|Uruguay}} [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]]
+|{{bandera|tamaño=15px|Argentina}} [[Eduardo Domínguez (entrenador)|Eduardo Domínguez]]
+|-
+! colspan="3" |Luego de la fecha 6 del Apertura 2019
+|-
+|[[Club Plaza Colonia de Deportes|Plaza Colonia]]
+|{{bandera|tamaño=15px|Uruguay}} Matías Rosa
+|{{bandera|tamaño=15px|Uruguay}} Mario Szlafmyc
+|-
+! colspan="3" |Luego de la fecha 7 del Apertura 2019
+|-
+|[[Defensor Sporting Club|Defensor Sporting]]
+|{{bandera|tamaño=15px|Uruguay}} [[Ignacio Risso]]
+|{{bandera|tamaño=15px|Uruguay}} [[Jorge da Silva]]
+|-
+! colspan="3" |Luego de la fecha 8 del Apertura 2019
+|-
+|[[Club Atlético Cerro|Cerro]]
+|{{bandera|tamaño=15px|Uruguay}} Richard Martínez (''interino'')
+|{{bandera|tamaño=15px|Uruguay}} Jorge González
+|-
+! colspan="3" |Luego de la fecha 15 del Apertura 2019
+|-
+|[[Racing Club de Montevideo|Racing]]
+|{{bandera|tamaño=15px|Uruguay}} [[Alejandro Apud]]
+|{{bandera|tamaño=15px|Uruguay}} [[Juan Ramón Tejera|Juan Tejera]]
+|-
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|{{bandera|tamaño=15px|Uruguay}} [[Jorge Fossati]]
+|{{bandera|tamaño=15px|Uruguay}} [[Jorge Giordano]]
+|-
+|[[Club Atlético Cerro|Cerro]]
+|{{bandera|tamaño=15px|Uruguay}} Richard Martínez
+|{{bandera|tamaño=15px|Uruguay}} Richard Martínez (''interino'')
+|-
+! colspan="3" |Luego de la fecha 3 del Intermedio 2019
+|-
+|[[Club Atlético Boston River|Boston River]]||{{bandera|tamaño=15px|Uruguay}} [[Martín Adrián García|Martín "Tato" García]] ||{{bandera|tamaño=15px|Uruguay}} [[Gastón Machado]]
+|-
+! colspan="3" |Luego de la fecha 5 del Intermedio 2019
+|-
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|{{bandera|tamaño=15px|Uruguay}} Gastón de los Santos (''interino'')
+|{{bandera|tamaño=15px|Uruguay}} [[Rosario Martínez]]
+|-
+|[[Club Atlético Cerro|Cerro]]
+|{{bandera|tamaño=15px|Uruguay}} Santiago Kalemkerian (''interino'')
+|{{bandera|tamaño=15px|Uruguay}} Richard Martínez 
+|-
+! colspan="7" |Luego de la fecha 6 del Intermedio 2019
+|-
+|[[Rampla Juniors Fútbol Club|Rampla Juniors]]
+|{{bandera|tamaño=15px|Uruguay}} [[Eduardo Espinel]]
+|{{bandera|tamaño=15px|Uruguay}} Gastón de los Santos (''interino'')
+|-
+! colspan="7" |Luego de la fecha 7 del Intermedio 2019
+|-
+|[[Club Atlético Cerro|Cerro]]
+|{{bandera|tamaño=15px|Uruguay}} [[Julio César Antúnez]]
+|{{bandera|tamaño=15px|Uruguay}} Santiago Kalemkerian (''interino'')
+|-
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]||{{bandera|tamaño=15px|Uruguay}} [[Alfredo Arias (entrenador)|Alfredo Arias]] ||{{bandera|tamaño=15px|Uruguay}} [[Román Cuello]]
+|-
+|[[Juventud de Las Piedras|Juventud]]||{{bandera|tamaño=15px|Uruguay}} [[Pablo Tiscornia]] ||{{bandera|tamaño=15px|Uruguay}} [[Álvaro Fuerte]]
+|-
+|[[Danubio Fútbol Club|Danubio]]||{{bandera|Uruguay|tamaño=15px}} [[Gustavo Dalto]] (''interino'') ||{{bandera|tamaño=15px|Uruguay}} [[Marcelo Méndez Russo|Marcelo Méndez]]
+|-
+|[[Danubio Fútbol Club|Danubio]]||{{bandera|Uruguay|tamaño=15px}} [[Mauricio Larriera]]
+||{{bandera|tamaño=15px|Uruguay}} [[Gustavo Dalto]] (''interino'') 
+|-
+! colspan="3" |Luego de la fecha 3 del Clausura
+|-
+|[[Racing Club de Montevideo|Racing]]||{{bandera|tamaño=15px|Uruguay}} [[Eduardo Favaro]] ||{{bandera|tamaño=15px|Uruguay}} [[Alejandro Apud]]
+|-
+! colspan="3" |Luego de la fecha 13 del Clausura
+|-
+|[[Liverpool Fútbol Club|Liverpool]]||{{bandera|tamaño=15px|Uruguay}} [[Osvaldo Canobbio]] (''interino'') ||{{bandera|tamaño=15px|Uruguay}} [[Paulo Pezzolano]]
+|}
+
+== Clasificación ==
+
+=== Torneo Apertura Sr. Juan Lazaroff ===
+{{Extracto|Torneo Apertura 2019 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+=== Torneo Intermedio ===
+{{Extracto|Torneo Intermedio 2019|Tablas de posiciones|subsecciones=sí}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Final ====
+{{Partido
+|competición = Final
+|fecha       = 8 de septiembre, 15:00
+|local       = [[Liverpool Fútbol Club|Liverpool]] [[Archivo:Escudo-Liverpool.png|18px]]
+|resultado   = 2:2''' (1:1, 1:0)
+|prórroga    = sí
+|resultado penalti = 5:4
+|goleslocal  = [[Juan Ignacio Ramírez|Ramírez]] {{gol|20}} <br /> [[Bryan Olivera|Olivera]] {{gol|97}}
+|golesvisita = [[Joaquín Piquerez|Piquerez]] {{gol|70}} <br /> [[Gonzalo Viera|Viera]] {{gol|110}} 
+|penaltis1   = [[Bryan Olivera|Olivera]] {{pengol}} <br /> [[Federico Martínez Berroa|Martínez]] {{pengol}} <br /> [[Juan Ignacio Ramírez|Ramírez]] {{penfallo}} <br /> [[Camilo Cándido|Cándido]] {{pengol}} <br /> [[Nicolás Acevedo|Acevedo]] {{pengol}} <br /> [[Pablo Eduardo Caballero|Caballero]] {{pengol}}
+|penaltis2   = {{pengol}} [[Matías Alonso (futbolista)|Alonso]] <br /> {{pengol}} [[Nicolás Rodríguez Charquero|Rodríguez]] <br /> {{pengol}} [[Adrián Leites|Leites]] <br /> {{penfallo}} [[Joaquín Fernández|Fernández]] <br /> {{pengol}} [[Joaquín Piquerez|Piquerez]] <br /> {{penfallo|atajado}} [[Sebastián Píriz|Píriz]] 
+|visita      =[[Club Atlético River Plate (Uruguay)|River Plate]] 
+|estadio     = [[Estadio Luis Franzini]]
+|ciudad      = [[Montevideo]]
+|asistencia  = 
+|refe        = Andrés Matonte 
+|estado      = plegada
+}}
+<br />
+<center>
+{| cellspacing=0 width=100%
+| align="center" |'''Campeón del Torneo Intermedio 2019'''<br />[[Archivo:Escudo-Liverpool.png|70px]]<br /> '''[[Liverpool Fútbol Club|Liverpool]]'''<br />1° título.
+|}
+</center>
+
+=== Torneo Clausura Sr. Franz Oppenheimer ===
+{{Extracto|Torneo Clausura 2019 (Uruguay)|Tabla de posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Desempate ====
+Se jugó un partido de desempate para decidir quién resultaría ganador del Torneo Clausura, dado que los dos primeros equipos ubicados en la tabla del torneo igualaron en cantidad de puntos obtenidos.
+
+{{Partidos
+| local = [[Club Atlético Peñarol|Peñarol]]
+| resultado = 0:2''' (0:0)
+| visita = '''[[Club Nacional de Football|Nacional]]''' '''({{abreviación|C|Campeón del Torneo Clausura}})'''
+| fecha = {{Fecha de inicio|11|12|2019}}, 20:30
+| estadio = [[Estadio Centenario]]
+| ciudad = [[Montevideo]]
+| asistencia = 
+| refe = Andrés Matonte
+| goleslocal = 
+| golesvisita = [[Gonzalo Castro Irizábal|Castro]] {{gol|62}}<br />[[Guzmán Corujo|Corujo]] {{gol|66}}
+| suceso = 
+| reporte = 
+}}
+<br />
+=== Tabla anual ===
+{| align=center style="font-size: 90%; border-collapse:collapse" border=0 cellspacing=0 cellpadding=2
+|- align=center bgcolor=#205098
+! width=30|<span style="color:#ffffff">{{abreviatura|Pos.|Posición}}</span>
+! width=150|<span style="color:#ffffff">Equipos</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PJ|Partidos jugados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PG|Partidos ganados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PE|Partidos empatados}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|PP|Partidos perdidos}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|GF|Goles a favor}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|GC|Goles en contra}}</span>
+! width=40|<span style="color:#ffffff">{{abreviatura|Dif.|Diferencia de goles}}</span>
+! width=40|<span style="color:#ffffff">Puntos</span>
+|- style="background:#FECC00;" align="center"
+||'''1'''|| align="left" |'''{{AUF|Nacional}}'''
+||37||22||9||6||72||33||+39||'''75'''
+|- style="background:#ffd83f;" align="center"
+||2|| align="left" |{{AUF|Peñarol}}
+||37||21||11||5||57||28||+29||'''74'''
+|- style="background:#ffe377;" align="center" 
+||3|| align="left" |{{AUF|Cerro Largo}}
+||37||21||6||10||56||34||+22||'''69'''
+|- style="background:#ffea99;" align="center"
+||4|| align="left" |{{AUF|Progreso}}{{refn|group=n|name="Progreso-Cerro"|}}
+||37||17||12||8||57||46||+11||'''65'''
+|- style="background:#D0E7FF;" align="center"
+||5|| align="left" |{{AUF|Liverpool}}
+||37||16||11||10||61||47||+14||'''59'''
+|- style="background:#D0E7FF;" align="center"
+||6|| align="left" |{{AUF|Plaza Colonia}}
+||37||16||8||13||40||37||+3||'''56'''
+|- style="background:#D0E7FF;" align="center"
+||7|| align="left" |{{AUF|River Plate}}
+||37||13||12||12||41||51||-10||'''51'''
+|- style="background:#D0E7FF;" align="center"
+||8|| align="left" |{{AUF|Fénix}}
+||37||13||9||15||60||63||-3||'''48'''
+|- style="background:#f5f5f5;" align="center"
+||9|| align="left" |{{AUF|Boston River}}
+||37||12||12||13||41||50||-9||'''48'''
+|- style="background:#f5f5f5;" align="center"
+||10|| align="left" |{{AUF|Montevideo Wanderers}}
+||37||12||10||15||50||56||-6||'''46'''
+|- style="background:#f5f5f5;" align="center"
+||11|| align="left" |{{AUF|Defensor Sporting}} 
+||37||12||9||16||58||61||-3||'''45'''
+|- style="background:#f5f5f5;" align="center"
+||12|| align="left" |{{AUF|Danubio}}
+||37||11||8||18||41||52||-11||'''41'''
+|- style="background:#f5f5f5;" align="center"
+||13|| align="left" |{{AUF|Racing}}
+||37||10||7||20||50||72||-22||'''37'''
+|- style="background:#f5f5f5;" align="center"
+||14|| align="left" |{{AUF|Rampla Juniors}}
+||37||9||8||20||43||63||-20||'''35'''
+|- style="background:#f5f5f5;" align="center"
+||15|| align="left" |{{AUF|Cerro}}{{refn|group=n|name="Progreso-Cerro"|}}
+||37||9||7||21||31||52||-21||'''33'''
+|- style="background:#f5f5f5;" align="center"
+||16|| align="left" |{{AUF|Juventud}}
+||37||7||11||19||39||52||-13||'''32'''
+|-align="center" bgcolor="#205098"
+| colspan="10" style="color:White;"|Última actualización: 5 de diciembre de 2019
+|}
+
+{| bgcolor="#F7F8FF" align="center" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #FECC00;" width="40" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Final''' del Campeonato Uruguayo 2019 y a la '''Fase de grupos''' de la [[Copa Libertadores 2020]].
+|-
+| style="background: #ffd83f;" width="40" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Fase de grupos''' de la [[Copa Libertadores 2020]].
+|-
+| style="background: #ffe377;" width="40" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Fase 2''' de la [[Copa Libertadores 2020]].
+|-
+| style="background: #ffea99;" width="40" |
+| bgcolor="#ffffff" align="left" |Clasificado a la '''Fase 1''' de la [[Copa Libertadores 2020]].
+|-
+| style="background: #D0E7FF;" width="40" |
+| bgcolor="#ffffff" align="left" |Clasificados a la [[Copa Sudamericana 2020]].
+|}
+
+== Definición del campeonato ==
+{| style="font-size: 90%; margin:1em 2em 1em 1em;" cellspacing="0" cellpadding="0" border="0"
+|&nbsp;
+| colspan="2" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Semifinal
+| colspan="2" |
+| colspan="3" style="border:1px solid #aaa;" bgcolor="#f2f2f2" align="center" |Final
+|-
+|&nbsp;
+| width="200" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="200" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;[[Club Atlético Peñarol|Peñarol]] <small>(Ganador [[Torneo Apertura 2019 (Uruguay)|Apertura]])</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | 0
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" |
+|
+|
+|
+|
+|-
+| height="6" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''[[Club Nacional de Football|Nacional]]''' <small>(Ganador [[Torneo Clausura 2019 (Uruguay)|Clausura]])</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | '''1'''
+| rowspan="2" align=center style="border-width:0 2px 0 0; border-style:solid;border-color:black;"|
+|
+|
+|
+|
+|-
+| height=7|
+| colspan="4"|
+| colspan="2"|
+|
+|-
+| height="6" |
+| colspan="3" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" align="center" |
+| style="border-width:0 0 2px 0; border-style:solid;border-color:black;" align="center" |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''[[Club Nacional de Football|Nacional]]''' <small><small>(Ganador Semifinal)</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+
+|-
+| height="3" |
+| colspan="3" |
+| |
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" |&nbsp;'''[[Club Nacional de Football|Nacional]]''' <small><small>(Ganador Tabla Anual)</small>
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+| style="border:1px solid #aaa;" bgcolor="#f9f9f9" align="center" | -
+
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+
+=== Semifinal ===
+{{Partidos
+| local = '''[[Club Nacional de Football|Nacional]]'''
+| resultado = 1:0''' (0:0)
+| visita = [[Club Atlético Peñarol|Peñarol]]
+| fecha = {{Fecha|15|12|2019}}, 17:00 
+| estadio = [[Estadio Centenario]]
+| ciudad = [[Montevideo]]
+| asistencia = 
+| refe = [[Andrés Cunha]]
+| goleslocal = [[Matías Zunino|Zunino]] {{gol|80}}
+| golesvisita = 
+| suceso = 
+| reporte = 
+}}
+<br>
+{{clear}}
+{| cellspacing=0 width=100%
+|-
+|align=center|[[Archivo:Silueta trofeo Campeonato Uruguayo.png|80px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=50px}}
+|-
+|align=center|'''Campeonato Uruguayo 2019'''<br />[[Archivo:Club Nacional de Football logo.svg|50px]]<br />'''[[Club Nacional de Football|Nacional]]'''<br />{{ord|47.|°}} título
+|}
+
+== Permanencia ==
+Habrá tres descensos directos al [[Campeonato Uruguayo de Segunda División 2020]]. El criterio de descenso definido por la [[Asociación Uruguaya de Fútbol]] para esta temporada fue el de elaborar una tabla de promedios sumando los puntos obtenidos por los respectivos equipos en el [[Campeonato Uruguayo de Primera División 2018|Campeonato Uruguayo 2018]] y Campeonato Uruguayo 2019, en el que los tres peores clasificados al final de la temporada, descienden.
+
+Para obtener el cociente, se suma la cantidad de puntos obtenidos en [[Primera División de Uruguay|Primera División]] en las temporadas mencionadas y se divide entre los partidos jugados. Nótese que al considerar los puntos obtenidos en el Campeonato Uruguayo 2018, se deben tomar los puntos de la Tabla Anual sin realizar la multiplicación por ''7/6'' de los puntos logrados en el Torneo Intermedio por los equipos que jugaron un partido menos en dicho torneo. En caso de empate en el promedio de puntos, se debe realizar el promedio de diferencia de goles (diferencia de goles dividida entre los partidos jugados en Primera División en las dos últimas temporadas).
+
+{| align="center" style="font-size: 90%; border-collapse:collapse" border="0" cellspacing="0" cellpadding="2"
+|- align="center" bgcolor="#205098"
+! width="30" |<span style="color:#ffffff">{{abreviatura|Pos.|Posición}}</span>
+! width="150" |<span style="color:#ffffff">Equipos</span>
+! width="60" |<span style="color:#ffffff">{{abreviatura|PJ 2018|Partidos jugados Tabla Anual 2018}}</span>
+! width="60" |<span style="color:#ffffff">{{abreviatura|PTS 2018|Puntos Tabla Anual 2018 (sin ponderación del Torneo Intermedio)}}</span>
+! width="60" |<span style="color:#ffffff">{{abreviatura|PJ 2019|Partidos jugados Tabla Anual 2019}}</span>
+! width="60" |<span style="color:#ffffff">{{abreviatura|PTS 2019|Puntos Tabla Anual 2019}}</span>
+! width="60" |<span style="color:#ffffff">{{abreviatura|PJ|Partidos jugados totales}}</span>
+! width="65" |<span style="color:#ffffff">{{abreviatura|Puntos|Puntos totales}}</span>
+! width="70" | <span style="color:white;">Promedio</span>
+|- align="center" bgcolor="#f5f5f5"
+|'''1°'''|| align="left" |{{AUF|Peñarol}}||36||84||37||74
+|73
+|158||'''2,164'''
+|- align="center" bgcolor="#f5f5f5"
+|'''2°'''|| align="left" |{{AUF|Nacional}}||37||85||37||75
+|74
+|160||'''2,162'''
+|- align="center" bgcolor="#f5f5f5"
+|'''3°'''|| align="left" | {{AUF|Cerro Largo}} ||-||-||37||69
+|37
+|69||'''1,865'''
+|- bgcolor="#f5f5f5" align="center"
+|'''4°'''|| align="left" | {{AUF|Liverpool}} ||37||58||37||59
+|74
+|117||'''1,581'''
+|- bgcolor="#f5f5f5" align="center"
+|'''5°'''|| align="left" |{{AUF|Progreso}} ||36||49||37||65
+|73
+|114||'''1,562'''
+|- bgcolor="#f5f5f5" align="center"
+|'''6°'''|| align="left" | {{AUF|Plaza Colonia}} ||-||-||37||56
+|37
+|56||'''1,514'''
+|- bgcolor="#f5f5f5" align="center"
+|'''7°'''|| align="left" | {{AUF|Defensor Sporting}} ||36||58||37||45
+|73
+|103||'''1,411'''
+|- bgcolor="#f5f5f5" align="center"
+|'''8°'''|| align="left" |{{AUF|River Plate}}||36||49||37||51
+|73
+|100||'''1,370'''
+|- align="center" bgcolor="#f5f5f5"
+|'''{{Abreviatura|9º|Danubio está noveno y Wanderers décimo dado que Danubio tiene una mejor diferencia de goles considerando la Tabla Anual 2018 y 2019.}}'''|| align="left" |{{AUF|Danubio}}||37||60||37||41
+|74
+|101||'''1,365'''
+|- bgcolor="#f5f5f5" align="center"
+|'''{{Abreviatura|10°|Danubio está noveno y Wanderers décimo dado que Danubio tiene una mejor diferencia de goles considerando la Tabla Anual 2018 y 2019.}}'''|| align="left" |{{AUF|Montevideo Wanderers}}||37||55||37||46
+|74
+|101||'''1,365'''
+|- bgcolor="#f5f5f5" align="center"
+|'''11°'''|| align="left" | {{AUF|Cerro}} ||37||59||37||33
+|74
+|92||'''1,243'''
+|- bgcolor="#f5f5f5" align="center"
+|'''12°'''|| align="left" | {{AUF|Fénix}} ||37||43||37||48
+|74
+|91||'''1,230'''
+|- bgcolor="#f5f5f5" align="center"
+|'''13°'''|| align="left" | {{AUF|Boston River}} ||36||37||37||48
+|73
+|85||'''1,164'''
+|- bgcolor="#FFCCCC" align="center"
+|'''14°'''|| align="left" | '''{{AUF|Racing}}'''  ||37||47||37||37
+|74
+|84||'''1,135'''
+|- bgcolor="#FFCCCC" align="center"
+|'''15°'''|| align="left" |'''{{AUF|Rampla Juniors}}''' ||37||37||37||35
+|74
+|72||'''0,973'''
+|- bgcolor="#FFCCCC" align="center"
+|'''16°'''|| align="left" |'''{{AUF|Juventud}}''' ||-||-||37||32
+|37
+|32||'''0,865'''
+|-align="center" bgcolor="#205098"
+| colspan="9" style="color:White;" |Última actualización: 8 de diciembre de 2019
+|}
+<center>
+{|
+|- style="vertical-align: top;"
+|
+{| bgcolor="#F7F8FF" cellpadding="3" cellspacing="0" border="1" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+|-
+| style="background: #FFCCCC" width="20" |
+| bgcolor="#ffffff" align="left" |Descendido al [[Campeonato Uruguayo de Segunda División 2020]]
+|}
+|}
+</center>
+
+== Estadísticas ==
+{| align=thumb cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=60%
+|+ '''Mejor Jugador'''
+|- align=center bgcolor=#205098 style="color:white;"
+!width=30%| Jugador
+!width=30%| Equipo
+|- align=center bgcolor=#D0E7FF
+| {{Bandera|URU}} '''[[Matías Viña]]'''
+|align=left| '''[[Club Nacional de Football|Nacional]]
+|- align=center bgcolor=#205098 style="color:white;"
+|colspan=5| Última actualización: 7 de enero de 2021
+|- align=center
+|colspan=5| <small> ''Fuente: AUF
+|}
+
+{| align=thumb cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=60%
+|+ '''Máximo goleador'''
+|- align=center bgcolor=#205098 style="color:white;"
+!width=30%| Jugador
+!width=30%| Equipo
+!width=15%| Goles
+!width=10%| Partidos
+!width=10%| Promedio
+|- align=center bgcolor=#D0E7FF
+| {{Bandera|URU}} '''[[Juan Ignacio Ramírez|Ignacio Ramírez]]'''
+|align=left| '''[[Liverpool Fútbol Club|Liverpool]]
+| '''24
+| '''34
+| '''0,71
+|- align=center bgcolor=#205098 style="color:white;"
+|colspan=5| Última actualización: 15 de diciembre de 2019
+|- align=center
+|colspan=5| <small> ''Fuente: [https://www.transfermarkt.es/]''</small>
+|}
+
+{| align=thumb cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=60%
+|+ '''Máximo asistente'''
+|- align=center bgcolor=#205098 style="color:white;"
+!width=30%| Jugador
+!width=30%| Equipo
+!width=15%| Asistencias
+!width=10%| Partidos
+!width=10%| Promedio
+|-  bgcolor=#D0E7FF
+| {{bandera|URU}} '''[[Santiago Rodríguez Molina|Santiago Rodríguez]]'''
+|align=left| '''[[Club Nacional de Football|Nacional]]'''
+|align=center| '''10
+|align=center| '''22
+|align=center| '''0,45
+
+|- align=center bgcolor=#205098 style="color:white;"
+|colspan=5| Última actualización: 15 de diciembre de 2019
+|- align=center
+|colspan=5| <small> ''Fuente: [https://www.transfermarkt.es/]''</small>
+|}
+
+{|width=100%
+|valign=top width=50%|
+{| align=thumb cellpadding="2" cellspacing="0" style="background: #f5faff; border: 1px #aaa solid; border-collapse: collapse; font-size: 90%;" width=60%
+|+ '''Mejor Portero'''
+|- align=center bgcolor=#205098 style="color:white;"
+!width=30%| Jugador
+!width=30%| Equipo
+!width=15%| {{Abreviación|G. R.|Goles recibidos}}
+!width=10%| Partidos
+!width=10%| Promedio
+|- bgcolor=#EBF5FF
+|{{bandera|URU}} '''[[Kevin Dawson]]'''
+|align=left| '''[[Club Atlético Peñarol|Peñarol]]'''
+|align=center| '''25
+|align=center| '''34
+|align=center| '''0,74
+|-
+|- align=center bgcolor=#205098 style="color:white;"
+|colspan=5| Última actualización: 15 de diciembre de 2019
+|- align=center
+|colspan=5| <small> ''Fuente: [http://www.auf.org.uy AUF]''</small>
+|}
+|}
+<br />
+{| align="center" bgcolor="#006699" cellpadding="3" cellspacing="0" border="0" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;"
+|- align="center" bgcolor="#006699" style="color:white;"
+! colspan="3" align="center" |Equipo Ideal 2019
+|- align="left" bgcolor="#006699" style="color:white;"
+! width="50" |Pos.
+! width="200" |Futbolista
+! width="200" |Equipo
+|- bgcolor="#F5FAFF" style="border-bottom:1px solid #006699;"
+|[[Guardameta (fútbol)|POR]]
+|{{Bandera|URU}} [[Gastón Olveira]]
+|[[Club Atlético River Plate (Uruguay) |River Plate]]
+|- bgcolor="#D0E7FF"
+|[[Defensa (fútbol)|DEF]]
+|{{Bandera|URU}} Juan Acosta 
+|[[Cerro Largo Fútbol Club|Cerro Largo]]
+|- bgcolor="#F5FAFF"
+|[[Defensa (fútbol)|DEF]]
+|{{Bandera|URU}} [[Emanuel Gularte]]
+|[[Club Atlético Progreso|Progreso]]
+|- bgcolor="#D0E7FF"
+|[[Defensa (fútbol)|DEF]]
+|{{Bandera|URU}} [[Fabricio Formiliano]]
+|[[Club Atlético Peñarol|Peñarol]]
+|- bgcolor="#F5FAFF"  style="border-bottom:1px solid #006699;"
+|[[Defensa (fútbol)|DEF]]
+|{{Bandera|URU}} [[Matías Viña]]
+|[[Club Nacional de Football|Nacional]]
+|- bgcolor="#D0E7FF"
+|[[Centrocampista|MED]]
+|{{Bandera|URU}} [[Facundo Pellistri]]
+|[[Club Atlético Peñarol|Peñarol]]
+|- bgcolor="#F5FAFF"
+|[[Centrocampista|MED]]
+|{{Bandera|URU}} [[Mathías Riquero]]
+|[[Club Atlético Progreso|Progreso]]
+|- bgcolor="#D0E7FF" 
+|[[Centrocampista|MED]]
+|{{Bandera|URU}} [[Facundo Waller]]
+|[[Club Plaza Colonia de Deportes|Plaza Colonia]]
+|- bgcolor="#F5FAFF" style="border-bottom:1px solid #006699;"
+|[[Delantero|MED]]
+|{{Bandera|URU}} [[Gonzalo Castro Irizábal|Gonzalo Castro]]
+|[[Club Nacional de Football|Nacional]]
+|- bgcolor="#D0E7FF" 
+|[[Delantero|DEL]]
+|{{Bandera|URU}} [[Juan Ignacio Ramírez]]
+|[[Liverpool Fútbol Club|Liverpool]]
+|- bgcolor="#D0E7FF"
+|- bgcolor="#F5FAFF"
+||[[Delantero|DEL]]
+|{{Bandera|ARG}} [[Gonzalo Bergessio]]
+|[[Club Nacional de Football|Nacional]]
+|}
+
+== Notas ==
+{{listaref|group="n"}}
+{{listaref|group=nota}}
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2018|2018]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2019'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2020|2020]]
+}}
+<br>
+
+{{Control de autoridades}}
+
+[[Categoría:Fútbol en Uruguay en 2019]]
+[[Categoría:Campeonato Uruguayo 2019|*]]

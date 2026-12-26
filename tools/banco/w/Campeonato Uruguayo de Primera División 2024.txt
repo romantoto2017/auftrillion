@@ -1,0 +1,2835 @@
+{{Ficha de campeonato
+| nombre = Campeonato Uruguayo 2024
+| imagen = Logo Campeonato Uruguayo Primera División Profesional.png
+| imagen_pie = "100 años de [[Anexo:Fútbol en los Juegos Olímpicos de París 1924|Colombes 1924]]"
+| imagen_tamaño = 200x200px
+| edición = 121.ª
+| anterior = [[Campeonato Uruguayo de Primera División 2023|Campeonato Uruguayo<br>2023]]
+| Descendidos = {{AUF|Montevideo City Torque}} <br> {{AUF|Plaza Colonia}} <br> {{AUF|La Luz}}
+| Ascendidos = {{AUF|Miramar Misiones}} <br> {{AUF|Progreso}} <br> {{AUF|Rampla Juniors}}
+| primero = '''{{AUF|Peñarol}}'''
+| segundo = {{AUF|Nacional}}
+| tercero = {{AUF|Boston River}}
+| cuarto = {{AUF|Defensor Sporting}}
+| est_nombre1 = Máximo goleador
+| est1 = {{Bandera|URU}} [[Leonardo Fernández López|Leonardo Fernández]]<br />{{AUF|Peñarol}}<br />(16 goles)
+| participantes = 16
+| ubicación = {{Bandera2|URU}}
+| deporte = Fútbol
+| siguiente = [[Campeonato Uruguayo de Primera División 2025|Liga AUF Uruguaya<br>2025]]
+| televisión = [[Archivo:Logo_VTV_Plus_nuevo.png|70x30px]] [[Archivo:Disney+ 2024.svg|44x14px]]
+| asociación = [[AUF]]
+| fecha de inicio = 16 de febrero de 2024
+| fecha de cierre = 2 de diciembre de 2024
+| goles = 723 {{small|({{#expr: 723/295 round 2}} por partido)}}
+| partidos = 295
+| categoría = [[Primera División de Uruguay|1.ª]]
+}}
+
+El '''Campeonato Uruguayo de [[Primera División de Uruguay|Primera División]] 2024''' fue el 121.º torneo de [[Primera División de Uruguay|primera categoría]] organizado por la [[AUF]], correspondiente al año 2024. Esta edición llevó la denominación de "100 años de Colombes - Uruguay primer campeón mundial", por el centenario de la victoria del seleccionado uruguayo en los [[Juegos Olimpicos de 1924|Juegos Olímpicos de 1924]]. Así mismo, el Torneo Apertura llevó el nombre de "100 años de la Vuelta Olímpica", el Torneo Intermedio será llamado "Dr. [[Atilio Narancio]] - El Padre de la Victoria" y el Torneo Clausura tuvo la denominación de "[[José Nasazzi]] - [[capitán (fútbol)|Primer Capitán]] [[Campeonato Mundial|Campeón Mundial]]".<ref>{{Cita web|url=https://www.elobservador.com.uy/nota/se-definieron-los-nombres-de-los-torneos-del-uruguayo-2024-y-la-particular-situacion-de-rampla-juniors-202412922163|título=Se definieron los nombres de los torneos del Uruguayo 2024 y la particular situación de Rampla Juniors|fechaacceso=2024-06-14|sitioweb=El Observador|idioma=es-UY}}</ref>
+
+El [[Club Atlético Peñarol]] se consagró campeón tras haber ganado el Torneo Apertura, el Torneo Clausura, y también por haber sumado más puntos en la tabla anual.
+
+== Sistema de disputa ==
+Para esta temporada se mantiene el formato instalado en el fútbol uruguayo desde hace varias temporadas: [[Torneo de Apertura y Clausura|el sistema de torneos Apertura y Clausura]], en el que se cruzan todos contra todos a una rueda por torneo, y en el que ambos campeones también asegurarán participación internacional en la próxima temporada.
+
+También se disputa el [[Torneo Intermedio]], donde los 16 equipos se dividen en dos grupos, según su ubicación en el Torneo Apertura. Los equipos que finalicen en el primer lugar de cada grupo disputarán la final del torneo. El ganador de dicha final asegurará un cupo en la Copa Sudamericana.
+
+Para determinar al campeón de la temporada, se jugará una semifinal entre los campeones del Apertura y Clausura, accediendo el ganador a la final contra el club que más puntos sumó en la tabla anual. En el caso de que el ganador de la tabla anual coincida con el ganador del Apertura o del Clausura, el mismo se podrá consagrar campeón uruguayo ganando solamente un partido: la semifinal. En cambio, si el campeón del Apertura también se consagra en el Clausura (y por ende en la tabla anual), automáticamente se convierte en campeón uruguayo. En cuanto a los cupos a competiciones internacionales, el proceso es el siguiente:
+
+* A) El campeón del Campeonato Uruguayo, clasificará como ''Uruguay 1'' a la siguiente Copa Libertadores.
+* B) El vicecampeón (perdedor de la final del Campeonato Uruguayo si se disputa, y en caso contrario, el mejor ubicado en la Tabla Anual, exceptuando al campeón uruguayo) clasificará como ''Uruguay 2'' a la siguiente Copa Libertadores.
+* C) Los mejores ubicados en la tabla anual de la temporada, excluyendo al campeón y vicecampeón, clasificarán como ''Uruguay 3'' y ''Uruguay 4'' respectivamente a las fases previas de la siguiente Copa Libertadores.
+* D) El campeón del torneo Apertura o Clausura, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 1'' a la siguiente Copa Sudamericana.
+* E) El campeón del torneo Intermedio, que no hubiere resultado campeón o vicecampeón del Campeonato Uruguayo ni hubiere obtenido la ubicación prevista en el literal C) del presente artículo, clasificará como ''Uruguay 2'' a la siguiente Copa Sudamericana.
+* F) Los clubes que obtengan la mejor ubicación en la Tabla Anual clasificarán a la siguiente Copa Sudamericana, completando los 4 cupos definitivos a dicho Torneo.
+
+Los descensos a la [[Segunda División Profesional de Uruguay|Segunda División Profesional]] se determinarán con base en una tabla de promedios arrastrando los puntajes de la temporada anterior, exceptuando a los equipos que provienen del ascenso, que promediarán su puntaje únicamente por su desempeño en la presente temporada.
+
+El sorteo del campeonato se realizó el jueves 1° de febrero.
+
+== Equipos participantes ==
+
+=== Ascensos y descensos ===
+Un total de 16 equipos disputarán el campeonato, incluyendo 13 equipos de la [[Campeonato Uruguayo de Primera División 2023|Primera División de Uruguay 2023]] y 3 ascendidos desde la [[Campeonato Uruguayo de Segunda División 2023|Segunda División de Uruguay 2023]].
+{| width="100%"
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+'''Ascendidos a Primera División 2024'''
+!'''Club'''
+!'''Ascendido como'''
+|- align="left"
+|{{entró}} [[Archivo:Kit icon URU Miramar Misiones v1.png|20px]] [[Club Sportivo Miramar Misiones|Miramar Misiones]]
+| align="center" |Campeón de la [[Campeonato Uruguayo de Segunda División 2023|Segunda División 2023]]
+|- align="left"
+|{{entró}} [[Archivo:Kit icon URU Progreso v1.png|20px]] [[Club Atlético Progreso|Progreso]]
+| align="center" |Subcampeón de la [[Campeonato Uruguayo de Segunda División 2023|Segunda División 2023]]
+|- align="left"
+|{{entró}} [[Archivo:Kit icon URU Rampla Juniors v1.png|20px]] [[Rampla Juniors Fútbol Club|Rampla Juniors]]
+| align="center" |Ganador del ''Play-Off'' de la [[Campeonato Uruguayo de Segunda División 2023|Segunda División 2023]]
+|}
+| valign="top" width="50%" |
+{| class="wikitable" align="center" cellpadding="2" cellspacing="0" width="90%" style="border: 1px #aaa solid; border-collapse: collapse; font-size: 82%;"
+|+'''Descendidos a [[Campeonato Uruguayo de Segunda División 2024|Segunda División 2024]]'''
+!'''Club'''
+!'''Descendido como'''
+|- align="left"
+|{{salió}} [[Archivo:Kit icon URU City Torque v1.png|20px]] [[Montevideo City Torque|Mvd. City Torque]]
+| align="center" |14.º de la [[Campeonato Uruguayo de Primera División 2023#Tabla del descenso|tabla del descenso 2023]]
+|- align="left"
+|{{salió}} [[Archivo:Kit icon URU Plaza Colonia v1.png|20px]] [[Club Plaza Colonia de Deportes|Plaza Colonia]]
+| align="center" |15.º de la [[Campeonato Uruguayo de Primera División 2023#Tabla del descenso|tabla del descenso 2023]]
+|- align="left"
+|{{salió}} [[Archivo:Kit icon URU La Luz v1.png|20px]] [[La Luz Fútbol Club|La Luz]]
+| align="center" |16.º de la [[Campeonato Uruguayo de Primera División 2023#Tabla del descenso|tabla del descenso 2023]]
+|}
+|}
+
+=== Información general ===
+De los equipos participantes del campeonato 2024, la mayoría son asociaciones civiles a excepción de Boston River, Deportivo Maldonado, Miramar Misiones y Racing, que son Sociedades Anónimas Deportivas.
+
+<small>'''Datos actualizados para la temporada 2024 inclusive'''. Las fechas de fundación de los equipos y el palmarés de títulos y subtítulos son elementos declarados por los propios clubes implicados. Todos los datos estadísticos corresponden únicamente a los Campeonatos Uruguayos organizados por la [[Asociación Uruguaya de Fútbol]], no se incluyen los torneos de la FUF de [[Torneo de la FUF 1923|1923]] y [[Torneo de la FUF 1924|1924]] ni el [[Torneo del Consejo Provisorio 1926]] en las temporadas contadas.</small>
+
+{| class="wikitable" border="1" width="100%" style="font-size:80%"
+!'''Equipo'''
+!'''Ciudad'''
+!'''Estadio'''
+!'''Aforo'''
+!'''Fundación'''
+!'''[[Anexo:Equipos participantes del Campeonato Uruguayo de Fútbol|Temp.]]'''
+!'''Temp. c.'''
+!'''Camp.'''
+!'''Subc.'''
+!Proveedor
+!'''[[Campeonato Uruguayo de Primera División 2023|2023]]'''
+|-
+|'''[[Archivo:Kit icon URU Boston River v1.png|20px]] [[Club Atlético Boston River|Boston River]]'''
+| rowspan="2" |[[Montevideo]]
+|[[Estadio Campeones Olímpicos|Campeones Olímpicos]]<br>([[Florida (Uruguay)|Florida]])<ref group="n." name=":0">Boston River es un club de Montevideo sin estadio propio. Para esta temporada oficiará de local en la ciudad de [[Florida (Uruguay)|Florida]], a 105 kilómetros de distancia.</ref>
+| align="center" | 5&nbsp;124<ref>[https://www.eldia.com/nota/2024-1-12-3-3-22-el-campeones-olimpicos-un-escenario-muy-particular-deportes El Campeones Olímpicos, un escenario muy particular]</ref>
+|20 de febrero de 1939
+| align="center" |9
+| align="center" |9
+| align="center" |0
+| align="center" |0
+|{{Bandera|España}} [[Kelme]]
+| align="center" |12°
+|-
+|'''[[Archivo:Kit icon URU Cerro v1.png|20px]] [[Club Atlético Cerro|Cerro]]'''
+|[[Estadio Luis Tróccoli|Luis Tróccoli]]
+| align="center" |25&nbsp;000<ref>{{Cita web|url=https://www.estadios.org/uruguay/7926/estadio-luis-troccoli/|título=Estadio Luis Tróccoli|editor=[https://www.estadios.org/ Estadios.org]|fechaacceso=22 de julio de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.transfermarkt.co.uk/es/ca-cerro/stadion/verein_14806.html|título=CA Cerro|editor=[http://www.transfermarkt.co.uk/ Transfermarkt]|fechaacceso=19 de junio de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://municipioa.montevideo.gub.uy/node/173|título=Estadio Luis Troccoli|editor=[http://municipioa.montevideo.gub.uy municipioa.montevideo.gub.uy]|fechaacceso=22 de julio de 2013}}<br />&nbsp;&nbsp;{{Cita web|url=http://www.tvtrip.es/Estadio+15-info/Luis-Tr%C3%B3ccoli+u1KKMK|título=Luis Tróccoli (Uruguay)|editor=[http://www.tvtrip.es/ TVtrip]|fechaacceso=19 de junio de 2013}}</ref>
+|1 de diciembre de 1922
+| align="center" |77
+| align="center" |2
+| align="center" |0
+| align="center" |1
+|{{bandera|Uruguay}} Mgr Sport
+| align="center" |10°
+|-
+|'''[[Archivo:Kit icon URU Cerro Largo v1.png|20px]] [[Cerro Largo Fútbol Club|Cerro Largo]]'''
+|[[Melo]]
+|[[Estadio Municipal Arquitecto Antonio Eleuterio Ubilla|Arq. Antonio E. Ubilla]]
+| align="center" |9&nbsp;000<ref>{{cita web |url=https://www.agesor.com.uy/noticia.php?id=4247 |título=El esplendor del Estadio Ubilla |fechaacceso=22 de julio de 2013 |editorial=AGESOR |cita=}}</ref>
+|19 de noviembre de 2002
+| align="center" |11
+| align="center" |6
+| align="center" |0
+| align="center" |0
+|{{bandera|Uruguay}} Concreto
+| align="center" |7°
+|-
+|'''[[Archivo:Kit icon URU Danubio v1.png|20px]] [[Danubio Fútbol Club|Danubio]]'''
+| rowspan="2" |[[Montevideo]]
+|[[Estadio Jardines del Hipódromo María Mincheff de Lazaroff|Jardines del Hipódromo]]
+| align="center" |18&nbsp;000<ref>{{cita web |url=http://es.fifa.com/classicfootball/clubs/club=1882533/index.html |título=Danubio FC, auténtica cantera charrúa |fechaacceso=22 de julio de 2013 |sitioweb=FIFA.com |urlarchivo=https://web.archive.org/web/20120210025240/http://es.fifa.com/classicfootball/clubs/club=1882533/index.html |fechaarchivo=10 de febrero de 2012 |urlmuerta=sí}}</ref>
+|1 de marzo de 1932
+| align="center" |74
+| align="center" |3
+| align="center" |4
+| align="center" |4
+|{{bandera|Uruguay}} Mgr Sport
+| align="center" |8°
+|-
+|'''[[Archivo:Kit icon URU Defensor Sporting v1.png|20px]] [[Defensor Sporting Club|Defensor Sporting]]'''
+|[[Estadio Luis Franzini|Luis Franzini]]
+| align="center" |16&nbsp;000<ref>{{cita web |url=http://www.defensorsporting.com.uy/home/1976_2.php|título=En Defensor no hay milagros|urlarchivo=https://web.archive.org/web/20121105072938/http://www.defensorsporting.com.uy/home/1976_2.php#.UJdq53bgqPA|fechaarchivo=5 de noviembre de 2012|urlmuerta=sí}}</ref>
+|15 de marzo de 1913
+| align="center" |97
+| align="center" |3
+| align="center" |4
+| align="center" |10
+|{{bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |4°
+|-
+|'''[[Archivo:Kit icon URU Deportivo Maldonado v1.png|20px]] [[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|[[Maldonado]]
+|[[Estadio Domingo Burgueño Miguel|Domingo Burgueño Miguel]]
+| align="center" |30&nbsp;152<ref>[https://www.espn.cl/futbol/copa-sudamericana/nota/_/id/12589601/conmebol-sudamericana-cambio-estadio-final-uruguay La final de la CONMEBOL Sudamericana cambió de estadio]</ref>
+|25 de agosto de 1928
+| align="center" |11
+| align="center" |5
+| align="center" |0
+| align="center" |0
+|{{Bandera|España}} [[Kelme]]
+| align="center" |11°
+|-
+|'''[[Archivo:Kit icon URU Fénix v1.png|20px]] [[Centro Atlético Fénix|Fénix]]'''
+| rowspan="10" |[[Montevideo]]
+|[[Estadio Parque Capurro|Parque Capurro]]
+| align="center" | 5.097
+|7 de julio de 1916
+| align="center" |43
+| align="center" |16
+| align="center" |0
+| align="center" |0
+| rowspan="3" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |13°
+|-
+|'''[[Archivo:Kit icon URU Liverpool v1.png|20px]] [[Liverpool Fútbol Club|Liverpool]]'''
+|[[Estadio Belvedere|Belvedere]]
+| align="center" |8&nbsp;384<ref>{{Cita web|url=https://es.soccerway.com/venues/uruguay/estadio-belvedere-montevideo/v1722/|título=Estadio Belvedere}}<br />&nbsp;&nbsp;{{Cita web|url=https://www.fichajes.com/estadio/estadio-belvedere|título=Estadio Belvedere}}<br />&nbsp;&nbsp;{{Cita web|url=https://www.promiedos.com.ar/team/liverpool-montevideo/idfi/stadium|título=Estadio Belvedere}}<br />&nbsp;&nbsp;{{Cita web|url=https://liverpoolfc.com.uy/page/estadio-belvedere|título=Estadio Belvedere}}</ref>
+|15 de febrero de 1915
+| align="center" |83
+| align="center" |10
+| align="center" |1
+| align="center" |1
+| align="center" |1°
+|-
+|'''[[Archivo:Kit icon URU Miramar Misiones v1.png|20px]] [[Club Sportivo Miramar Misiones|Miramar Misiones]]'''
+|[[Estadio Parque Palermo|Parque Palermo]]<ref>El [[Club Sportivo Miramar Misiones]] oficia de local en el [[estadio Parque Palermo]] de [[Central Español Fútbol Club|Central Español]], dado que el [[Estadio Luis Méndez Piana]] no está en condiciones de ser habilitado por la [[Asociación Uruguaya de Fútbol|AUF]].</ref>
+| align="center" |4&nbsp;072<ref>{{Cita web|url=https://www.supremacia.uy/estadio/parque-palermo-EST18|título=“Cuenta con una capacidad aproximada de 4072 espectadores sentados”}}</ref>
+|25 de junio de 1980<ref>Misiones Football Club fue fundado el 26 de marzo de 1906 y Sportivo Miramar fue fundado el 17 de octubre de 1915; siendo los clubes formadores del actual Miramar Misiones.</ref>
+| align="center" |26
+| align="center" |1
+| align="center" |0
+| align="center" |0
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''[[Archivo:Kit_icon_URU_Montevideo_Wanderers_v1.png|20x20px]] [[Montevideo Wanderers Fútbol Club|Mont. Wanderers]]'''
+|[[Estadio Alfredo Víctor Viera|Alfredo Víctor Viera]]
+| align="center" |10&nbsp;500<ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/las-obras-de-wanderers-en-el-parque-viera-inversion-de-casi-un-millon-de-dolares-y-un-estadio-conmebol|título=Las obras de Wanderers en el Parque Viera: inversión de casi un millón de dólares y un "estadio Conmebol"}}<br />&nbsp;&nbsp;{{Cita web|url=https://www.transfermarkt.es/montevideo-wanderers/stadion/verein/2403|título=Montevideo Wanderers}}</ref>
+|15 de agosto de 1902
+| align="center" |108
+| align="center" |25
+| align="center" |3
+| align="center" |8
+| rowspan="2" |{{bandera|Reino Unido}} [[Umbro (marca)|Umbro]]
+| align="center" |5°
+|-
+|'''[[Archivo:Kit icon URU Nacional v1.png|20px]] [[Club Nacional de Football|Nacional]]'''
+|[[Estadio Gran Parque Central|Gran Parque Central]]
+| align="center" |37&nbsp;000<ref>{{Cita web|url=https://nacional.uy/es/club/instalaciones/gran-parque-central/|título=Conocé todo sobre el Gran Parque Central}}</ref>
+|14 de mayo de 1899
+| align="center" |120
+| align="center" |120
+| align="center" |49
+| align="center" |45
+| align="center" |3°
+|-
+|'''[[Archivo:Kit icon URU Peñarol v1.png|20px]] [[Club Atlético Peñarol|Peñarol]]'''
+|[[Estadio Campeón del Siglo|Campeón del Siglo]]
+| align="center" |40&nbsp;700<ref>{{Cita web|url=https://www.tenfield.com.uy/el-campeon-del-siglo-quedo-habilitado-para-la-copa-libertadores-fue-aforado-en-40-700-lugares/|título=El Campeón del Siglo quedó habilitado para la Copa Libertadores; fue aforado en 40.700 lugares}}</ref>
+|28 de septiembre de 1891{{refn|group=nota|name=curcc|La fecha de fundación es cuestionada desde 1941, cuando Peñarol festejó su cincuentenario, a partir de editoriales publicadas en el diario El País sosteniendo que CURCC y Peñarol fueron instituciones distintas, y que por lo tanto la fecha de fundación sería el 13 de diciembre de 1913. Esto ha dado origen a la [[Decanato en el fútbol uruguayo|discusión del decanato]].<ref name="fútbol_1">{{Cita web |url=http://www.futbol.com.uy/notdeportes_93150_1.html|título=Una discusión que florece en cada primavera |editor=[https://www.futbol.com.uy/homedeporte_94_1.html futbol.com.uy] |fecha=29 de septiembre de 2009 |fechaacceso=20 de mayo de 2013}}</ref>}}
+| align="center" |119
+| align="center" |119
+| align="center" |51
+| align="center" |34
+|{{Bandera|Alemania}} [[Puma (marca)|Puma]]
+| align="center" |2°
+|-
+|'''[[Archivo:Kit icon URU Progreso v1.png|20px]] [[Club Atlético Progreso|Progreso]]'''
+|[[Estadio Abraham Paladino|Abraham Paladino]]
+| align="center" |3&nbsp;200<ref>[https://www.ovaciondigital.com.uy/futbol/progreso-debe-anadir-lugares-paladino-recibir-nacional.html Progreso debe añadir 1.800 lugares desmontables al Paladino para recibir a Nacional]</ref>
+|30 de abril de 1917
+| align="center" |26
+| align="center" |1
+| align="center" |0
+| align="center" |0
+|{{bandera|Uruguay}} Mgr Sport
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''[[Archivo:Kit icon URU Racing v1.png|20px]] [[Racing Club de Montevideo|Racing]]'''
+|[[Estadio Parque Osvaldo Roberto|Parque Osvaldo Roberto]]
+| align="center" |4&nbsp;500<ref>[https://racingclub.com.uy/estadio/ Parque Osvaldo Roberto]</ref>
+|6 de abril de 1919
+| align="center" |55
+| align="center" |2
+| align="center" |0
+| align="center" |0
+|{{Bandera|Italia}} [[Macron (marca)|Macron]]
+| align="center" |6°
+|-
+|'''[[Archivo:Kit icon URU Rampla Juniors v1.png|20px]] [[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|[[Estadio Olímpico Pedro Arispe|Olímpico Pedro Arispe]]
+| align="center" |9&nbsp;500<ref>{{Cita web |url=https://notasperiodismopopular.com.ar/2020/01/16/rampla-juniors-cancha-rio-la-plata-tribuna/ |título=La cancha donde el Río de la Plata es tribuna |fechaacceso=13 de agosto de 2020 }}</ref>
+|7 de enero de 1914
+| align="center" |72
+| align="center" |1
+| align="center" |1
+| align="center" |5
+| rowspan="2" |{{bandera|Uruguay}} Mgr Sport
+| align="center" |[[Archivo:Green_Arrow_Up.svg|15x15px]]
+|-
+|'''[[Archivo:Kit icon URU River Plate v1.png|20px]] [[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|[[Estadio Parque Federico Omar Saroldi|Parque Federico Saroldi]]
+| align="center" |5&nbsp;165<ref>[https://cariverplate.uy/estadio-parque-federico-omar-saroldi/ Parque Federico Omar Saroldi]</ref>
+|11 de mayo de 1932
+| align="center" |76
+| align="center" |21
+| align="center" |0
+| align="center" |1
+| align="center" |9°
+|}
+
+== Entrenadores ==
+{| class="wikitable" border="1" style="font-size:90%"
+!'''Equipo'''
+!'''Entrenador inicial'''
+!'''Entrenadores sustitutos'''
+|-
+|'''{{AUF|Boston River}}'''
+|''{{bandera|URU}}'' [[Jadson Viera Castro|Jadson Viera]] <sup>'''Nuevo'''</sup>
+|
+|-
+|'''{{AUF|Cerro}}'''
+|{{bandera|URU}} [[Ignacio Pallas]] <sup>'''Nuevo'''</sup>
+|
+|-
+|'''{{AUF|Cerro Largo}}'''
+|{{bandera|URU}} [[Bruno Silva]] <sup>'''Nuevo'''</sup>
+|''{{bandera|Uruguay}}'' [[Danielo Núñez]]
+|-
+|'''{{AUF|Danubio}}'''
+|{{bandera|URU}} [[Mario Saralegui]] <sup>'''Continúa'''</sup>
+|''{{bandera|Uruguay}}'' [[Alejandro Apud]]
+|-
+|'''{{AUF|Defensor Sporting}}'''
+|''{{bandera|URU}}'' [[Martín Varini]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Álvaro Navarro]] 
+|-
+| rowspan="2" |'''{{AUF|Deportivo Maldonado}}'''
+| rowspan="2" |{{bandera|URU}} [[Joaquín Boghossian]] <sup>'''Nuevo'''</sup>
+|{{bandera|URU}} [[Gustavo Díaz]]
+|-
+|{{bandera|ARG}} Martín Piñeyro
+|-
+|'''{{AUF|Fénix}}'''
+|{{bandera|URU}} [[Leonel Rocco]] <sup>'''Continúa'''</sup>
+|''{{bandera|URU}}'' [[Nicolás Vigneri]]
+|-
+|'''{{AUF|Liverpool}}'''
+|{{bandera|URU}} [[Emiliano Alfaro]] <sup>'''Nuevo'''</sup>
+||{{bandera|URU}} [[Joaquín Papa]]
+|-
+| rowspan="4" |'''{{AUF|Miramar Misiones}}'''
+| rowspan="4" |{{bandera|URU}} [[Leonardo Medina]] <sup>'''Continúa'''</sup>
+|''{{bandera|URU}} [[Horacio Peralta]] <sup>'''Interino'''</sup>''
+|-
+|{{bandera|Argentina}} [[Ricardo Caruso Lombardi]]
+|-
+|''{{bandera|Argentina}} [[Juan Chumba]] <sup>'''Interino'''</sup>''
+|-
+|{{bandera|URU}} [[Walter Pandiani]] 
+|-
+|'''{{AUF|Montevideo Wanderers}}'''
+|{{bandera|URU}} [[Alejandro Cappuccio|Alejandro Capuccio]] <sup>'''Continúa'''</sup>
+|''{{bandera|Uruguay}}'' [[Antonio Pacheco D'Agosti|Antonio Pacheco]]
+|-
+| rowspan="2" |'''{{AUF|Nacional}}'''
+| rowspan="2" |{{bandera|URU}} [[Álvaro Recoba]] <sup>'''Continúa'''</sup>
+|''{{bandera|Uruguay}} [[Rafael García Casanova|Rafael García]] <sup>'''Interino'''</sup>''
+|-
+|''{{bandera|Uruguay}}'' [[Martín Lasarte]]
+|-
+|'''{{AUF|Peñarol}}'''
+|{{bandera|URU}} [[Diego Aguirre]] <sup>'''Continúa'''</sup>
+|
+|-
+|'''{{AUF|Progreso}}'''
+|{{bandera|URU}} [[Carlos Canobbio]] <sup>'''Continúa'''</sup>
+|
+|-
+|'''{{AUF|Racing}}'''
+|{{bandera|URU}} [[Eduardo Espinel]] <sup>'''Continúa'''</sup>
+|
+|-
+| rowspan="2" |'''{{AUF|Rampla Juniors}}'''
+| rowspan="2" |{{bandera|URU}} [[Martín Adrián García|Martín García]] <sup>'''Nuevo'''</sup>
+|''{{bandera|Uruguay}} [[Juan Guillermo Castillo|Juan Castillo]] <sup>'''Interino'''</sup>''
+|-
+|''{{bandera|Uruguay}}'' [[Edgar Martínez (futbolista)|Edgar Martínez]]
+|-
+|'''{{AUF|River Plate}}'''
+|{{bandera|URU}} [[Ignacio Ithurralde]] <sup>'''Continúa'''</sup>
+|{{bandera|URU}} [[Francisco Palladino]]
+|}
+
+=== Cambios de entrenadores ===
+{| class="sortable" cellspacing="0" cellpadding="2" width="100%" border="1" style="background: #f9f9f9; border: 1px #aaa solid; border-collapse: collapse; font-size: 85%; text-align:center;"
+!Equipo
+!Entrenador saliente
+!Partidos dirigidos
+!Fecha de salida
+!Tipo de salida
+!Posición en la tabla
+!Entrenador entrante
+!Fecha de nombramiento
+|-
+| align="left" |{{AUF|Fénix}}
+| align="left" |{{bandera|URU}} [[Leonel Rocco]] (1-3 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|3
+|3 de marzo de 2024
+| rowspan="3" |Destitución
+|11°
+| align="left" |''{{bandera|URU}}'' [[Nicolás Vigneri]]
+|4 de marzo de 2024
+|-
+| align="left" |{{AUF|Montevideo Wanderers}}
+| align="left" |{{bandera|URU}} [[Alejandro Cappuccio|Alejandro Capuccio]] (1-3 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|3
+|7 de marzo de 2024
+|13°
+| align="left" |''{{bandera|Uruguay}}'' [[Antonio Pacheco D'Agosti|Antonio Pacheco]]
+|9 de marzo de 2024
+|-
+| align="left" |{{AUF|Miramar Misiones}}
+| align="left" |{{bandera|URU}} [[Leonardo Medina]] (1-5 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|5
+|24 de marzo de 2024
+|14°
+| align="left" |''{{bandera|URU}} [[Horacio Peralta]]''
+|26 de marzo de 2024
+|-
+| align="left" |{{AUF|Rampla Juniors}}
+| align="left" |{{bandera|URU}} [[Martín Adrián García|Martín García]] (1-5 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|5
+|27 de marzo de 2024
+|Común acuerdo
+|16°
+| align="left" |''{{bandera|Uruguay}} [[Juan Guillermo Castillo|Juan Castillo]]''
+|27 de marzo de 2024
+|-
+| align="left" |{{AUF|Miramar Misiones}}
+| align="left" |''{{bandera|URU}} [[Horacio Peralta]] (6-7 [[Torneo Apertura 2024 (Uruguay)|Apertura]])''
+|2
+|8 de abril de 2024
+| rowspan="2" |Fin del interinato
+|14°
+| align="left" |{{bandera|Argentina}} [[Ricardo Caruso Lombardi]]
+|8 de abril de 2024
+|-
+| align="left" |{{AUF|Rampla Juniors}}
+| align="left" |''{{bandera|URU}} [[Juan Guillermo Castillo|Juan Castillo]] (6-7 [[Torneo Apertura 2024 (Uruguay)|Apertura]])''
+|2
+|9 de abril de 2024
+|15°
+| align="left" |''{{bandera|Uruguay}}'' [[Edgar Martínez (futbolista)|Edgar Martínez]]
+|9 de abril de 2024
+|-
+| align="left" |{{AUF|Danubio}}
+| align="left" |{{bandera|URU}} [[Mario Saralegui]] (1-8 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|8
+|15 de abril de 2024
+|Destitución
+|9°
+| align="left" |''{{bandera|Uruguay}}'' [[Alejandro Apud]]
+|17 de abril de 2024
+|-
+| align="left" |{{AUF|Miramar Misiones}}
+| align="left" |{{bandera|Argentina}} [[Ricardo Caruso Lombardi]] (8-13 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|6
+|22 de mayo de 2024
+|Renuncia 
+|16°
+| align="left" |''{{bandera|Argentina}} [[Juan Chumba]]''
+| 22 de mayo de 2024
+|-
+| align="left" |{{AUF|Deportivo Maldonado}}
+| align="left" |{{bandera|URU}} [[Joaquín Boghossian]] (1-14 [[Torneo Apertura 2024 (Uruguay)|Apertura]])
+|14
+|28 de mayo de 2024<ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/sorpresa-en-deportivo-maldonado-cesaron-a-joaquin-boghossian-despues-de-estar-cinco-meses-en-el-cargo|título=Sorpresa en Deportivo Maldonado: cesaron a Joaquín Boghossian después de estar cinco meses en el cargo|fechaacceso=2024-06-16|fecha=2024-05-28|sitioweb=El País Uruguay|idioma=es-UY}}</ref>
+|Destitución
+|11°
+| align="left" |''{{bandera|Uruguay}}'' [[Gustavo Díaz]]
+|29 de mayo de 2024<ref>{{Cita web|url=https://www.elpais.com.uy/ovacion/futbol/gustavo-chavo-diaz-vuelve-al-ruedo-en-el-futbol-uruguayo-y-sera-el-nuevo-tecnico-de-deportivo-maldonado|título=Gustavo "Chavo" Díaz vuelve al ruedo en el fútbol uruguayo y será el nuevo técnico de Deportivo Maldonado|fechaacceso=2024-06-16|fecha=2024-05-29|sitioweb=El País Uruguay|idioma=es-UY}}</ref>
+|-
+| align="left" |{{AUF|Miramar Misiones}}
+| align="left" |''{{bandera|ARG}} [[Juan Chumba]] (14 [[Torneo Apertura 2024 (Uruguay)|Apertura]])''
+|1
+|1 de junio de 2024
+|Fin del interinato 
+|16°
+| align="left" |''{{bandera|Uruguay}}'' [[Walter Pandiani]]
+| 2 de junio de 2024<ref>{{Cita web|url=https://www.carasycaretas.com.uy/deportes/walter-pandiani-debuta-como-dt-miramar-misiones-n74180|título=Walter Pandiani debuta como DT de Miramar Misiones|fechaacceso=2024-06-03|fecha=2024-05-31|sitioweb=Caras y Caretas (Uruguay)|idioma=es-ES}}</ref>
+|-
+| rowspan="2" align="left" |{{AUF|Nacional}}
+| align="left" |{{bandera|URU}} [[Álvaro Recoba]] (1 [[Torneo Apertura 2024 (Uruguay)|Aper.]]-1 [[Torneo Intermedio 2024|Inter.]])
+|16
+|10 de junio de 2024<ref>{{Cita web|url=https://www.ole.com.ar/futbol-internacional/chino-recoba-alvaro-nacional-copa-libertadores-dt_0_YEj36fXRGZ.html|título=El Chino Recoba dejó de ser el entrenador de Nacional, pese a estar en los octavos de final de la Libertadores|fechaacceso=2024-06-16|autor=Diario Deportivo Olé|fecha=2024-06-10|sitioweb=Olé|idioma=es-AR}}</ref><ref>{{Cita web|url=https://twitter.com/Nacional/status/1800190216617279537|título=Comunicado oficial del Club Nacional de Football|fechaacceso=2024-06-16|autor=Club Nacional de Football|fecha=2024-06-10|sitioweb=X (antes Twitter)}}</ref>
+|Común acuerdo
+|2°
+| align="left" |''{{bandera|Uruguay}} [[Rafael García Casanova|Rafael García]]''
+|11 de junio de 2024<ref>{{Cita web|url=https://twitter.com/Nacional/status/1800514876340834488|título=Desde la jornada de hoy, Rafael García y su cuerpo técnico dirigirán de forma interina al plantel principal del Decano.|fechaacceso=2024-06-16|autor=Club Nacional de Football|fecha=2024-06-11|sitioweb=X (antes Twitter)}}</ref>
+|-
+| align="left" |''{{bandera|Uruguay}} [[Rafael García Casanova|Rafael García]] (2.ª [[Torneo Intermedio 2024|Intermedio]])''
+|1
+|15 de junio de 2024
+|Fin del interinato
+|2°
+| align="left" |''{{bandera|Uruguay}}'' [[Martín Lasarte]]
+|14 de junio de 2024<ref>{{Cita web|url=https://nacional.uy/es/news/es-bienvenido-a-tu-casa-martin-lasarte-2024-06-14/|título=¡Bienvenido a tu casa, Martín! El experimentado entrenador volverá a dirigir al Club Gigante|fechaacceso=2024-06-16|fecha=2024-06-14|sitioweb=Club Nacional de Football|idioma=es|fechaarchivo=16 de junio de 2024|urlarchivo=https://web.archive.org/web/20240616022350/https://nacional.uy/es/news/es-bienvenido-a-tu-casa-martin-lasarte-2024-06-14/|deadurl=yes}}</ref>
+|-
+| align="left" |{{AUF|River Plate}}
+| align="left" |''{{bandera|URU}}'' [[Ignacio Ithurralde]] (1.ª [[Torneo Apertura 2024 (Uruguay)|Apertura]]- 2.ª [[Torneo Intermedio 2024|Inter.]])
+|17
+|23 de junio de 2024
+|Destitución
+|14°
+| align="left" |''{{bandera|Uruguay}}''  [[Francisco Palladino]]<ref>{{Cita web |url=https://www.tenfield.com.uy/palladino-darsenero/|título=Palladino, darsenero|fechaacceso=18/6/2024}}</ref> 
+|19 de junio de 2024
+|-
+| align="left" |{{AUF|Cerro Largo}}
+| align="left" |''{{bandera|URU}}'' [[Bruno Silva]] (1.ª [[Torneo Apertura 2024 (Uruguay)|Apertura]]- 2.ª [[Torneo Intermedio 2024|Inter.]])
+|18
+|3 de julio de 2024
+| rowspan="2" |Renuncia
+|6°
+| align="left" |''{{bandera|Uruguay}}  [[Juan Jacinto Rodríguez]]''
+|3 de julio de 2024
+|-
+| align="left" |{{AUF|Defensor Sporting}}
+| align="left" |{{bandera|URU}} [[Martín Varini]] (1.ª [[Torneo Apertura 2024 (Uruguay)|Apertura]]- 4.ª [[Torneo Intermedio 2024|Inter.]])
+|19
+|7 de julio de 2024<ref>{{Cita web|url=https://www.espn.com.mx/futbol/uruguay/nota/_/id/13883794/defensor-sporting-anuncio-que-martin-varini-dejo-de-ser-el-entrenador|título=Defensor Sporting anunció que Martin Varini dejó de ser el entrenador|fechaacceso=2024-07-13|fecha=2024-07-08|sitioweb=ESPN.com.mx|idioma=es}}</ref>
+|3°
+| align="left" |{{bandera|Uruguay}} [[Álvaro Navarro]]
+|8 de julio de 2024<ref>{{Cita web|url=https://www.montevideo.com.uy/Deportes/Alvaro-Chino-Navarro-se-convirtio-en-el-nuevo-director-tecnico-de-Defensor-Sporting-uc893444|título=Álvaro “Chino” Navarro se convirtió en el nuevo director técnico de Defensor Sporting|fechaacceso=2024-07-13|fecha=2024-07-08|sitioweb=futbol.com.uy - Montevideo Portal|idioma=es}}</ref>
+|-
+| align="left" |{{AUF|Cerro Largo}}
+| align="left" |''{{bandera|URU}} [[Juan Jacinto Rodríguez]] (1.ª [[Torneo Apertura 2024 (Uruguay)|Apertura]]- 2.ª [[Torneo Intermedio 2024|Inter.]])''
+|6
+|25 de julio de 2024
+|Fin del interinato
+|6°
+| align="left" |''{{bandera|Uruguay}}''  [[Danielo Nuñez]]
+|27 de julio de 2024
+|}
+
+== Desarrollo ==
+
+=== Torneo Apertura - "[[Juegos Olímpicos de París 1924|100 años de la Vuelta Olímpica]]" ===
+{{Extracto|Torneo Apertura 2024 (Uruguay)|fragmento=Tabla de posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+=== Torneo Intermedio - "[[Atilio Narancio|Dr. Atilio Narancio]] - El Padre de la Victoria" ===
+==== Serie A ====
+{{Extracto|Torneo Intermedio 2024|fragmento=Serie A}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Serie B ====
+{{Extracto|Torneo Intermedio 2024|fragmento=Serie B}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+==== Final ====
+{{Partido
+|competición = [[Torneo Intermedio]]
+|fecha = {{fecha|4|8|2024}}
+|hora = 15:00 ([[UTC-03:00|UTC-3]])
+|local = {{AUF|Nacional}} 
+|resultado = 1:1''' (0:1)
+|visita = {{AUF|Peñarol}}
+|goleslocal = [[Gonzalo Petit|Petit]] {{gol|79}}
+|golesvisita = [[Leonardo Fernández López|Fernández]] {{gol|34}}
+|reporte = https://www.sofascore.com/football/match/club-nacional-de-football-penarol/CobsFob#id:12627887
+|estadio = [[Estadio Centenario]]
+|ciudad = [[Montevideo]]
+|asistencia =
+|resultado penalti = 8:7 
+|penaltis1 = [[Diego Polenta|Polenta]] {{penfallo}}<br>Petit {{pengol}}<br>[[Mauricio Pereyra|Pereyra]] {{pengol}}<br>[[Jeremía Recoba|Recoba]] {{pengol}}<br>[[Alexis Castro (futbolista)|Castro]] {{penfallo}}<br>[[Leandro Lozano|Lozano]] {{pengol}}<br>[[Guillermo López (futbolista)|López]] {{pengol}}<br>[[Sebastián Coates|Coates]] {{penfallo}}<br>[[Gabriel Báez|Báez]] {{pengol}}<br>[[Luis Mejía Cajar|Mejía]] {{pengol}}<br>Polenta {{pengol}}
+|penaltis2 = {{penfallo}} Fernández<br>{{pengol}} [[Guzmán Rodríguez|Rodríguez]]<br>{{pengol}} [[Diego Alejandro Sosa|Sosa]]<br>{{penfallo}} [[Nicolás Rossi|Rossi]]<br>{{pengol}} [[Washington Aguerre|Aguerre]]<br>{{pengol}} [[Leonardo Coelho|Coelho]]<br>{{pengol}} [[Damián García Graña|García]]<br>{{penfallo}} [[Maximiliano Olivera|Olivera]]<br>{{pengol}} [[Óscar Javier Méndez|Méndez]]<br>{{pengol}} [[Camilo Mayada|Mayada]]<br>{{penfallo}} Fernández
+|estado = plegada
+|árbitro = [[Esteban Ostojich]]
+}}
+<br>
+{{Campeón
+|imagen=Club Nacional de Football.png
+|equipo=[[Club Nacional de Football|Nacional]]
+|orden=5
+}}
+{{clear}}
+
+=== Torneo Clausura - "[[José Nasazzi]]" ===
+{{Extracto|Torneo Clausura 2024 (Uruguay)|fragmento=posiciones}}
+<!-- Para editar la tabla, editar la sección en el artículo principal y automáticamente se actualizará aquí. De esta forma se evita tener la tabla desactualizada. -->
+
+== Tabla anual ==
+{{#invoke:Football table|main|estilo=WDL
+|actualizado=completo
+|fuente=[https://auf.org.uy/uruguayo-1-division/ AUF]
+
+<!--Actualizar las posiciones de los equipos aquí-->
+|orden_equipo= PEÑ, NAC, BRI, DFS, CRL, DAN, RAC, WAN, RIV, MMI, PRO, LIV, CRR, RAM, FNX, DPM
+
+<!--Actualizar las clasificaciones de los equipos aquí (definidas a continuación)-->
+|resultado1=CP |resultado2=FG |resultado3=SF |resultado4=PF |resultado5=CS |resultado6=CS |resultado7=CS |resultado8=CS
+|resultado14=DE |resultado15=DE 
+|resultado16=DE
+<!--Actualice los resultados de los equipos aquí y luego (si es necesario) las posiciones anteriores. No olvides actualizar la fecha anterior (parámetro "actualizado")-->
+|ganados_BRI=18 |empates_BRI=6 |perdidos_BRI=13 |gf_BRI=46 |gc_BRI=40 <!-- Boston River -->
+|ganados_CRR=9 |empates_CRR=12 |perdidos_CRR=16 |gf_CRR=36 |gc_CRR=50 <!-- Cerro -->
+|ganados_CRL=15 |empates_CRL=9 |perdidos_CRL=13 |gf_CRL=37 |gc_CRL=34 <!-- Cerro Largo -->
+|ganados_DAN=13 |empates_DAN=14 |perdidos_DAN=10 |gf_DAN=38 |gc_DAN=37 <!-- Danubio -->
+|ganados_DFS=16 |empates_DFS=11 |perdidos_DFS=10 |gf_DFS=55 |gc_DFS=39 <!-- Defensor Sporting -->
+|ganados_DPM=7 |empates_DPM=9 |perdidos_DPM=21 |gf_DPM=31 |gc_DPM=52 <!-- Deportivo Maldonado -->
+|ganados_FNX=10 |empates_FNX=7 |perdidos_FNX=20 |gf_FNX=35 |gc_FNX=54 <!-- Fénix -->
+|ganados_LIV=9 |empates_LIV=12 |perdidos_LIV=16 |gf_LIV=41 |gc_LIV=50 <!-- Liverpool -->
+|ganados_MMI=9 |empates_MMI=13 |perdidos_MMI=15 |gf_MMI=36 |gc_MMI=53 <!-- Miramar Misiones -->
+|ganados_WAN=13 |empates_WAN=9 |perdidos_WAN=15 |gf_WAN=41 |gc_WAN=49 <!-- Montevideo Wanderers -->
+|ganados_NAC=26 |empates_NAC=8 |perdidos_NAC=3 |gf_NAC=86 |gc_NAC=32 <!-- Nacional -->
+|ganados_PEÑ=29 |empates_PEÑ=6 |perdidos_PEÑ=2 |gf_PEÑ=73 |gc_PEÑ=17 <!-- Peñarol -->
+|ganados_PRO=10 |empates_PRO=10 |perdidos_PRO=17 |gf_PRO=42 |gc_PRO=60 <!-- Progreso -->
+|ganados_RAC=13 |empates_RAC=13 |perdidos_RAC=11 |gf_RAC=46 |gc_RAC=42 <!-- Racing -->
+|ganados_RAM=10 |empates_RAM=9 |perdidos_RAM=18 |gf_RAM=35 |gc_RAM=58 <!-- Rampla Juniors -->
+|ganados_RIV=10 |empates_RIV=10 |perdidos_RIV=17 |gf_RIV=43 |gc_RIV=54 <!-- River Plate -->
+
+<!--Definiciones de equipo (enlaces wiki en la tabla)-->
+|nombre_BRI={{AUF|Boston River}}
+|nombre_CRR={{AUF|Cerro}}
+|nombre_CRL={{AUF|Cerro Largo}}
+|nombre_DAN={{AUF|Danubio}}
+|nombre_DFS={{AUF|Defensor Sporting}}
+|nombre_DPM={{AUF|Deportivo Maldonado}}
+|nombre_FNX={{AUF|Fénix}}   
+|nombre_LIV={{AUF|Liverpool}}
+|nombre_MMI={{AUF|Miramar Misiones}}
+|nombre_WAN={{AUF|Montevideo Wanderers}}
+|nombre_NAC={{AUF|Nacional}}
+|nombre_PEÑ={{AUF|Peñarol}}
+|nombre_PRO={{AUF|Progreso}}
+|nombre_RAC={{AUF|Racing}}
+|nombre_RAM={{AUF|Rampla Juniors}}
+|nombre_RIV={{AUF|River Plate}}
+
+<!--Definiciones de las columnas de clasificación y descenso, usar verde para los mejores clasificados, luego azul seguido de amarillo. Los diferentes niveles de las mismas competiciones deberían tener diferentes tonos de color como verde1, verde2, etc.-->
+|color_CP = verde1
+|color_FG = verde2
+|color_SF = verde3
+|color_PF = verde4
+|color_CS = azul1
+|color_DE = rojo1
+
+<!--Configuración y reglas de tabla-->
+|reglas_clasificacion = 1) puntos; 2) diferencia de goles; 3) número de goles marcados.
+}}
+
+{| border="1" cellspacing="0" cellpadding="3" align="center" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #88DE88;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Final''' del Campeonato Uruguayo 2024 y a la '''Fase de grupos''' de la [[Copa Libertadores 2025]].
+|-
+| width="20" style="background: #9DEF9D;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase de grupos''' de la [[Copa Libertadores 2025]].
+|-
+| width="20" style="background: #BCF9BC;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase 2''' de la [[Copa Libertadores 2025]].
+|-
+| width="20" style="background: #D0FFD0;" |[[Archivo:Conmebol-libertadores.svg|50px]]
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Fase 1''' de la [[Copa Libertadores 2025]].
+|-
+| width="20" style="background: #C1DCF1;" |[[Archivo:Conmebol-sudamericana.svg|50px]]
+| align="left" bgcolor="#ffffff" |En zona de clasificación a la '''Primera fase''' de la [[Copa Sudamericana 2025]].
+|-
+| width="20" style="background: #FFB0B0" |[[Archivo:Logo_Campeonato_Uruguayo_Segunda_División_Profesional.png|50px]]
+| align="left" bgcolor="#ffffff" |Descendieron al [[Campeonato Uruguayo de Segunda División 2025]] por promedio. 
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+|{{AUF|Peñarol}}
+| bgcolor="#C1DCF1" |5
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#88DE88" |'''1'''
+|- style="font-size: 86%;"
+|{{AUF|Nacional}}
+| bgcolor="#D0FFD0" |4
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+|- style="font-size: 86%;"
+|{{AUF|Boston River}}
+| bgcolor="#9DEF9D" |2
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+|- style="font-size: 86%;"
+|{{AUF|Defensor Sporting}}
+|10*
+| bgcolor="#C1DCF1" |6*
+| bgcolor="#D0FFD0" |4*
+| bgcolor="#C1DCF1" |5*
+| bgcolor="#C1DCF1" |6*
+| bgcolor="#D0FFD0" |4*
+| bgcolor="#C1DCF1" |5*
+| bgcolor="#C1DCF1" |5*
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+| bgcolor="#D0FFD0" |4
+|- style="font-size: 86%;"
+|{{AUF|Cerro Largo}}
+|13
+|10
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+|- style="font-size: 86%;"
+|{{AUF|Danubio}}
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |5
+|9
+| bgcolor="#C1DCF1" |7
+|9
+|10
+|9
+|10
+|10
+|9
+| bgcolor="#C1DCF1" |8
+|11
+|12
+|15
+|14
+|12
+|11
+|13
+|9
+|10
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+|- style="font-size: 86%;"
+|{{AUF|Racing}}
+| bgcolor="#C1DCF1" |7
+| bgcolor="#BCF9BC" |3
+| bgcolor="#C1DCF1" |7
+|9
+|11
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+|9
+|10
+|10
+|11
+|10
+|9
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+|- style="font-size: 86%;"
+|{{AUF|Montevideo Wanderers}}
+|9
+|12
+|13
+|13
+|10
+|11
+|13
+|13
+|12
+|11
+|11
+|12
+|9
+|9
+|9
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+|10
+|10
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+|- style="font-size: 86%;"
+|{{AUF|River Plate}}
+|16
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |8
+|10
+|10
+|11
+|13
+|13
+|14
+|16
+|14
+|14
+|15
+|14
+|13
+|12
+|12
+|13
+|13
+|12
+|13
+|12
+|13
+|14
+|14
+|14
+|14
+|13
+|9
+|9
+|- style="font-size: 86%;"
+|{{AUF|Miramar Misiones}}
+|12
+|16
+|16
+|14
+|14
+|15
+|14
+|14
+|13
+|15
+|15
+|15
+|16
+|16
+|16
+|15
+|12
+|11
+|13
+|13
+|16
+|16
+|15
+|15
+|15
+|14
+|14
+|14
+|14
+|14
+|13
+|13
+|12
+|11
+|11
+|12
+|10
+|- style="font-size: 86%;"
+|{{AUF|Progreso}}
+| bgcolor="#88DE88" |'''1'''
+| bgcolor="#C1DCF1" |8*
+| bgcolor="#C1DCF1" |5*
+| bgcolor="#BCF9BC" |3*
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#9DEF9D" |2
+| bgcolor="#BCF9BC" |3
+| bgcolor="#BCF9BC" |3
+| bgcolor="#D0FFD0" |4
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |5
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+| bgcolor="#C1DCF1" |8
+|9
+|9
+|9
+|10
+|9
+|9
+|9
+|9
+|9
+|10
+|11
+|- style="font-size: 86%;"
+|{{AUF|Liverpool}}
+| bgcolor="#C1DCF1" |6
+|9
+|11
+|11
+|12
+|12
+|10
+|9
+|9
+|10
+|9
+| bgcolor="#C1DCF1" |7
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |6
+| bgcolor="#C1DCF1" |8
+|10
+|10
+| bgcolor="#C1DCF1" |8
+|11
+|11
+|13
+|14
+|14
+|14
+|14
+|15
+|15
+|15
+|15
+|15
+|15
+|15
+|15
+|15
+|15
+|15
+|12
+|- style="font-size: 86%;"
+|{{AUF|Cerro}}
+| bgcolor="#C1DCF1" |8
+|13
+|14
+|15
+|15
+|16
+|12
+|12
+|11
+|13
+|14
+|13
+|14
+|12
+|10
+|9
+|9
+|9
+|12
+|12
+|10
+|9
+|9
+|10
+|9
+|11
+|11
+|11
+|13
+|9
+|12
+|12
+|11
+|10
+|10
+|11
+|13
+|- style="font-size: 86%;"
+|{{AUF|Rampla Juniors}}
+|11*
+|14*
+|15*
+|16*
+|16*
+|13*
+|15*
+|16*
+|15
+|14
+|13
+|14
+|13
+|10
+|12
+|11
+|15
+|16
+|16
+|14
+|11
+|12
+|11
+|9
+|11
+|10
+|10
+|10
+|10
+|11
+|10
+|10
+|10
+|12
+|12
+|13
+|14
+|- style="font-size: 86%;"
+|{{AUF|Fénix}}
+|15
+|11
+|12
+|12
+|13
+|14
+|16
+|15
+|16
+|16
+|16
+|16
+|15
+|14
+|15
+|16
+|13
+|12
+| bgcolor="#C1DCF1" |8
+|9
+|12
+|11
+|13
+|13
+|12
+|12
+|13
+|12
+|11
+|12
+|11
+|11
+|13
+|13
+|14
+|14
+|15
+|- style="font-size: 86%;"
+| {{AUF|Deportivo Maldonado}}
+|14
+|15
+|10
+|10
+| bgcolor="#C1DCF1" |8
+|9
+|11
+|11
+|14
+|12
+|12
+|9
+|10
+|11
+|11
+|13
+|14
+|15
+|15
+|16
+|15
+|15
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|16
+|}
+
+== Tabla del descenso ==
+{| align="center" border="0" cellspacing="0" cellpadding="3" style="font-size: 90%; border-collapse:collapse"
+! width="30" |<span style="color:#000000">{{abreviatura|Pos.|Posición}}</span>
+! width="180" |<span style="color:#000000">Equipo</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2023|Partidos Jugados 2023}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2023|Puntos Tabla Anual 2023}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PJ 2024|Partidos Jugados 2024}}</span>
+! width="59" |<span style="color:#000000">{{abreviatura|PTS 2024|Puntos Tabla Anual 2024}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PJ|Partidos Jugados}}</span>
+! width="50" |<span style="color:#000000">{{abreviatura|PTS|Puntos Totales}}</span>
+! width="45" |<span style="color:#000000">{{abreviatura|DG|Diferencia de goles}}</span>
+! width="70" |<span style="color:#000000">{{abreviatura|Prom.|Promedio}}</span>
+|- bgcolor="#f5f5f5" align="center"
+|'''1.°'''
+| align="left" |{{AUF|Peñarol}}
+|37
+|69
+| 37
+| 93
+|74
+|'''162'''
+| +77
+|'''2,189'''
+|- bgcolor="#f5f5f5" align="center"
+|'''2.°'''
+| align="left" |{{AUF|Nacional}}
+|37
+|64
+| 37
+| 86
+|74
+|'''150'''
+| +78
+|'''2,027'''
+|- bgcolor="#f5f5f5" align="center"
+|'''3.°'''
+| align="left" |{{AUF|Defensor Sporting}}
+|37
+|60
+| 37
+| 59
+|74
+|'''119'''
+| +41
+|'''1,608'''
+|- bgcolor="#f5f5f5" align="center"
+|'''4.°'''
+| align="left" |{{AUF|Liverpool}}
+|37
+|74
+| 37
+| 39
+|74
+|'''113'''
+| +18
+|'''1,527'''
+|- bgcolor="#f5f5f5" align="center"
+|'''5.°'''
+| align="left" |{{AUF|Cerro Largo}}
+| 37
+| 50
+| 37
+| 54
+| 74
+|'''104'''
+| +2
+|'''1,405'''
+|- bgcolor="#f5f5f5" align="center"
+|'''6.°'''
+| align="left" |{{AUF|Racing}}
+|37
+|50
+| 37
+| 52
+|74
+|'''102'''
+| +3
+|'''1,378'''
+|- bgcolor="#f5f5f5" align="center"
+|'''7.°'''
+| align="left" |{{AUF|Danubio}}
+|37
+|48
+| 37
+| 53
+|74
+|'''101'''
+| +5
+|'''1,365'''
+|- bgcolor="#f5f5f5" align="center"
+|'''8.°'''
+| align="left" |{{AUF|Boston River}}
+| 37
+| 41
+| 37
+| 60
+| 74
+|'''101'''
+| 0
+|'''1,365'''
+|- bgcolor="#f5f5f5" align="center"
+|'''9.°'''
+| align="left" |{{AUF|Montevideo Wanderers}}
+|37
+|50
+| 37
+| 48
+|74
+|'''98'''
+| −9
+|'''1,324'''
+|- bgcolor="#f5f5f5" align="center"
+|'''10.°'''
+| align="left" |{{AUF|River Plate}}
+|37
+|48
+| 37
+| 40
+|74
+|'''88'''
+| −20
+|'''1,189'''
+|- bgcolor="#f5f5f5" align="center"
+|'''11.°'''
+| align="left" |{{AUF|Cerro}}
+| 37
+| 43
+| 37
+| 39
+| 74
+|'''82'''
+| −18
+|'''1,108'''
+|- bgcolor="#f5f5f5" align="center"
+|'''12.°'''
+| align="left" |{{AUF|Miramar Misiones}}
+| -
+| -
+| 37
+| 40
+| 37
+|'''40'''
+| −17
+|'''1,081'''
+|- bgcolor="#f5f5f5" align="center"
+|'''13.°'''
+| align="left" |{{AUF|Progreso}}
+| -
+| -
+| 37
+| 40
+| 37
+|'''40'''
+| −18
+|'''1,081'''
+|- bgcolor="#FFB0B0" align="center"
+|'''14.°'''
+| align="left" |'''{{AUF|Rampla Juniors}} (D)'''
+| -
+| -
+| 37
+| 39
+| 37
+|'''39'''
+| −23
+|'''1,054'''
+|- bgcolor="#FFB0B0" align="center"
+|'''15.°'''
+| align="left" |'''{{AUF|Fénix}} (D)'''
+| 37
+| 37
+| 37
+| 37
+| 74
+|'''74'''
+| −33
+|'''1,000'''
+|- bgcolor="#FFB0B0" align="center"
+|'''16.°'''
+| align="left" |'''{{AUF|Deportivo Maldonado}} (D)'''
+|37
+|43
+| 37
+| 30
+|74
+|'''73'''
+| −37
+|'''0,986'''
+|- align="center"
+| colspan="10" style="color:#000000;" |Última actualización: 2 de diciembre de 2024
+|}
+{| align="center"
+|
+{| border="1" cellspacing="0" cellpadding="3" bgcolor="#F7F8FF" style="font-size: 95%; border: gray solid 1px; border-collapse: collapse;text-align:center;"
+| width="20" style="background: #FFB0B0" |[[Archivo:Logo_Campeonato_Uruguayo_Segunda_División_Profesional.png|50px]]
+| align="left" bgcolor="#ffffff" |Descendieron al [[Campeonato Uruguayo de Segunda División 2025]]
+|}
+|}
+
+=== Evolución de la clasificación ===
+{| class="wikitable sortable" width="100%" style="text-align:center;"
+! rowspan="2" align="left" style="font-size: 100%;" |Jornada /
+Equipo
+!1
+!2
+!3
+!4
+!5
+!6
+!7
+!8
+!9
+!10
+!11
+!12
+!13
+!14
+!15
+!16
+!17
+!18
+!19
+!20
+!21
+!22
+!23
+!24
+!25
+!26
+!27
+!28
+!29
+!30
+!31
+!32
+!33
+!34
+!35
+!36
+!37
+|- style="font-size: 86%;"
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+|- style="font-size: 86%;"
+|{{AUF|Peñarol}}
+|3
+|3
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|- style="font-size: 86%;"
+|{{AUF|Nacional}}
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|3
+|3
+|3
+|3
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|2
+|- style="font-size: 86%;"
+|{{AUF|Defensor Sporting}}
+|5*
+|5*
+|5*
+|5*
+|5*
+|5*
+|5*
+|5*
+|5
+|5
+|5
+|5
+|5
+|5
+|4
+|4
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|- style="font-size: 86%;"
+|{{AUF|Liverpool}}
+|2
+|2
+|3
+|3
+|3
+|3
+|3
+|3
+|3
+|4
+|4
+|4
+|4
+|3
+|3
+|3
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|4
+|- style="font-size: 86%;"
+|{{AUF|Cerro Largo}}
+|9
+|9
+|6
+|6
+|6
+|6
+|8
+|7
+|7
+|7
+|6
+|6
+|6
+|8
+|6
+|7
+|6
+|6
+|6
+|6
+|6
+|6
+|7
+|7
+|7
+|8
+|7
+|8
+|8
+|8
+|8
+|9
+|8
+|8
+|7
+|7
+|5
+|- style="font-size: 86%;"
+|{{AUF|Racing}}
+|8
+|6
+|7
+|8
+|10
+|7
+|7
+|6
+|6
+|6
+|7
+|7
+|7
+|7
+|7
+|6
+|7
+|7
+|7
+|9
+|9
+|9
+|10
+|10
+|10
+|9
+|9
+|9
+|9
+|9
+|9
+|8
+|9
+|7
+|8
+|8
+|6
+|- style="font-size: 86%;"
+|{{AUF|Danubio}}
+|6
+|7
+|9
+|7
+|7
+|9
+|9
+|9
+|10
+|8
+|9
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|10
+|8
+|8
+|8
+|6
+|6
+|6
+|6
+|5
+|7
+|6
+|6
+|5
+|6
+|6
+|5
+|7
+|- style="font-size: 86%;"
+|{{AUF|Boston River}}
+|12
+|11
+|11
+|11
+|11
+|10
+|10
+|10
+|11
+|11
+|11
+|8
+|8
+|6
+|8
+|9
+|9
+|9
+|8
+|7
+|8
+|10
+|9
+|9
+|9
+|7
+|8
+|7
+|6
+|5
+|5
+|5
+|6
+|5
+|5
+|6
+|8
+|- style="font-size: 86%;"
+|{{AUF|Montevideo Wanderers}}
+|7
+|8
+|10
+|10
+|8
+|11
+|11
+|11
+|9
+|10
+|8
+|9
+|9
+|9
+|9
+|8
+|8
+|8
+|9
+|8
+|7
+|7
+|6
+|5
+|5
+|5
+|5
+|5
+|7
+|6
+|7
+|7
+|7
+|9
+|9
+|9
+|9
+|- style="font-size: 86%;"
+|{{AUF|River Plate}}
+|10
+|10
+|8
+|9
+|9
+|8
+|6
+|8
+|8
+|9
+|10
+|11
+|11
+|11
+|11
+|12
+|12
+|11
+|11
+|11
+|11
+|12
+|11
+|11
+|12
+|13
+|12
+|11
+|10
+|10
+|12
+|12
+|11
+|10
+|10
+|10
+|10
+|- style="font-size: 86%;"
+|{{AUF|Cerro}}
+|11
+|12
+|13
+|13
+|13
+|13
+|13
+|12
+|12
+|12
+|13
+|13
+|13
+|12
+|12
+|11
+|11
+|12
+|12
+|12
+|12
+|11
+|12
+|13
+|11
+|12
+|13
+|13
+|13
+|12
+|13
+|13
+|13
+|12
+|12
+|11
+|11
+|- style="font-size: 86%;"
+|{{AUF|Miramar Misiones}}
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |14
+|13
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|13
+|13
+|13
+|12
+|- style="font-size: 86%;"
+|{{AUF|Progreso}}
+|1
+|1*
+|1*
+|1*
+|1
+|1
+|1
+|1
+|1
+|1
+|1
+|2
+|2
+|4
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|5
+|6
+|8
+|10
+|10
+|10
+|11
+|11
+|10
+|10
+|10
+|11
+|11
+|12
+|13
+|- style="font-size: 86%;"
+| {{AUF|Rampla Juniors}}
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |16*
+| bgcolor="#FFB0B0" |16*
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |15*
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|13
+|12
+|13
+|11
+|11
+|12
+|12
+|13
+|11
+|11
+|12
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+|- style="font-size: 86%;"
+|{{AUF|Fénix}}
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+|- style="font-size: 86%;"
+|{{AUF|Deportivo Maldonado}}
+|13
+|13
+|12
+|12
+|12
+|12
+|12
+|13
+|13
+|13
+|12
+|12
+|12
+|13
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+|13
+|13
+|13
+|13
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |14
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |15
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+| bgcolor="#FFB0B0" |16
+|}
+
+== Definición del campeonato ==
+Peñarol tras haber ganado el Torneo Apertura, el Torneo Clausura, y también por haber sumado más puntos en la tabla anual, se consagró campeón automáticamente sin necesidad de jugar las finales.
+
+{| class="wikitable" style="font-size:95%"
+!Equipo
+!Método de clasificación
+|-
+| rowspan="3" |{{AUF|Peñarol}}
+|Campeón del [[Torneo Apertura 2024 (Uruguay)|Torneo Apertura]]
+|-
+|Campeón del [[Torneo Clausura 2024 (Uruguay)|Torneo Clausura]]
+|-
+|Ganador de la Tabla Anual
+|}
+{| border="0" cellpadding="0" cellspacing="0" style="font-size: 90%; margin:1em 2em 1em 1em;"
+|&nbsp;
+| colspan="2" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Semifinal
+| colspan="2" |
+| colspan="3" align="center" bgcolor="#f2f2f2" style="border:1px solid #aaa;" |Final
+|-
+|&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="20" |&nbsp;
+| width="20" |&nbsp;
+| width="140" |&nbsp;
+| width="25" |&nbsp;
+| width="25" |&nbsp;
+|-
+| height="6" |
+| colspan="6" |&nbsp;
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Peñarol}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="6" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Peñarol}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+| rowspan="2" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+|
+|
+|
+|
+|-
+| height="7" |
+| colspan="4" |
+| colspan="2" |
+|
+|-
+| height="6" |
+| colspan="3" align="center" style="border-width:0 2px 0 0; border-style:solid;border-color:black;" |
+| align="center" style="border-width:0 0 2px 0; border-style:solid;border-color:black;" |
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Peñarol}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+|-
+| height="3" |
+| colspan="3" |
+|
+| bgcolor="#f9f9f9" style="border:1px solid #aaa;" |{{AUF|Peñarol}}
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+| align="center" bgcolor="#f9f9f9" style="border:1px solid #aaa;" |–
+|-
+| height="6" |
+| colspan="3" |
+|
+|
+|
+|
+|}
+<br />
+{{clear}}
+{| cellspacing=0 width=100%
+|-
+|align="center" |[[Archivo:Silueta trofeo Campeonato Uruguayo.png|100x100px]]
+|-
+|align=center|{{Bandera|Uruguay|tamaño=50px}}
+|-
+| align="center" |'''Campeón Uruguayo 2024<br>[[Archivo:Escudo-penarol-2015.svg|60px]]<br />[[Club Atlético Peñarol|Peñarol]]<br />52º título'''{{Refn|La controversia parte de la cantidad de Campeonatos Uruguayos obtenidos por Peñarol, que varía si se lo considera como la continuación del CURCC (52) o no (47). Al respecto, véase la [[Decanato en el fútbol uruguayo|controversia por el decanato]].|name="Peñarol+CURCC/Títulos"|group=n.}}
+|}
+
+== Estadísticas ==
+=== Máximos goleadores ===
+{| class="wikitable sortable" border="1" style="font-size:95%;" width="45%"
+!Jugador
+!Club
+![[Archivo:Soccerball_shade.svg|15x15px|Goles]]
+!PJ
+!{{Abreviatura|GPP|Goles por partido}}
+|- style="background: #d0e7ff;
+|{{bandera|Uruguay}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''
+|'''{{AUF|Peñarol}}'''
+|<center>'''16'''
+|<center>'''36'''
+|<center>'''0.44'''
+|-
+|{{bandera|Uruguay}} [[Bruno Damiani]]
+|{{AUF|Boston River}}
+|<center>12
+|<center>33
+|<center>0.39
+|-
+|{{bandera|Uruguay}} [[Octavio Rivero]]
+|{{AUF|Defensor Sporting}}
+|<center>12
+|<center>17
+|<center>0.7
+|}
+
+=== Tripletes o más ===
+A continuación se detallan los tripletes conseguidos a lo largo del Campeonato Uruguayo.
+
+{| align="left" cellpadding="2" cellspacing="0" style="background: #E6EEE6; border: 1px #aaa solid; border-collapse: collapse; font-size: 85%;" width="75%"
+|- style="color:black;" bgcolor="#ccddcc"
+! Fecha
+! Jugador
+! Goles
+! Local
+! 
+! Resultado
+! 
+! Visitante
+! {{abreviación|Rep.|Reporte}}
+|- align=center bgcolor="#f9f9f9"
+| 28/04/2024
+|align=left|{{bandera|URU}} [[Sebastián Fernández Miglierina|Sebastián Fernández]]
+|{{gol|61}} {{gol|68}} {{gol|90+6}}
+| [[Club Sportivo Miramar Misiones|Miramar Misiones]] || [[Archivo:Mini_Free_Logo_Miramar_Misiones.png|18px]]
+|3 – 5
+|[[Archivo:Danubio_Futbol_Club.png|15px]]||'''[[Danubio Fútbol Club|Danubio]]'''
+|T. Apertura {{nowrap|[https://www.sofascore.com/miramar-misiones-danubio/DobsFMc#id:12256679 Fecha 10]}}
+|- align=center bgcolor="#f9f9f9"
+|02/06/2024
+|align=left|{{bandera|URU}} [[Octavio Rivero]]
+|{{gol|41}} {{gol|85}} {{gol|89}}
+|{{nowrap|'''[[Defensor Sporting Club|Defensor Sporting]]'''}} || 
+|3 – 0
+|[[Archivo:Mini_Free_Logo_Miramar_Misiones.png|18px]] || {{nowrap|[[Club Sportivo Miramar Misiones|Miramar Misiones]]}}
+|T. Apertura {{nowrap|[https://www.sofascore.com/miramar-misiones-defensor-sporting/EobsFMc#id:12367027 Fecha 15]}}
+|- align=center bgcolor="#f9f9f9"
+| 22/09/2024
+|align=left|{{bandera|URU}} [[Facundo Batista]]
+|{{gol|1}} {{gol|14}} {{gol|62}}
+| [[Club Atlético Cerro|Cerro]] || [[Archivo:CACerro_logo.png|18px]]
+|0 – 5
+|[[Archivo:Escudo_del_Club_Atlético_Peñarol.svg|15px]]||'''[[Club Atlético Peñarol|Peñarol]]'''
+|T. Clausura {{nowrap|[https://www.sofascore.com/es/football/match/cerro-penarol/CobslPi Fecha 4]}}
+|- align=center bgcolor="#f9f9f9"
+|29/09/2024
+|align=left|{{bandera|URU}} [[Marcos Camarda]]
+|{{gol|31}} {{gol|45+3}} {{gol|54}}
+|{{nowrap|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''}} ||[[File:Club Atletico River Plate.svg|15px]]
+|4 – 3
+| || {{nowrap|[[Centro Atlético Fénix|Fénix]]}}
+|T. Clausura {{nowrap|[https://www.sofascore.com/es/football/match/river-plate-uy-fenix/yobsMob#id:12871320 Fecha 5]}}
+|}
+{{clear}}
+
+=== Autogoles ===
+{| class="sortable" border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f9f9f9; border: 1px solid; border-collapse: collapse; font-size: 90%; text-align: center;"
+|- style="background:Gainsboro;"
+! width="7%" |Fecha
+! width="20%" |Jugador
+! width="15%" |Minuto
+! width="20%" |Local
+! class="unsortable" width="1%"  |Resultado
+! width="20%" |Visitante
+! width="18%" |Jornada
+|- 
+|17/02/2024
+|{{bandera|tamaño=20px|URU}} [[Mauro Alfonso]]
+|{{autogol|86}}, 1 - 1
+|'''[[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|1 – 2
+|[[Club Atlético Boston River|Boston River]]
+|Apertura [https://www.transfermarkt.es/club-deportivo-maldonado_ca-boston-river/index/spielbericht/4281562 Fecha 1]
+|- 
+|27/03/2024
+|{{bandera|tamaño=20px|URU}} [[Andrés Madruga]]
+|{{autogol|27}}, 2 - 1
+|[[Club Atlético Progreso|Progreso]]
+|4 – 2
+|'''[[Rampla Juniors Fútbol Club|Rampla Juniors]]'''
+|Apertura [https://www.transfermarkt.es/ca-progreso_rampla-juniors-fc/index/spielbericht/4281571 Fecha 2]
+|- 
+|30/03/2024
+|{{bandera|tamaño=20px|URU}} [[Yonatan Irrazabal]]
+|{{autogol|90+3}}, 1 - 0
+|[[Liverpool Fútbol Club|Liverpool]]
+|1 – 1
+|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|Apertura [https://www.transfermarkt.es/liverpool-fc-montevideo_ca-river-plate-montevideo/index/spielbericht/4281608 Fecha 6]
+|- 
+|31/03/2024
+|{{bandera|tamaño=20px|URU}} [[Hernán Menosse]]
+|{{autogol|35}}, 2 - 1
+|[[Club Atlético Progreso|Progreso]]
+|3 – 1
+|'''[[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|Apertura [https://www.transfermarkt.es/ca-progreso_club-deportivo-maldonado/index/spielbericht/4281605 Fecha 6]
+|- 
+|16/04/2024
+|{{bandera|tamaño=20px|URU}} [[Enzo Gabriel Martínez|Enzo Martínez]]
+|{{autogol|64}}, 1 - 3
+|[[Montevideo Wanderers Fútbol Club|Wanderers]]
+|2 – 3
+|'''[[Liverpool Fútbol Club|Liverpool]]'''
+|Apertura [https://www.transfermarkt.es/montevideo-wanderers_liverpool-fc-montevideo/index/spielbericht/4281624 Fecha 8]
+|- 
+|29/04/2024
+|{{bandera|tamaño=20px|URU}} Tiago Galletto
+|{{autogol|23}}, 2 - 0
+|[[Club Atlético Peñarol|Peñarol]]
+|3 – 0
+|'''[[Club Atlético River Plate (Uruguay)|River Plate]]'''
+|Apertura [https://www.transfermarkt.es/ca-penarol_ca-river-plate-montevideo/index/spielbericht/4281638 Fecha 10]
+|- 
+|03/05/2024
+|{{bandera|tamaño=20px|ECU}} [[Óscar Quiñónez]]
+|{{autogol|43}}, 2 - 1
+|[[Club Nacional de Football|Nacional]]
+|4 – 2
+|'''[[Racing Club de Montevideo|Racing]]'''
+|Apertura [https://www.transfermarkt.es/club-nacional_racing-club-de-montevideo/index/spielbericht/4281648 Fecha 11]
+|- 
+|19/05/2024
+|{{bandera|tamaño=20px|URU}} Luis Femia
+|{{autogol|74}}, 2 - 0
+|[[Club Atlético Boston River|Boston River]]
+|2 – 0
+|'''[[Club Atlético Cerro|Cerro]]'''
+|Apertura [https://www.transfermarkt.es/ca-boston-river_ca-cerro/index/spielbericht/4281662 Fecha 13]
+|- 
+|23/05/2024
+|{{bandera|tamaño=20px|URU}} [[Martín Gianoli]]
+|{{autogol|43}}, 0 - 1
+|'''[[Club Atlético Peñarol|Peñarol]]'''
+|3 – 1
+|[[Club Atlético Progreso|Progreso]]
+|Apertura [https://www.transfermarkt.es/ca-penarol_ca-progreso/index/spielbericht/4281672 Fecha 14]
+|-
+|03/06/2024
+|{{bandera|tamaño=20px|URU}} [[Mauro Goicoechea]]
+|{{autogol|89}}, 1 - 1
+|'''[[Danubio Fútbol Club|Danubio]]'''
+|1 – 1
+|[[Club Deportivo Maldonado|Deportivo Maldonado]]
+|Apertura [https://www.transfermarkt.es/danubio-fc_club-deportivo-maldonado/index/spielbericht/4281680 Fecha 15]
+|-
+|15/06/2024
+|{{bandera|tamaño=20px|URU}} [[Santiago Ramírez (futbolista)|Santiago Ramírez]]
+|{{autogol|83}}, 1 - 1
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|1 – 1
+|'''[[Club Deportivo Maldonado|Deportivo Maldonado]]'''
+|Intermedio [https://www.transfermarkt.es/ca-river-plate-montevideo_club-deportivo-maldonado/index/spielbericht/4355958 Fecha 2]
+|-
+|18/08/2024
+|{{bandera|tamaño=20px|URU}} [[Nicolás Rodríguez Charquero|Nicolás Rodríguez]]
+|{{autogol|45+2}}, 1 - 2
+|[[Club Atlético River Plate (Uruguay)|River Plate]]
+|3 – 3
+|'''[[Club Nacional de Football|Nacional]]'''
+|Clausura [https://www.sofascore.com/es/football/match/river-plate-uy-club-nacional/FobsMob#id:12652723 Fecha 1]
+|-
+|28/09/2024
+|{{bandera|tamaño=20px|URU}} [[Mario Risso]]
+|{{autogol|46}}, 0 - 2
+|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]'''
+|2 – 2
+|[[Danubio Fútbol Club|Danubio]]
+|Clausura [https://www.sofascore.com/es/football/match/montevideo-wanderers-danubio/DobsPob#id:12870995 Fecha 5]
+|-
+|05/10/2024
+|{{bandera|tamaño=20px|URU}} [[Matías Aguirregaray]]
+|{{autogol|80}}, 3 - 2
+|[[Club Atlético Boston River|Boston River]]
+|3 – 2
+|'''[[Montevideo Wanderers Fútbol Club|Wanderers]]'''
+|Clausura [https://www.sofascore.com/es/football/match/boston-river-montevideo-wanderers/PobsvZub#id:12893047 Fecha 6]
+|-
+|16/11/2024
+|{{bandera|tamaño=20px|URU}} [[Sebastián Coates]]
+|{{autogol|82}}, 2 - 3
+|'''[[Club Nacional de Football|Nacional]]'''
+|5 – 2
+|[[Club Deportivo Maldonado|Deportivo Maldonado]]
+|Clausura [https://www.sofascore.com/es/football/match/deportivo-maldonado-club-nacional/FobsJob#id:13108786 Fecha 13]
+|}
+{| class="sortable" align="center" cellpadding="2" cellspacing="0" style="background: #; border-collapse: collapse; font-size: 85%;" width=75%
+|<center><small>''Datos actualizados a '''{{fecha2|16|11|2024}}.'''''</small></center>
+|}
+{{clear}}
+
+== Premios AUF ==
+La [[Asociación Uruguaya de Fútbol|AUF]], con el apoyo de la [[Mutual Uruguaya de Futbolistas Profesionales]], premia a los mejores jugadores, técnicos y árbitros del torneo. El Equipo Técnico de análisis para designar las premiaciones estuvo integrado por Eduardo Arismendi, Gustavo Bañales, Luciano Cafú Barbosa, Pablo Fandiño, Álvaro Fuerte, Ernesto Filippi, [[Gregorio Pérez]], [[Rodrigo Romano]], [[Jorge Seré]], Alejandro Bertoldi, [[Álvaro Gutiérrez Felscher|Álvaro Gutiérrez]] y [[Juan Manuel Olivera]].<ref>{{Cita web|url=https://www.auf.org.uy/el-proyecto-premios-auf-cumple-su-septima-temporada-consecutiva/|título=El proyecto Premios AUF cumple su séptima temporada consecutiva - AUF|fechaacceso=2024-04-13|sitioweb=www.auf.org.uy}}</ref>
+
+=== Premios mensuales ===
+{|border=1 width=100% cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Mes
+! Jugador del Mes
+! Joven Talento sub-21
+! Mejor Gol del Mes
+! Mejor atajada
+! Fechas
+! Referencia
+|-
+| Febrero - Marzo
+| {{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''<br>{{AUF|Peñarol}}
+| {{bandera|URU}} '''[[Luciano Rodríguez]]'''<br>{{AUF|Liverpool}}
+| {{bandera|URU}} '''[[Alex Silva Quiroga|Alex Silva]]'''<br>{{AUF|Progreso}}
+| {{bandera|PAN}} '''[[Luis Mejía Cajar|Luis Mejía]]'''<br>{{AUF|Nacional}}
+| 1-6 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-febrero-marzo-2024/ AUF]
+|-
+| Abril
+| {{bandera|URU}} '''[[Alex Silva Quiroga|Alex Silva]]'''<br>{{AUF|Progreso}}
+| {{bandera|URU}} '''[[Jeremía Recoba]]'''<br>{{AUF|Nacional}}
+| {{bandera|URU}} '''[[Emiliano Gómez]]'''<br>{{AUF|Boston River}}
+| {{bandera|PAN}} '''[[Luis Mejía Cajar|Luis Mejía]]'''<br>{{AUF|Nacional}}
+| 7-10 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-abril-2024/ AUF]
+|-
+|Mayo
+|{{bandera|URU}} '''[[Emiliano Gómez]]'''<br>{{AUF|Boston River}}
+|{{bandera|URU}} '''[[Facundo Bernal]]'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|URU}} '''[[Gianni Rodríguez]]'''<br>{{AUF|Boston River}}
+|{{bandera|PAR}} '''Pedro González'''<br>{{AUF|Fénix}}
+|11-14 Apertura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-mayo-2024/ AUF]
+|-
+|Junio
+|{{bandera|URU}} '''[[Octavio Rivero]]'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|URU}} '''[[Joaquín Lavega]]'''<br>{{AUF|River Plate}}
+|{{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Emiliano Denis|Darío Denis]]'''<br>{{AUF|Cerro}}
+|15 Apertura
+1-3 Intermedio
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-junio-2024/ AUF]
+|-
+|Julio
+|{{bandera|ARG}} '''[[Alexis Castro (futbolista)|Alexis Castro]]'''<br>{{AUF|Nacional}}
+|{{bandera|URU}} '''[[Damián García Graña|Damián García]]'''<br>{{AUF|Peñarol}}
+|{{bandera|ARG}} '''Tomás Adoryan'''<br>{{AUF|Rampla Juniors}}
+|{{bandera|URU}} '''Andrés Samurio'''<br>{{AUF|Rampla Juniors}}
+|4-7 Intermedio
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-julio-2024// AUF]
+|-
+|Agosto - Setiembre
+|{{bandera|URU}} '''[[Bruno Damiani]]'''<br>{{AUF|Boston River}}
+|{{bandera|URU}} '''[[Joaquín Lavega]]'''<br>{{AUF|River Plate}}
+|{{bandera|URU}} '''[[Gonzalo Petit]]'''<br>{{AUF|Nacional}}
+|{{bandera|URU}} '''Fabrizio Correa'''<br>{{AUF|River Plate}}
+|1-5 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-agosto-setiembre-2024/// AUF]
+|-
+|Octubre
+|{{bandera|URU}} '''[[Bruno Damiani]]'''<br>{{AUF|Boston River}}
+|{{bandera|URU}} '''[[Lucas Sanabria Magolé|Lucas Sanabria]]'''<br>{{AUF|Nacional}}
+|{{bandera|URU}} '''[[Juan Manuel Gutiérrez]]'''<br>{{AUF|Boston River}}
+|{{bandera|URU}} '''[[Mauro Goicoechea]]'''<br>{{AUF|Danubio}}
+|6-9 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-octubre-2024//// AUF]
+|-
+|Noviembre - Diciembre
+|{{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''Agustín Soria'''<br>{{AUF|Defensor Sporting}}
+|{{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Mauro Silveira]]'''<br>{{AUF|Wanderers}}
+|10-15 Clausura
+|[https://www.auf.org.uy/se-definieron-los-premios-auf-de-noviembre-diciembre-2024/ AUF]
+|}
+
+=== Premios anuales ===
+El 22 de enero de 2025 se realizó la ceremonia en la cual se entregaron los [[Premios AUF 2024|Premios AUF]] correspondientes a la temporada 2024.<ref>{{cita web|url=https://www.espn.com.uy/futbol/uruguay/nota/_/id/14699537/reconocimientos-mejores-2024-campeonato-uruguayo-premios-auf|título=Los reconocimientos a los mejores del 2024 en el Campeonato Uruguayo por los Premios AUF|fechaacceso=24 de enero de 2025|fecha=22 de enero de 2025|editorial=ESPN}}</ref>
+{| border="1" width="100%" cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Premio AUF
+! Jugador
+! Equipo
+|-
+|  '''Mejor jugador'''
+| {{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''
+| {{AUF|Peñarol}}
+|-
+|  '''Jugador del público'''
+| {{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''
+| {{AUF|Peñarol}}
+|-
+| '''Joven talento'''
+|'''{{bandera|URU}} [[Damián García Graña|Damián García]]'''
+|{{AUF|Peñarol}}
+|-
+| '''Mejor''' '''Director Técnico'''
+|'''{{bandera|URU}} [[Diego Aguirre]]'''
+|{{AUF|Peñarol}}
+|-
+| '''Mejor gol del año'''
+|'''{{bandera|URU}} [[Gonzalo Petit]]'''
+|{{AUF|Nacional}}
+|-
+| '''Mejor atajada del año'''
+|'''{{bandera|Panamá}} [[Luis Mejía Cajar|Luis Mejía]]'''
+|{{AUF|Nacional}}
+|-
+| '''Mejor debutante'''
+|[[Lucas Sanabria Magolé|'''Lucas Sanabria''']]
+|{{AUF|Nacional}}
+|-
+| '''Goleador'''
+|{{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]''' (16 goles en 36 PJ)
+|{{AUF|Peñarol}}
+|-
+| '''Valla menos vencida''':
+|{{bandera|URU}} '''[[Washington Aguerre]]''', {{bandera|URU}} '''[[Guillermo de Amores|Guillermo De Amores]]''', {{bandera|URU}} '''[[Randall Rodríguez]]''' (17 goles recibidos)
+|'''{{AUF|Peñarol}}'''
+|-
+| '''Jugador con más minutos en cancha'''
+|{{bandera|URU}} '''[[Kevin Dawson]]'''
+|{{AUF|Defensor Sporting}}
+|-
+| '''Mejor árbitro''':
+| colspan="2" |'''[[Esteban Ostojich]]'''
+|-
+| '''Fair Play''':
+| colspan="2" |'''{{AUF|Peñarol}}'''
+|}
+
+'''Equipo ideal''':
+{| border="1" width="100%" cellpadding="2" cellspacing="0" style="background: #f5f5f5; border: 1px solid darkgray; border-collapse: collapse; font-size: 85%; text-align: center; color: grey;"
+|- style="background:#205098; color:#FFFFFF;"
+! Arquero
+! Defensas
+! Mediocampistas
+! Delanteros
+|-
+| rowspan="4" | {{bandera|URU}} '''[[Washington Aguerre]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Leandro Lozano]]'''<br>{{AUF|Nacional}}
+|{{bandera|URU}} '''[[Eduardo Darias]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Maximiliano Silvera]]'''<br>{{AUF|Peñarol}}
+|-
+|{{bandera|URU}} '''[[Damián García Graña|Guzmán Rodríguez]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Damián García Graña|Damián García]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Bruno Damiani]]'''<br>{{AUF|Boston River}}
+|-
+|{{bandera|URU}} '''[[Damián García Graña|Javier Méndez]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Leonardo Fernández López|Leonardo Fernández]]'''<br>{{AUF|Peñarol}}
+|{{bandera|URU}} '''[[Nicolás Federico López|Nicolás López]]'''<br>{{AUF|Nacional}}
+|-
+|{{bandera|URU}} '''[[Emiliano Gómez|Juan Rodríguez]]'''<br>{{AUF|Boston River}}
+|
+|
+|}
+
+== Récords ==
+
+* '''Mayor número de goles marcados en un partido''': '''8 goles''':
+{{AUF|Nacional}} '''6 – 2''' {{AUF|Rampla Juniors}} <small>({{fecha|20|4|2024}})</small>
+
+{{AUF|Miramar Misiones}} '''3 – 5''' {{AUF|Danubio}} <small>({{fecha|28|4|2024}})</small>
+
+* '''Mayor victoria local''': {{AUF|Defensor Sporting}} '''5 – 0''' {{AUF|Cerro}} <small>({{fecha|25|2|2024}})</small>
+
+* '''Mayor victoria visitante''':
+{{AUF|Danubio}} '''0 – 6''' {{AUF|Nacional}} <small>({{fecha|13|7|2024}})</small>
+
+{{AUF|Fénix}} '''0 – 6''' {{AUF|Nacional}} <small>({{fecha|13|11|2024}})</small>
+* '''Mayor racha de victorias consecutivas''': {{AUF|Peñarol}} '''(9 partidos)'''
+ 
+* '''Mayor racha de partidos sin perder''': {{AUF|Peñarol}} '''(15 partidos)'''
+ 
+* '''Mayor racha de partidos sin ganar''': {{AUF|Deportivo Maldonado}} '''(14 partidos)'''
+ 
+* '''Mayor racha de derrotas consecutivas''': {{AUF|Deportivo Maldonado}} '''(6 partidos)'''
+
+* '''Partido con mayor asistencia de público''': {{AUF|Peñarol}} '''[[Superclásico del fútbol uruguayo|0 – 0]]''' {{AUF|Nacional}} <small>({{fecha|29|3|2024}})</small> '''(40.172 entradas colocadas)<ref>{{cita web|url=https://www.elobservador.com.uy/nota/el-estadio-campeon-del-siglo-logro-un-record-este-viernes-en-el-clasico-penarol-vs-nacional-2024329145733|título=El Estadio Campeón del Siglo logró un récord este viernes en el clásico Peñarol vs Nacional|fechaacceso=2024-04-01|fecha=29 de marzo de 2024|sitio web=[[El Observador (Uruguay)|El Observador]]}}</ref>'''
+
+* '''Partido con menor asistencia de público''': {{AUF|Cerro}} '''[[Clásico de la Villa|3 – 0]]''' {{AUF|Rampla Juniors}} <small>({{fecha|7|4|2024}})</small> '''(3 entradas vendidas)'''<ref>{{Cita web|url=https://www.tenfield.com.uy/tres-entradas-vendidas/|título=Tres entradas vendidas}}</ref><small>Nota: Sin público local y con solamente 100 entradas disponibles para los socios visitantes, a un costo de $3.000.<ref>{{Cita web|url=https://www.elobservador.com.uy/nota/la-dura-sancion-que-recibio-cerro-por-los-incidentes-ante-defensor-sporting-202436171647|título=Se conoció la sanción que recibió Cerro por los incidentes ante Defensor Sporting}}</ref><ref>{{Cita web|url=https://www.montevideo.com.uy/Deportes/Cerro-fijo-a--3-000-las-entradas-para-los-100-socios-de-Rampla-que-podran-ir-al-Troccoli-uc884542|título=Cerro fijó a $ 3.000 las entradas para los 100 socios de Rampla que podrán ir al Tróccoli}}</ref></small>
+
+== Resumen de la temporada 2024 ==
+
+=== Campeones y subcampeones ===
+{| class="wikitable"
+|+
+!Competición
+!Campeón
+!Subcampeón
+|-
+|[[Supercopa Uruguaya 2024|Supercopa Uruguaya]]
+|'''{{AUF|Liverpool}}''' (3)
+|{{AUF|Defensor Sporting}}
+|-
+|[[Torneo Apertura 2024 (Uruguay)|Torneo Apertura]]
+|'''{{AUF|Peñarol}}''' (7)
+|{{AUF|Nacional}}
+|-
+|[[Torneo Intermedio 2024|Torneo Intermedio]]
+|'''{{AUF|Nacional}}''' (5)
+|{{AUF|Peñarol}}
+|-
+|[[Torneo Clausura 2024 (Uruguay)|Torneo Clausura]]
+|'''{{AUF|Peñarol}}''' (11)
+|{{AUF|Nacional}}
+|-
+|[[Primera División de Uruguay|Campeonato Uruguayo]]
+|'''{{AUF|Peñarol}} (52)'''<ref group="nota" name="campeonatos">Peñarol ganó también el [[Campeonato Uruguayo de Fútbol de FUF 1924|Campeonato Uruguayo de la FUF de 1924]] y el [[Torneo del Consejo Provisorio 1926|Torneo del Consejo Provisorio de 1926]]; si bien Peñarol los considera Campeonatos Uruguayos, no son reconocidos por la [[Asociación Uruguaya de Fútbol]]. Se incluyen además cinco campeonatos del CURCC. Al respecto, véase la [[Decanato en el fútbol uruguayo|controversia por el decanato]]</ref>
+|{{AUF|Nacional}}
+|-
+|[[Copa AUF Uruguay 2024|Copa Uruguay]]
+|'''{{AUF|Defensor Sporting}}''' (3)
+|{{AUF|Nacional}}
+|}
+
+=== Clasificados a la Copa Libertadores ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Escudo del Club Atlético Peñarol.svg|60x60px]]
+| width="10%" |[[Archivo:Club Nacional de Football.png|68x68px]]
+| width="10%" |[[Archivo:Escudo Boston River 2019.png|104x104px]]
+| width="10%" |[[Archivo:Logo_Defensor_Sporting_Club.png|68x68px]]
+|- align="center"
+![[Club Atlético Peñarol|Peñarol]]
+![[Club Nacional de Football|Nacional]]
+![[Club Atlético Boston River|Boston River]]
+![[Defensor Sporting Club|Defensor Sporting]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+=== Clasificados a la Copa Sudamericana ===
+{| width="100%"
+|- align="center"
+| width="10%" |[[Archivo:Cerro Largo F.c.jpg|60x60px]]
+| width="10%" |[[Archivo:Danubio_Futbol_Club.png|63x63px]]
+| width="10%" |[[Archivo:Racing_Club_Escudo.png|60x60px]]
+| width="10%" |[[Archivo:Escudo_del_Montevideo_Wanderers_Futbol_Club.png|60x60px]]
+|- align="center"
+![[Cerro Largo Fútbol Club|Cerro Largo]]
+![[Danubio Fútbol Club|Danubio]] 
+![[Racing Club de Montevideo|Racing]]
+![[Montevideo Wanderers Fútbol Club|Montevideo Wanderers]]
+|- align="center"
+!''Uruguay 1''
+!''Uruguay 2''
+!''Uruguay 3''
+!''Uruguay 4''
+|}
+
+== Véase también ==
+* [[Campeonato Uruguayo de Segunda División 2024]] ''(segunda categoría)''
+* [[Campeonato Uruguayo de Primera División Amateur 2024]] (''tercera categoría)''
+* [[Campeonato Uruguayo de Divisional D 2024]] ''(cuarta categoría)''
+* [[Campeonato Uruguayo de Fútbol Femenino 2024]] ''(femenino)''
+* [[Copa AUF Uruguay 2024|Copa Uruguay 2024]]
+
+== Notas ==
+<references group="nota"/>
+<references group="n."/>
+
+== Referencias ==
+{{listaref|2}}
+
+{{sucesión
+| predecesor = [[Campeonato Uruguayo de Primera División 2023|2023]]
+| título = [[Primera División de Uruguay|Campeonato Uruguayo de Primera División]]
+| período = '''2024'''
+| sucesor = [[Campeonato Uruguayo de Primera División 2025|2025]]
+}}
+
+{{Control de autoridades}}
+[[Categoría:Campeonato Uruguayo 2024]]
