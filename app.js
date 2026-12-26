@@ -87,21 +87,48 @@ const mascota = $('#mascota');
 const pintarMascota = () => {
   const oro = leer('dorado', -1) === hoy();
   document.body.classList.toggle('dorado', oro);
-  $('img', mascota).src = `assets/marichal${oro ? '-dorado' : ''}.png`;
+  $('img', mascota).src = `assets/cabra${oro ? '-dorado' : ''}.png`;
 };
+const ANCHO = 108;
+let cabraX = innerWidth * .6, embiste = null;
+const mirar = (d) => { $('img', mascota).style.scale = d < 0 ? '-1 1' : '1 1'; };
 function pasear() {
-  let x = innerWidth * .7, meta = x, antes = 0, pausa = 0;
+  let meta = cabraX, antes = 0, pausa = 0;
   const paso = (t) => {
     const dt = Math.min(50, t - antes); antes = t;
-    if (t > pausa) {
-      const d = meta - x;
-      if (Math.abs(d) < 3) { meta = Math.random() * Math.max(0, innerWidth - 66); pausa = t + Math.random() * 1600; }
-      else x += Math.sign(d) * dt * .055;
+    if (t > pausa && !embiste) {
+      const d = meta - cabraX;
+      if (Math.abs(d) < 3) { meta = Math.random() * Math.max(0, innerWidth - ANCHO); pausa = t + Math.random() * 1600; }
+      else { cabraX += Math.sign(d) * dt * .055; mirar(d); }
     }
-    mascota.style.transform = `translateX(${Math.min(x, innerWidth - 66)}px)`;
+    cabraX = Math.max(0, Math.min(cabraX, innerWidth - ANCHO));
+    mascota.style.transform = `translateX(${cabraX}px)`;
     if (!quieto.matches) requestAnimationFrame(paso);
   };
   requestAnimationFrame(paso);
+}
+/** La cabra corre hasta abajo de la fila, toma impulso y le pega el cabezazo. `alPegar` corre justo en el golpe. */
+function cabezazo(fila, alPegar) {
+  embiste?.cancel();
+  const f = fila.getBoundingClientRect(), piso = innerHeight - 10 - 96, x = Math.max(0, Math.min(f.left + f.width / 2 - 75, innerWidth - ANCHO));
+  const golpe = f.bottom - piso - 8, en = (y, giro) => `translate(${x}px,${y}px) rotate(${giro}deg)`;
+  mirar(x - cabraX || 1);
+  const lado = x < cabraX ? -1 : 1, pega = 620, total = 1050;
+  const anim = embiste = mascota.animate([
+    { transform: `translateX(${cabraX}px)`, easing: 'cubic-bezier(.77,0,.175,1)' },
+    { transform: en(golpe + 70, 0), offset: 330 / total, easing: 'ease-out' },
+    { transform: en(golpe + 92, 14 * lado), offset: 500 / total, easing: 'cubic-bezier(.5,0,1,.6)' },
+    { transform: en(golpe, -16 * lado), offset: pega / total, easing: 'ease-out' },
+    { transform: en(golpe + 26, -4 * lado), offset: 730 / total, easing: 'cubic-bezier(.5,0,.8,.6)' },
+    { transform: `translateX(${x}px)` }], total);
+  cabraX = x;
+  anim.onfinish = anim.oncancel = () => { if (embiste === anim) embiste = null; };
+  setTimeout(() => {
+    if (!fila.isConnected) return;
+    nota(110, 82);
+    fila.animate([{ transform: 'none' }, { transform: 'translateY(-16px)', offset: .3 }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.23,1,.32,1)' });
+    alPegar();
+  }, pega);
 }
 
 /* ---------- pantallas ---------- */
@@ -176,7 +203,7 @@ const yo = (pts, pos, cl = 'fila yo') => `<div class="${cl}"><span>${pos}</span>
 function filas(dia, pts, conPromedio) {
   const tab = tabla(dia, DIVISIONES), mio = puesto(pts, tab);
   return DIVISIONES.map((dv) => {
-    const f = tab.filter((c) => c.div === dv.id).map((c) => ({ pts: c.pts, html: (n) => `<div class="fila"><span>${n}</span><img src="assets/escudos/${c.id}.png" alt="" loading="lazy"><b>${c.nombre}</b><span>${c.pts}</span></div>` }));
+    const f = tab.filter((c) => c.div === dv.id).map((c) => ({ pts: c.pts, html: (n) => `<div class="fila"><span>${n}</span><img src="assets/escudos/${c.id}.png" alt=""><b>${c.nombre}</b><span>${c.pts}</span></div>` }));
     if (dv.id === mio.div) f.splice(mio.puesto - 1, 0, { pts, html: (n) => yo(pts, n) });
     if (conPromedio && dv.id === divisionDe(PROMEDIO)) {
       let i = f.findIndex((x) => x.pts < PROMEDIO); if (i < 0) i = f.length;
@@ -213,15 +240,19 @@ function resultado(dia, p) {
   const real = $('.yo', cuerpo); real.style.visibility = 'hidden';
   caja.insertAdjacentHTML('beforeend', yo(pts, ahora.puesto, 'fila flota'));
   $('.flota').style.top = arriba + 'px';
-  const largo = Math.min(1500, 500 + Math.abs(desde - hasta) * .8), t0 = performance.now();
+  const largo = Math.min(1500, 500 + Math.abs(desde - hasta) * .8);
+  let t0;
   const mover = (t) => {
     if (!cuerpo.isConnected) return;
-    const k = Math.min(1, Math.max(0, (t - t0) / largo)), e = 1 - (1 - k) ** 4;
+    t0 ??= t;
+    const k = Math.min(1, (t - t0) / largo), e = 1 - (1 - k) ** 4;
     cuerpo.scrollTop = desde + (hasta - desde) * e;
     if (k < 1) return requestAnimationFrame(mover);
     $('.flota')?.remove(); real.style.visibility = ''; festejar();
   };
-  requestAnimationFrame(mover);
+  cuerpo.scrollTop = desde;
+  if (subio || ahora.puesto < antes.puesto) cabezazo($('.flota'), () => requestAnimationFrame(mover));
+  else requestAnimationFrame(mover);
 }
 
 let cierre;

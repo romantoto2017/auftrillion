@@ -92,10 +92,11 @@ summary::after{content:'+';font-size:28px;color:var(--suave)}details[open] summa
 .cuenta{text-align:center;margin-top:34px}.cuenta b{display:block;font:64px/1.1 Jersey,monospace;color:#5dff8f;font-variant-numeric:tabular-nums}
 .nota{color:var(--suave);font-size:20px}
 /* Marichal */
-#mascota{position:fixed;left:0;bottom:14px;width:66px;height:66px;pointer-events:none;z-index:5;will-change:transform}
-#mascota img{width:66px;height:66px;display:block;animation:salto 520ms var(--out) infinite alternate}
+#mascota{position:fixed;left:0;bottom:10px;width:108px;height:96px;pointer-events:none;z-index:5;will-change:transform}
+#mascota img{width:108px;height:96px;display:block;object-fit:cover;object-position:0 0;image-rendering:pixelated;animation:salto 260ms var(--out) infinite alternate,trote 520ms step-end infinite}
 .dorado #mascota img{filter:drop-shadow(0 0 9px #ffb81cb0)}
-@keyframes salto{from{transform:translateY(0) scale(1.05,.94)}to{transform:translateY(-24px) rotate(5deg)}}
+@keyframes salto{from{transform:translateY(0) scale(1.05,.94)}to{transform:translateY(-12px) rotate(3deg)}}
+@keyframes trote{50%{object-position:100% 0}}
 #festejo{position:fixed;inset:0;display:none;place-content:center;justify-items:center;text-align:center;background:#060d1fdd;z-index:9;padding:20px;overflow:hidden}
 #festejo.ver{display:grid;animation:aparece 180ms var(--out)}
 #festejo img{width:176px;height:176px}#festejo img.placa{background:var(--txt);border-radius:12px;padding:14px;width:140px;height:140px}

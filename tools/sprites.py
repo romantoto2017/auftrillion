@@ -86,6 +86,40 @@ def marichal(size=44):
     return out
 
 
+BLANCA = (58, 44, 44), (255, 252, 244), (232, 224, 210), (184, 170, 156), (52, 40, 40)
+DORADA = (92, 48, 8), (255, 232, 120), (255, 190, 30), (214, 140, 10), (112, 62, 8)
+
+
+def cabra(cara, colores):
+    """Cuerpo de cabra mirando a la derecha con la cara de Marichal: dos cuadros de 72x64, uno por paso."""
+    out = Image.new("RGBA", (144, 64)); d = ImageDraw.Draw(out)
+    borde, luz, pelo, sombra, pezuna = colores
+    for f, patas in enumerate(([(8, -2), (15, 2), (35, -2), (42, 2)], [(8, 2), (15, -2), (35, 2), (42, -2)])):
+        o = f * 72
+        for i, (x, paso) in enumerate(patas):  # las dos de atrás van en sombra
+            lejos = i in (1, 2); x += o
+            d.polygon([(x - 1, 46), (x + 6, 46), (x + 5 + paso, 60), (x + paso, 60)], fill=sombra if lejos else pelo, outline=borde)
+            d.rectangle([x + paso, 59, x + 5 + paso, 63], fill=pezuna)
+        d.polygon([(o + 7, 31), (o + 1, 24), (o + 1, 30), (o + 5, 38)], fill=luz, outline=borde)  # colita parada
+        d.rounded_rectangle([o + 4, 29, o + 52, 50], 8, fill=pelo, outline=borde)
+        d.rectangle([o + 11, 30, o + 40, 33], fill=luz); d.rectangle([o + 8, 32, o + 13, 35], fill=luz)
+        d.rectangle([o + 11, 46, o + 45, 49], fill=sombra)
+        for x, y in ((14, 38), (21, 42), (27, 37), (18, 47), (9, 42)):  # mechones
+            d.line([(o + x, y), (o + x + 1, y + 2)], fill=sombra)
+        out.alpha_composite(cara, (o + 28, 0))
+    return out
+
+
+def dorar(im):
+    g = im.copy(); p = g.load()
+    ramp = [(92, 48, 8), (150, 88, 8), (214, 140, 10), (255, 184, 20), (255, 222, 90), (255, 246, 190)]
+    for x in range(g.width):
+        for y in range(g.height):
+            r, gg, b, a = p[x, y]
+            if a: p[x, y] = ramp[min(5, int((r * .3 + gg * .59 + b * .11) / 40))] + (255,)
+    return g
+
+
 if __name__ == "__main__":
     im = Image.open(SRC / "images.jpg").convert("RGB")
     for r, line in enumerate(GRID.split("\n")):
@@ -107,12 +141,6 @@ if __name__ == "__main__":
         else:
             pixel(l, 24, 24).save(OUT / f"escudos/{f.stem}.png")
 
-    marichal().save(OUT / "marichal.png")
-    m = marichal()
-    g = m.copy(); p = g.load()
-    ramp = [(92, 48, 8), (150, 88, 8), (214, 140, 10), (255, 184, 20), (255, 222, 90), (255, 246, 190)]
-    for x in range(g.width):
-        for y in range(g.height):
-            r, gg, b, a = p[x, y]
-            if a: p[x, y] = ramp[min(5, int((r * .3 + gg * .59 + b * .11) / 40))] + (255,)
-    g.save(OUT / "marichal-dorado.png")
+    m = marichal(); oro = dorar(m)
+    m.save(OUT / "marichal.png"); oro.save(OUT / "marichal-dorado.png")
+    cabra(m, BLANCA).save(OUT / "cabra.png"); cabra(oro, DORADA).save(OUT / "cabra-dorado.png")
