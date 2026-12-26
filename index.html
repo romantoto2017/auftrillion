@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Auftrillion</title>
+<meta name="claude:search" content="Juego diario de preguntas sobre fútbol uruguayo en pixel art, del estilo de Futrillion y Krillion. Hay siete consignas por día con reloj; cuanto más rara la respuesta, más puntos. Cada acierto te hace subir en una tabla de clubes, de la Divisional D a la Copa Libertadores.">
+<meta name="description" content="El juego diario del fútbol uruguayo: siete consignas, y cuanto más rara la respuesta, más puntos.">
+<meta name="theme-color" content="#0a1730">
+<link rel="icon" href="assets/marichal.png">
+<link rel="preload" href="assets/fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fondo" aria-hidden="true"></canvas>
+<header class="barra">
+  <button id="inicio" class="chico" aria-label="Volver al inicio" hidden>←</button>
+  <button id="sonido" class="chico" aria-pressed="true">Sonido: sí</button>
+</header>
+<main id="app"></main>
+<footer>Datos: Wikipedia (CC BY-SA) y RSSSF. Juego de hinchas, sin relación con la AUF, los clubes ni los jugadores.</footer>
+<div id="mascota" aria-hidden="true"><img alt=""></div>
+<div id="festejo" role="status"></div>
+<noscript>Auftrillion necesita JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
